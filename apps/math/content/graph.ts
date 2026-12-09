@@ -14,8 +14,13 @@ import t_aryabhata from "./topics/aryabhata";
 import t_babylonian_quadratics from "./topics/babylonian-quadratics";
 import t_babylonian_sexagesimal from "./topics/babylonian-sexagesimal";
 import t_babylonian_square_roots from "./topics/babylonian-square-roots";
+import t_bernoulli_large_numbers from "./topics/bernoulli-large-numbers";
+import t_binomial_series from "./topics/binomial-series";
 import t_body_counting_number_words from "./topics/body-counting-number-words";
 import t_brahmagupta_quadratic from "./topics/brahmagupta-quadratic";
+import t_calculus_of_variations from "./topics/calculus-of-variations";
+import t_cartesian_coordinates from "./topics/cartesian-coordinates";
+import t_cavalieri_indivisibles from "./topics/cavalieri-indivisibles";
 import t_chinese_remainder_theorem from "./topics/chinese-remainder-theorem";
 import t_clay_tokens from "./topics/clay-tokens";
 import t_complex_numbers from "./topics/complex-numbers";
@@ -23,31 +28,46 @@ import t_conic_sections_menaechmus from "./topics/conic-sections-menaechmus";
 import t_counting_rods from "./topics/counting-rods";
 import t_cubic_equation_solution from "./topics/cubic-equation-solution";
 import t_decimal_fractions from "./topics/decimal-fractions";
+import t_derivative_concept from "./topics/derivative-concept";
+import t_differential_equations_intro from "./topics/differential-equations-intro";
+import t_differentiation_rules from "./topics/differentiation-rules";
 import t_diophantus_equations from "./topics/diophantus-equations";
+import t_e_and_natural_log from "./topics/e-and-natural-log";
 import t_early_measurement from "./topics/early-measurement";
 import t_egyptian_fractions from "./topics/egyptian-fractions";
 import t_egyptian_numerals from "./topics/egyptian-numerals";
 import t_eratosthenes_earth from "./topics/eratosthenes-earth";
 import t_euclid_elements from "./topics/euclid-elements";
 import t_eudoxus_proportion from "./topics/eudoxus-proportion";
+import t_euler_formula from "./topics/euler-formula";
+import t_expected_value from "./topics/expected-value";
+import t_fermat_number_theory from "./topics/fermat-number-theory";
+import t_fermat_tangents from "./topics/fermat-tangents";
 import t_fibonacci_liber_abaci from "./topics/fibonacci-liber-abaci";
 import t_fibonacci_sequence from "./topics/fibonacci-sequence";
 import t_figurate_numbers from "./topics/figurate-numbers";
 import t_frustum_volume from "./topics/frustum-volume";
+import t_fundamental_theorem_calculus from "./topics/fundamental-theorem-calculus";
+import t_generating_functions from "./topics/generating-functions";
 import t_geometric_series from "./topics/geometric-series";
 import t_geometry_basics from "./topics/geometry-basics";
+import t_graph_theory_konigsberg from "./topics/graph-theory-konigsberg";
 import t_heron_formula from "./topics/heron-formula";
 import t_hindu_arabic_numerals from "./topics/hindu-arabic-numerals";
 import t_hipparchus_trig from "./topics/hipparchus-trig";
 import t_ibn_al_haytham_sums from "./topics/ibn-al-haytham-sums";
+import t_integral_concept from "./topics/integral-concept";
 import t_irrational_numbers from "./topics/irrational-numbers";
 import t_law_of_cosines from "./topics/law-of-cosines";
 import t_linear_equations_false_position from "./topics/linear-equations-false-position";
 import t_liu_hui_pi from "./topics/liu-hui-pi";
+import t_logarithms from "./topics/logarithms";
 import t_lunar_calendars from "./topics/lunar-calendars";
 import t_madhava_series from "./topics/madhava-series";
 import t_method_of_exhaustion from "./topics/method-of-exhaustion";
+import t_newtons_method from "./topics/newtons-method";
 import t_nine_chapters from "./topics/nine-chapters";
+import t_normal_distribution from "./topics/normal-distribution";
 import t_omar_khayyam_cubics from "./topics/omar-khayyam-cubics";
 import t_oresme_graphs from "./topics/oresme-graphs";
 import t_pascals_triangle from "./topics/pascals-triangle";
@@ -59,6 +79,8 @@ import t_platonic_solids from "./topics/platonic-solids";
 import t_plimpton_322 from "./topics/plimpton-322";
 import t_prime_numbers from "./topics/prime-numbers";
 import t_probability_games from "./topics/probability-games";
+import t_probability_pascal_fermat from "./topics/probability-pascal-fermat";
+import t_projective_geometry from "./topics/projective-geometry";
 import t_proof_and_deduction from "./topics/proof-and-deduction";
 import t_ptolemy_trig from "./topics/ptolemy-trig";
 import t_pythagorean_theorem from "./topics/pythagorean-theorem";
@@ -67,6 +89,7 @@ import t_regiomontanus_trig from "./topics/regiomontanus-trig";
 import t_sumerian_numerals from "./topics/sumerian-numerals";
 import t_symbolic_algebra from "./topics/symbolic-algebra";
 import t_tally_counting from "./topics/tally-counting";
+import t_taylor_series from "./topics/taylor-series";
 import t_thales_geometry from "./topics/thales-geometry";
 import t_three_classical_problems from "./topics/three-classical-problems";
 import t_zeno_paradoxes from "./topics/zeno-paradoxes";
@@ -85,8 +108,13 @@ export const FULL_INPUTS: TopicInput[] = [
   t_babylonian_quadratics,
   t_babylonian_sexagesimal,
   t_babylonian_square_roots,
+  t_bernoulli_large_numbers,
+  t_binomial_series,
   t_body_counting_number_words,
   t_brahmagupta_quadratic,
+  t_calculus_of_variations,
+  t_cartesian_coordinates,
+  t_cavalieri_indivisibles,
   t_chinese_remainder_theorem,
   t_clay_tokens,
   t_complex_numbers,
@@ -94,31 +122,46 @@ export const FULL_INPUTS: TopicInput[] = [
   t_counting_rods,
   t_cubic_equation_solution,
   t_decimal_fractions,
+  t_derivative_concept,
+  t_differential_equations_intro,
+  t_differentiation_rules,
   t_diophantus_equations,
+  t_e_and_natural_log,
   t_early_measurement,
   t_egyptian_fractions,
   t_egyptian_numerals,
   t_eratosthenes_earth,
   t_euclid_elements,
   t_eudoxus_proportion,
+  t_euler_formula,
+  t_expected_value,
+  t_fermat_number_theory,
+  t_fermat_tangents,
   t_fibonacci_liber_abaci,
   t_fibonacci_sequence,
   t_figurate_numbers,
   t_frustum_volume,
+  t_fundamental_theorem_calculus,
+  t_generating_functions,
   t_geometric_series,
   t_geometry_basics,
+  t_graph_theory_konigsberg,
   t_heron_formula,
   t_hindu_arabic_numerals,
   t_hipparchus_trig,
   t_ibn_al_haytham_sums,
+  t_integral_concept,
   t_irrational_numbers,
   t_law_of_cosines,
   t_linear_equations_false_position,
   t_liu_hui_pi,
+  t_logarithms,
   t_lunar_calendars,
   t_madhava_series,
   t_method_of_exhaustion,
+  t_newtons_method,
   t_nine_chapters,
+  t_normal_distribution,
   t_omar_khayyam_cubics,
   t_oresme_graphs,
   t_pascals_triangle,
@@ -130,6 +173,8 @@ export const FULL_INPUTS: TopicInput[] = [
   t_plimpton_322,
   t_prime_numbers,
   t_probability_games,
+  t_probability_pascal_fermat,
+  t_projective_geometry,
   t_proof_and_deduction,
   t_ptolemy_trig,
   t_pythagorean_theorem,
@@ -138,6 +183,7 @@ export const FULL_INPUTS: TopicInput[] = [
   t_sumerian_numerals,
   t_symbolic_algebra,
   t_tally_counting,
+  t_taylor_series,
   t_thales_geometry,
   t_three_classical_problems,
   t_zeno_paradoxes,

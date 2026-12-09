@@ -33,33 +33,10 @@ const RAW_SKELETON: TopicStub[] = [
   // ---------------- Renaissance (1200 .. 1600) ----------------
 
   // ---------------- Calculus & Chance (1600 .. 1750) ----------------
-  S("logarithms", "Logarithms", "analysis", 1614, "John Napier, Henry Briggs", 3, ["geometric-series", "symbolic-algebra"], "Turning multiplication into addition."),
-  S("cartesian-coordinates", "Coordinate Geometry", "geometry", 1637, "Descartes and Fermat", 2, ["symbolic-algebra", "euclid-elements"], "Curves as equations."),
-  S("cavalieri-indivisibles", "Cavalieri's Indivisibles", "analysis", 1635, "Bonaventura Cavalieri", 3, ["archimedes-sphere-parabola"], "Areas and volumes by stacking infinitely thin slices."),
-  S("fermat-tangents", "Fermat's Method of Tangents and Maxima", "analysis", 1638, "Pierre de Fermat", 3, ["cartesian-coordinates"], "Finding extremes by adequality, a proto-derivative."),
-  S("fermat-number-theory", "Fermat's Little Theorem and Descent", "discrete", 1640, "Pierre de Fermat", 3, ["prime-numbers", "diophantus-equations"], "a^p ≡ a (mod p) and the method of infinite descent."),
-  S("projective-geometry", "Projective Geometry", "geometry", 1639, "Girard Desargues, Pascal", 4, ["perspective-geometry", "apollonius-conics"], "Points at infinity and duality."),
-  S("probability-pascal-fermat", "The Pascal–Fermat Correspondence", "probability", 1654, "Pascal and Fermat", 3, ["probability-games", "pascals-triangle"], "The problem of points and the birth of mathematical probability."),
-  S("expected-value", "Expected Value", "probability", 1657, "Christiaan Huygens", 3, ["probability-pascal-fermat"], "Fair price and averages of random outcomes."),
-  S("derivative-concept", "The Derivative", "analysis", 1665, "Newton and Leibniz", 3, ["cartesian-coordinates", "fermat-tangents"], "Instantaneous rate of change."),
-  S("binomial-series", "The Binomial Series", "analysis", 1665, "Isaac Newton", 3, ["pascals-triangle", "geometric-series"], "Expanding (1 + x)^r for any real r."),
-  S("integral-concept", "The Integral", "analysis", 1666, "Newton and Leibniz", 3, ["cavalieri-indivisibles", "cartesian-coordinates"], "Accumulation and area as a limit of sums."),
-  S("newtons-method", "Newton's Method", "computation", 1669, "Isaac Newton, Joseph Raphson", 3, ["derivative-concept"], "Root-finding by repeated tangent lines."),
-  S("fundamental-theorem-calculus", "The Fundamental Theorem of Calculus", "analysis", 1670, "Barrow, Newton and Leibniz", 3, ["integral-concept", "derivative-concept"], "Derivatives and integrals are inverse operations."),
-  S("e-and-natural-log", "The Number e", "analysis", 1683, "Jacob Bernoulli, Euler", 3, ["logarithms", "geometric-series"], "Compound interest, continuous growth and the natural logarithm."),
-  S("differentiation-rules", "Differentiation Rules and Leibniz Notation", "analysis", 1684, "Gottfried Leibniz", 3, ["derivative-concept"], "Product, quotient and chain rules."),
-  S("differential-equations-intro", "Differential Equations", "analysis", 1690, "Leibniz, the Bernoullis", 4, ["fundamental-theorem-calculus", "differentiation-rules"], "Laws of change expressed as equations."),
-  S("bernoulli-large-numbers", "The Law of Large Numbers", "probability", 1713, "Jacob Bernoulli", 4, ["expected-value", "binomial-series"], "Averages stabilise as samples grow."),
-  S("taylor-series", "Taylor Series", "analysis", 1715, "Brook Taylor", 4, ["differentiation-rules", "binomial-series"], "Functions as infinite polynomials."),
-  S("generating-functions", "Generating Functions", "discrete", 1730, "Abraham de Moivre", 4, ["binomial-series", "fibonacci-sequence"], "Encoding sequences as power series."),
-  S("normal-distribution", "The Normal Distribution", "probability", 1733, "Abraham de Moivre", 3, ["bernoulli-large-numbers", "e-and-natural-log"], "The bell curve as the limit of binomials."),
-  S("graph-theory-konigsberg", "Graph Theory: The Königsberg Bridges", "discrete", 1736, "Leonhard Euler", 2, ["geometry-basics"], "Networks, degrees and Euler trails."),
   S("lagrange-permutations", "Lagrange and Permutations of Roots", "algebra", 1770, "Joseph-Louis Lagrange", 4, ["cubic-equation-solution", "quartic-equation"], "Why quartics yield and quintics do not."),
 
   // ---------------- Enlightenment (1750 .. 1850) ----------------
-  S("euler-formula", "Euler's Formula", "analysis", 1748, "Leonhard Euler", 4, ["taylor-series", "e-and-natural-log", "complex-numbers"], "e^{ix} = cos x + i sin x."),
   S("linear-systems-determinants", "Determinants and Linear Systems", "algebra", 1750, "Cramer, Leibniz, Seki", 3, ["nine-chapters", "symbolic-algebra"], "Solving simultaneous equations in general."),
-  S("calculus-of-variations", "Calculus of Variations", "analysis", 1744, "Euler (1744) and Lagrange (1755)", 5, ["differentiation-rules", "differential-equations-intro"], "Optimising over functions."),
   S("multivariable-calculus", "Multivariable Calculus", "analysis", 1760, "Euler, Lagrange", 3, ["differentiation-rules", "cartesian-coordinates"], "Partial derivatives, gradients, multiple integrals."),
   S("linear-ode", "Linear Differential Equations", "analysis", 1760, "Euler, Lagrange", 4, ["differential-equations-intro", "euler-formula"], "Constant-coefficient equations solved by exponentials."),
   S("bayes-theorem", "Bayes' Theorem", "probability", 1763, "Thomas Bayes, Laplace", 3, ["expected-value"], "Updating belief with evidence."),

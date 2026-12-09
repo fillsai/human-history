@@ -80,7 +80,7 @@ export function renderMd(src: string): string {
     if (line.startsWith("$$")) {
       let buf = line.slice(2);
       if (buf.includes("$$")) {
-        out.push(`<div class="md-display">${renderMath(buf.slice(0, buf.indexOf("$$")).trim(), true)}</div>`);
+        out.push(`<div class="md-display" tabindex="0">${renderMath(buf.slice(0, buf.indexOf("$$")).trim(), true)}</div>`);
         i++;
         continue;
       }
@@ -88,7 +88,7 @@ export function renderMd(src: string): string {
       while (i < lines.length && !lines[i].includes("$$")) buf += "\n" + lines[i++];
       buf += "\n" + (lines[i] ?? "").split("$$")[0];
       i++;
-      out.push(`<div class="md-display">${renderMath(buf.trim(), true)}</div>`);
+      out.push(`<div class="md-display" tabindex="0">${renderMath(buf.trim(), true)}</div>`);
       continue;
     }
     // raw svg / figure
