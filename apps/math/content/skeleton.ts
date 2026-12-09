@@ -25,12 +25,6 @@ const RAW_SKELETON: TopicStub[] = [
   // ---------------- Counting (-40000 .. -3000) ----------------
 
   // ---------------- River Valleys (-3000 .. -600) ----------------
-  S("early-measurement", "Weights, Lengths and Standard Units", "numbers", -2500, "Indus Valley and Mesopotamia", 1, ["arithmetic-basics"], "Standardised weights and lengths make trade and building repeatable and drive the need for exact ratios."),
-  S("linear-equations-false-position", "Linear Equations by False Position", "algebra", -1650, "Egyptian scribes (Rhind Papyrus)", 2, ["egyptian-fractions"], "Solve 'aha' problems by guessing a value and scaling the result."),
-  S("babylonian-quadratics", "Quadratics by Completing the Square", "algebra", -1800, "Old Babylonian scribes", 2, ["babylonian-sexagesimal"], "Solving quadratic problems with geometric cut-and-paste reasoning."),
-  S("plimpton-322", "Plimpton 322 and Pythagorean Triples", "discrete", -1800, "Old Babylonian tablet", 2, ["babylonian-sexagesimal", "geometry-basics"], "A clay tablet lists right triangles with whole-number sides, long before Pythagoras."),
-  S("babylonian-square-roots", "Square Roots the Babylonian Way", "numbers", -1800, "Old Babylonian (YBC 7289)", 2, ["babylonian-sexagesimal"], "Iterative averaging that approximates √2 to six digits."),
-  S("frustum-volume", "Volume of a Truncated Pyramid", "geometry", -1850, "Egyptian scribes (Moscow Papyrus)", 2, ["geometry-basics"], "An exact formula for the volume of a frustum, centuries before its proof."),
 
   // ---------------- Greek Proof (-600 .. 300) ----------------
   S("thales-geometry", "Thales and the First Theorems", "geometry", -585, "Thales of Miletus", 2, ["geometry-basics"], "Angles in a semicircle and similar triangles: geometry starts to be argued, not just used."),

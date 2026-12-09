@@ -49,7 +49,15 @@ function renderTable(rows: string[]): string {
       .map((c) => c.trim());
   const head = cells(rows[0]);
   const body = rows.slice(2).map(cells);
-  const th = head.map((c) => `<th scope="col">${renderInline(c)}</th>`).join("");
+  const th = head
+    .map((c) => {
+      if (!c.trim()) return '<th scope="col"><span class="sr-only">Row</span></th>';
+      // A header that is only math has no text for assistive technology: give it a readable name.
+      const mathOnly = /^\$[^$]+\$$/.test(c.trim());
+      const label = mathOnly ? c.replace(/\$/g, "").replace(/\\([a-zA-Z]+)/g, "$1 ").replace(/[{}\\]/g, "").trim() : "";
+      return `<th scope="col">${label ? `<span class="sr-only">${escapeHtml(label)} </span>` : ""}${renderInline(c)}</th>`;
+    })
+    .join("");
   const tb = body.map((r) => `<tr>${r.map((c) => `<td>${renderInline(c)}</td>`).join("")}</tr>`).join("");
   return `<div class="md-table"><table><thead><tr>${th}</tr></thead><tbody>${tb}</tbody></table></div>`;
 }
