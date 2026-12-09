@@ -33,30 +33,8 @@ const RAW_SKELETON: TopicStub[] = [
   // ---------------- Renaissance (1200 .. 1600) ----------------
 
   // ---------------- Calculus & Chance (1600 .. 1750) ----------------
-  S("lagrange-permutations", "Lagrange and Permutations of Roots", "algebra", 1770, "Joseph-Louis Lagrange", 4, ["cubic-equation-solution", "quartic-equation"], "Why quartics yield and quintics do not."),
 
   // ---------------- Enlightenment (1750 .. 1850) ----------------
-  S("linear-systems-determinants", "Determinants and Linear Systems", "algebra", 1750, "Cramer, Leibniz, Seki", 3, ["nine-chapters", "symbolic-algebra"], "Solving simultaneous equations in general."),
-  S("multivariable-calculus", "Multivariable Calculus", "analysis", 1760, "Euler, Lagrange", 3, ["differentiation-rules", "cartesian-coordinates"], "Partial derivatives, gradients, multiple integrals."),
-  S("linear-ode", "Linear Differential Equations", "analysis", 1760, "Euler, Lagrange", 4, ["differential-equations-intro", "euler-formula"], "Constant-coefficient equations solved by exponentials."),
-  S("bayes-theorem", "Bayes' Theorem", "probability", 1763, "Thomas Bayes, Laplace", 3, ["expected-value"], "Updating belief with evidence."),
-  S("euler-number-theory", "Euler's Totient and Number Theory", "discrete", 1763, "Leonhard Euler", 4, ["fermat-number-theory"], "φ(n), Euler's theorem and the zeta product."),
-  S("fundamental-theorem-algebra", "The Fundamental Theorem of Algebra", "algebra", 1799, "Gauss", 4, ["complex-numbers"], "Every polynomial has a complex root."),
-  S("modular-arithmetic", "Modular Arithmetic", "discrete", 1801, "Carl Friedrich Gauss", 3, ["euler-number-theory", "euclid-elements"], "Clock arithmetic and congruences."),
-  S("quadratic-reciprocity", "Quadratic Reciprocity", "discrete", 1801, "Gauss", 5, ["modular-arithmetic"], "The 'golden theorem' about squares modulo primes."),
-  S("least-squares", "Least Squares", "probability", 1805, "Legendre and Gauss", 3, ["multivariable-calculus", "expected-value"], "Fitting models by minimising squared errors."),
-  S("fourier-series", "Fourier Series", "analysis", 1807, "Joseph Fourier", 4, ["euler-formula", "fundamental-theorem-calculus"], "Any periodic signal as a sum of waves."),
-  S("central-limit-theorem", "The Central Limit Theorem", "probability", 1810, "Laplace", 4, ["normal-distribution", "bayes-theorem"], "Why sums of random variables look normal."),
-  S("cauchy-limits", "Limits and Continuity (Cauchy)", "analysis", 1821, "Augustin-Louis Cauchy", 4, ["taylor-series", "differentiation-rules"], "The beginning of rigorous analysis."),
-  S("fourier-heat", "Heat Equation and PDEs", "analysis", 1822, "Fourier", 5, ["fourier-series", "multivariable-calculus"], "Partial differential equations solved by series."),
-  S("abel-ruffini", "Abel–Ruffini: The Quintic", "algebra", 1824, "Ruffini, Abel", 5, ["lagrange-permutations", "fundamental-theorem-algebra"], "No general formula for degree five."),
-  S("complex-analysis-cauchy", "Complex Analysis", "analysis", 1825, "Cauchy", 5, ["cauchy-limits", "euler-formula"], "Analytic functions, contour integrals and residues."),
-  S("gauss-surfaces", "Differential Geometry of Surfaces", "geometry", 1827, "Gauss", 5, ["multivariable-calculus"], "Curvature that can be measured from within the surface."),
-  S("non-euclidean-geometry", "Non-Euclidean Geometry", "geometry", 1829, "Lobachevsky, Bolyai, Gauss", 4, ["euclid-elements", "proof-and-deduction"], "Geometries where the parallel postulate fails."),
-  S("galois-theory", "Galois Theory", "algebra", 1832, "Évariste Galois", 5, ["abel-ruffini"], "Symmetry of roots decides solvability."),
-  S("hamilton-quaternions", "Quaternions", "algebra", 1843, "William Rowan Hamilton", 4, ["complex-numbers"], "A four-dimensional number system."),
-  S("gradient-descent", "Gradient Descent", "computation", 1847, "Cauchy", 3, ["multivariable-calculus"], "Minimising functions by following the slope."),
-  S("boolean-logic", "Boolean Algebra", "logic", 1847, "George Boole", 3, ["aristotle-logic", "symbolic-algebra"], "Logic as algebra of 0 and 1."),
 
   // ---------------- Rigor & Abstraction (1850 .. 1930) ----------------
   S("riemann-integral", "The Riemann Integral", "analysis", 1854, "Bernhard Riemann", 4, ["cauchy-limits", "fundamental-theorem-calculus"], "A precise definition of area under a curve."),
