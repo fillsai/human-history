@@ -31,18 +31,6 @@ const RAW_SKELETON: TopicStub[] = [
   // ---------------- India, China & Islam (300 .. 1200) ----------------
 
   // ---------------- Renaissance (1200 .. 1600) ----------------
-  S("fibonacci-liber-abaci", "Liber Abaci: Arabic Arithmetic Comes to Europe", "numbers", 1202, "Leonardo of Pisa (Fibonacci)", 2, ["hindu-arabic-numerals"], "Merchants' arithmetic with the new numerals."),
-  S("fibonacci-sequence", "Fibonacci Numbers", "discrete", 1202, "Leonardo of Pisa; earlier Indian prosody", 2, ["fibonacci-liber-abaci"], "The rabbit sequence, recurrence and the golden ratio."),
-  S("madhava-series", "Madhava: Infinite Series for π and Sine", "analysis", 1400, "Madhava and the Kerala school", 4, ["aryabhata", "geometric-series"], "Power series for sine, cosine and arctangent, two centuries before Newton."),
-  S("oresme-graphs", "Oresme: Graphing and the Harmonic Series", "analysis", 1360, "Nicole Oresme", 3, ["geometric-series"], "Plotting change, and a proof that 1 + 1/2 + 1/3 + … diverges."),
-  S("law-of-cosines", "Law of Sines and Cosines", "geometry", 1427, "Al-Kashi and earlier Islamic astronomers", 3, ["ptolemy-trig"], "Solving any triangle."),
-  S("perspective-geometry", "Perspective", "geometry", 1435, "Brunelleschi, Alberti", 3, ["euclid-elements"], "Painters discover projective geometry."),
-  S("regiomontanus-trig", "Trigonometry as a Science", "geometry", 1464, "Regiomontanus", 3, ["law-of-cosines"], "Plane and spherical trigonometry organised on their own terms."),
-  S("cubic-equation-solution", "Solving the Cubic", "algebra", 1545, "del Ferro, Tartaglia, Cardano", 4, ["omar-khayyam-cubics", "al-khwarizmi-algebra"], "The formula for cubics, the first algebra beyond the ancients."),
-  S("quartic-equation", "Solving the Quartic", "algebra", 1545, "Ferrari", 4, ["cubic-equation-solution"], "Reduce the quartic to a cubic."),
-  S("complex-numbers", "Complex Numbers", "algebra", 1572, "Bombelli", 3, ["cubic-equation-solution", "zero-negatives"], "Square roots of negatives become usable numbers."),
-  S("probability-games", "Early Probability: Games of Chance", "probability", 1564, "Cardano", 2, ["arithmetic-basics", "pascals-triangle"], "Counting outcomes in dice and cards."),
-  S("symbolic-algebra", "Symbolic Algebra", "algebra", 1591, "François Viète", 2, ["al-khwarizmi-algebra"], "Letters for unknowns and parameters."),
 
   // ---------------- Calculus & Chance (1600 .. 1750) ----------------
   S("logarithms", "Logarithms", "analysis", 1614, "John Napier, Henry Briggs", 3, ["geometric-series", "symbolic-algebra"], "Turning multiplication into addition."),

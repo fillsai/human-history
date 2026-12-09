@@ -1,4 +1,6 @@
-import { AVAILABLE } from "../content";
+import { AVAILABLE, TOPICS, TOPIC_BY_ID } from "../content";
+
+const PLANNED = [...TOPICS].reverse().find((t) => t.status === "planned");
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
@@ -202,9 +204,10 @@ test("lesson page renders KaTeX, practice and cheat sheet; completing fills the 
 });
 
 test("a planned topic has an honest placeholder page with its place in the graph", async ({ page }) => {
-  await open(page, "/topic/cubic-equation-solution");
+  test.skip(!PLANNED, "every topic is authored");
+  await open(page, `/topic/${PLANNED!.id}`);
   await expect(page.getByTestId("planned")).toContainText("not written yet");
-  await expect(page.getByRole("link", { name: /Omar Khayyam/ }).first()).toBeVisible();
+  await expect(page.getByRole("link", { name: TOPIC_BY_ID[PLANNED!.prerequisites[0]].title }).first()).toBeVisible();
 });
 
 test("list view works on a small screen and the Library slot exists", async ({ page }) => {

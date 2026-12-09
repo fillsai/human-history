@@ -1,4 +1,7 @@
-import { AVAILABLE } from "../content";
+import { AVAILABLE, TOPICS, TOPIC_BY_ID } from "../content";
+
+/** The latest topic still planned (the last authored era is the last to fill in); undefined once everything is authored. */
+const PLANNED = [...TOPICS].reverse().find((t) => t.status === "planned");
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
@@ -114,10 +117,10 @@ test.describe("focus panel and chain highlighting", () => {
   });
 
   test("planned topics get a panel too, with their place in the graph", async ({ page }) => {
-    await open(page, "/?t=cubic-equation-solution");
-    await expect(page.getByTestId("focus-panel")).toContainText("Solving the Cubic");
-    await expect(page.getByTestId("focus-panel")).toContainText("1545");
-    await expect(page.getByTestId("focus-prereqs").getByText("Omar Khayyam")).toBeVisible();
+    test.skip(!PLANNED, "every topic is authored");
+    await open(page, `/?t=${PLANNED!.id}`);
+    await expect(page.getByTestId("focus-panel")).toContainText(PLANNED!.title);
+    await expect(page.getByTestId("focus-prereqs").getByText(TOPIC_BY_ID[PLANNED!.prerequisites[0]].title).first()).toBeVisible();
     await expect(page.getByTestId("focus-state")).toContainText("planned");
   });
 });

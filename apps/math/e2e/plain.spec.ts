@@ -2,6 +2,8 @@ import { TOPICS } from "../content";
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
+const PLANNED = [...TOPICS].reverse().find((t) => t.status === "planned");
+
 const serious = (r: { violations: { impact?: string | null }[] }) => r.violations.filter((v) => v.impact === "serious" || v.impact === "critical");
 
 async function fresh(page: Page, url: string) {
@@ -43,8 +45,6 @@ test("Simple / Detailed toggle hides and shows closer-look blocks, and remembers
   await expect(page.getByTestId("lesson-view")).toHaveAttribute("data-mode", "simple");
 });
 
-const PLANNED = TOPICS.find((t) => t.status === "planned");
-
 test("a planned topic is never empty: it shows its plain-words explainer", async ({ page }) => {
   test.skip(!PLANNED, "every topic is authored, so no planned page remains");
   await fresh(page, `/topic/${PLANNED!.id}`);
@@ -68,7 +68,7 @@ test("search finds explainer words and the glossary shows plain definitions", as
 });
 
 test("topic page with explainer, planned topic and the toggle pass axe", async ({ page }) => {
-  for (const url of ["/topic/tally-counting", "/topic/zeno-paradoxes", "/glossary"]) {
+  for (const url of ["/topic/tally-counting", ...(PLANNED ? [`/topic/${PLANNED.id}`] : []), "/glossary"]) {
     await page.goto(url, { waitUntil: "networkidle" });
     const r = await new AxeBuilder({ page }).analyze();
     expect(serious(r), url).toEqual([]);
