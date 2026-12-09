@@ -1,0 +1,192 @@
+import { defineTopic, md } from "./_h";
+
+export default defineTopic({
+  id: "homology",
+  title: "Homology",
+  strand: "topology",
+  era: "rigor",
+  year: 1925,
+  yearNote: "Poincare 1895; Noether and Hopf's algebraic formulation, c. 1925.",
+  origin: "Noether, Hopf, Mayer",
+  prerequisites: ["fundamental-group"],
+  difficulty: 5,
+  summary: "Counting holes algebraically.",
+  minutes: 35,
+  objectives: [
+    "Explain the different kinds of holes that homology (a way of counting holes with algebra) counts.",
+    "Compute Betti numbers of a connected network of edges and the Euler characteristic of a surface.",
+    "Use the formula chi = b0 - b1 + b2 to check counts on a sphere, a torus and other surfaces.",
+  ],
+  lesson: md`
+> **In simple words.** Homology (a way of counting holes with algebra) sorts the holes in a shape by kind. It counts separate pieces, loops that cannot be filled in, and hollow insides. The method turns this counting into arithmetic, so it also works for shapes you cannot draw.
+
+## More than one kind of hole
+
+Look at three shapes: a ball, a donut and a pair of balls.
+
+- The ball is one piece with no hole.
+- The donut has a hole through the middle, which you can put a finger through.
+- A pair of balls is two separate pieces.
+
+Mathematicians count three different things. First, how many separate **pieces** there are. Second, how many independent **loop holes**, meaning loops that go around a gap and cannot be shrunk to a point. Third, how many hollow **insides**, like the air inside a basketball skin.
+
+We write these counts as $b_0$, $b_1$ and $b_2$. They are called **Betti numbers**, after Enrico Betti, who studied counts like these in the 1870s. The hollow shapes we use live on surfaces such as the skin of a ball or the skin of a donut.
+
+| Shape (surface) | pieces $b_0$ | loop holes $b_1$ | hollow insides $b_2$ |
+|---|---|---|---|
+| Sphere (skin of a ball) | 1 | 0 | 1 |
+| Torus (skin of a donut) | 1 | 2 | 1 |
+| Circle | 1 | 1 | 0 |
+
+Why does the donut skin have two loop holes? One loop goes around the hole through the middle. Another goes around the tube. Neither can be shrunk to a point while staying on the skin, and neither can be turned into the other.
+
+## Counting with a connected network
+
+Take a network made of dots (called vertices) joined by line segments (called edges). Suppose it is all in one piece. Then there is a neat way to count the independent loops.
+
+Start with just the dots, with no edges. Add edges one at a time. The first $V - 1$ edges needed to connect all $V$ dots together do not create a loop. Every extra edge creates exactly one new independent loop. So
+
+$$b_1 = E - (V - 1) = E - V + 1.$$
+
+**Worked example 1: a hollow triangle.** It has $V = 3$ dots and $E = 3$ edges, all connected. Then $b_1 = 3 - 3 + 1 = 1$. That matches the circle: one loop.
+
+**Worked example 2: a square with one diagonal.** Here $V = 4$ and $E = 5$. Then $b_1 = 5 - 4 + 1 = 2$. The two loops are the two triangles. But if we also fill in both triangles with solid faces, there are no loop holes left. A loop that bounds a filled face does not count as a hole.
+
+That idea is the heart of homology. A loop counts as a hole only if it is **not** the edge of some filled-in piece.
+
+## Faces, and the Euler characteristic
+
+Cover a shape with triangles. Count $V$ dots, $E$ edges and $F$ triangles. The number
+
+$$\chi = V - E + F$$
+
+is the **Euler characteristic**. Here is the great surprise: it equals an alternating sum of the Betti numbers,
+
+$$\chi = b_0 - b_1 + b_2.$$
+
+Check this on the skin of a hollow tetrahedron (a pyramid with four triangular faces). It has $V = 4$, $E = 6$, $F = 4$, so $\chi = 4 - 6 + 4 = 2$. The right side gives $1 - 0 + 1 = 2$. The two counts agree. For the skin of a cube, $8 - 12 + 6 = 2$ again, since it is also a sphere in disguise.
+
+For a donut skin, any triangle covering gives $\chi = 0$. The Betti numbers give $1 - 2 + 1 = 0$. Same answer, as it must be.
+
+> **Try it.** For a surface with $g$ donut-style holes (two holes is a double donut), the loop-hole count is $b_1 = 2g$ and $b_0 = b_2 = 1$. What is $\chi$? You get $1 - 2g + 1 = 2 - 2g$. For a double donut, $g = 2$, so $\chi = -2$.
+
+## Why this is a big deal
+
+The Betti numbers do not change if you stretch or bend the shape without tearing it. So they can tell two shapes apart. A sphere has $b_1 = 0$ and a donut has $b_1 = 2$, so no stretching can turn one into the other. This works for shapes in four or more dimensions, which nobody can draw, because it only needs counting and algebra.
+
+Henri Poincare began this idea in 1895. Emmy Noether and Heinz Hopf recast it around 1925 in the language of algebra. That made it far easier to compute and use.
+
+:::detailed
+### Chains, boundaries and the real definition
+
+**Chain complexes.** Cover a shape $X$ with simplices (points, segments, triangles, tetrahedra, and so on). Let $C_n$ be the free abelian group generated by the $n$-dimensional simplices, with a chosen orientation for each. The **boundary map** $\partial_n : C_n \to C_{n-1}$ sends a simplex to the signed sum of its faces. For a triangle $[v_0 v_1 v_2]$ it gives $[v_1 v_2] - [v_0 v_2] + [v_0 v_1]$. The key fact is $\partial_{n-1}\partial_n = 0$: the boundary of a boundary is empty.
+
+**Definition.** The $n$-th homology group is
+$$H_n(X) = \ker \partial_n \,/\, \operatorname{im} \partial_{n+1}.$$
+The kernel contains the **cycles** (chains with no boundary), and the image contains the **boundaries**. A loop is a hole exactly when it is a cycle that is not a boundary. The Betti number $b_n$ is the rank of $H_n(X)$ when it is a finitely generated abelian group.
+
+**Hollow triangle, in detail.** Here $C_0 = \mathbb{Z}^3$, $C_1 = \mathbb{Z}^3$ and $C_2 = 0$. The map $\partial_1$ is a $3 \times 3$ matrix of rank 2. Then $H_1 = \ker \partial_1 \cong \mathbb{Z}$ (the loop around the triangle), and $H_0 = \mathbb{Z}^3 / \operatorname{im}\partial_1 \cong \mathbb{Z}$, one piece. So $b_0 = b_1 = 1$.
+
+**Euler-Poincare formula.** $\chi = \sum (-1)^n \operatorname{rank} C_n = \sum (-1)^n b_n$. The second equality follows from rank-nullity applied to each $\partial_n$. In particular $\chi$ does not depend on the choice of covering.
+
+**Torsion.** Homology groups can have a finite part. The projective plane $\mathbb{RP}^2$ has $H_1 = \mathbb{Z}/2$: the loop is not a boundary, but twice that loop is. The Betti number $b_1$ is 0 there, even though a one-dimensional hole is detected. This is why mathematicians keep the whole group and not only the counts.
+
+**Invariance.** Homology groups are the same for spaces that can be deformed into each other (more exactly, for homotopy equivalent spaces). They do not depend on the covering used. Proving this is a main task of the subject and is not done here. The link to the fundamental group: $H_1(X)$ is the abelianisation of $\pi_1(X)$ for a connected space, which is why $H_1$ forgets how loops are ordered.
+
+**History, with caveats.** Poincare's 1895 paper *Analysis Situs* defined homology using chains, and his later supplements corrected gaps. Betti's name for the numbers was attached by Poincare. The step from counting numbers to groups is traditionally credited to Emmy Noether, who around 1925-26 pointed out the group structure in lectures and conversation. Heinz Hopf developed it in print, and Walther Mayer gave an abstract algebraic treatment around 1929. Historians describe the exact division of credit as shared and not fully settled.
+:::
+
+## Quick check
+
+1. A connected network has 6 dots and 9 edges. How many independent loops does it have? ||| $b_1 = E - V + 1 = 9 - 6 + 1 = 4$.
+2. What is $\chi$ for a sphere? ||| $\chi = b_0 - b_1 + b_2 = 1 - 0 + 1 = 2$.
+3. Why can a sphere and a donut skin not be stretched into each other? ||| A sphere has no loop holes ($b_1 = 0$) and a donut skin has two ($b_1 = 2$). Stretching does not change these counts.
+`,
+  problems: [
+    {
+      id: "homology-network",
+      kind: "numeric",
+      level: 1,
+      prompt: md`A connected network has $V = 6$ dots and $E = 9$ edges. How many independent loops $b_1$ does it have?`,
+      answer: 4,
+      hints: ["Use $b_1 = E - V + 1$ for a connected network."],
+      solution: md`$b_1 = 9 - 6 + 1 = 4$.`,
+    },
+    {
+      id: "homology-cube",
+      kind: "numeric",
+      level: 1,
+      prompt: md`The skin of a cube has 8 corners, 12 edges and 6 square faces. What is $\chi = V - E + F$?`,
+      answer: 2,
+      hints: ["Just compute $8 - 12 + 6$."],
+      solution: md`$\chi = 8 - 12 + 6 = 2$, the same value as for a sphere. The cube skin is a sphere in disguise.`,
+    },
+    {
+      id: "homology-torus-b1",
+      kind: "numeric",
+      level: 2,
+      prompt: md`A torus has $b_0 = 1$, $b_2 = 1$ and Euler characteristic $\chi = 0$. Use $\chi = b_0 - b_1 + b_2$ to find $b_1$.`,
+      answer: 2,
+      hints: ["Rearrange: $b_1 = b_0 + b_2 - \\chi$."],
+      solution: md`$0 = 1 - b_1 + 1$, so $b_1 = 2$. These are the two loops: around the hole and around the tube.`,
+    },
+    {
+      id: "homology-genus",
+      kind: "symbolic",
+      level: 3,
+      prompt: md`A surface with $g$ donut-style holes has $b_0 = 1$, $b_1 = 2g$ and $b_2 = 1$. Write its Euler characteristic $\chi$ in terms of $g$.`,
+      answer: "2-2g",
+      variables: ["g"],
+      hints: ["Use $\\chi = b_0 - b_1 + b_2$."],
+      solution: md`$\chi = 1 - 2g + 1 = 2 - 2g$. For $g = 0$ (sphere) we get 2; for $g = 1$ (torus) we get 0.`,
+    },
+    {
+      id: "homology-kinds",
+      kind: "choice",
+      level: 2,
+      prompt: md`Which shape has $b_1 = 0$ and $b_2 = 1$?`,
+      options: ["The circle", "The torus", "The sphere (skin of a ball)", "Two separate circles"],
+      correct: 2,
+      hints: ["Which shape has a hollow inside but no loop that fails to shrink?"],
+      solution: md`The sphere has one hollow inside ($b_2 = 1$) and every loop on it shrinks to a point ($b_1 = 0$). The circle has $b_1 = 1$ and $b_2 = 0$. The torus has $b_1 = 2$. Two circles have $b_0 = 2$ and $b_1 = 2$.`,
+    },
+    {
+      id: "homology-boundary",
+      kind: "choice",
+      level: 2,
+      prompt: md`In homology, when does a loop count as a hole?`,
+      options: [
+        "Always, whenever it is a closed loop.",
+        "When it is a closed loop that is not the edge of a filled-in piece.",
+        "Only when it has an even number of edges.",
+        "When it is the edge of a filled-in piece.",
+      ],
+      correct: 1,
+      hints: ["Recall the square with a diagonal whose two triangles are filled in."],
+      solution: md`A loop is a hole exactly when it is a cycle that is not a boundary, which means it is not the edge of any filled-in piece. A loop that bounds a filled face can be shrunk away.`,
+    },
+  ],
+  sheet: {
+    formulas: [
+      { name: "Loops in a connected network", tex: "b_1 = E - V + 1" },
+      { name: "Euler characteristic", tex: "\\chi = V - E + F" },
+      { name: "Euler-Poincaré formula (surface)", tex: "\\chi = b_0 - b_1 + b_2" },
+      { name: "Definition of homology", tex: "H_n = \\ker \\partial_n / \\operatorname{im} \\partial_{n+1}" },
+    ],
+    keyIdeas: [
+      "Homology counts pieces (b0), loop holes (b1) and hollow insides (b2) separately.",
+      "A loop is a hole only when it is not the boundary of something filled in.",
+      "chi = V - E + F equals b0 - b1 + b2 for any covering of the same shape.",
+    ],
+    pitfalls: [
+      "There is more than one kind of hole; a loop hole and a hollow inside are counted separately.",
+      "Homology groups can have torsion, which the Betti numbers alone do not see.",
+      "Betti numbers do not tell every shape apart: different shapes can share them.",
+    ],
+  },
+  glossary: [
+    { term: "homology group", plain: "A list of numbers or groups that counts the holes of each kind in a shape.", definition: "The group H_n of n-dimensional cycles modulo n-dimensional boundaries.", etymology: "Greek homologos, 'agreeing', from homos, 'same', and logos, 'ratio, word'.", origin: "Poincare introduced the idea in Analysis Situs in 1895; Noether and Hopf recast it in algebraic form around 1925." },
+    { term: "Betti number", plain: "A count of the independent holes of one kind in a shape.", definition: "The rank of the n-th homology group, written b_n.", origin: "Named by Poincare in honour of Enrico Betti, who studied such counts in the 1870s." },
+    { term: "boundary map", plain: "The rule that sends a piece, like a triangle, to the edges around it.", definition: "The linear map from n-dimensional chains to (n-1)-dimensional chains, with boundary-of-boundary equal to zero." },
+  ],
+});
