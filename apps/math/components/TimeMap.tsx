@@ -1,46 +1,66 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useEffectEvent, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type Ref } from "react";
 import { ERAS, STRAND_BY_KEY, STRAND_META, DIFFICULTY_LABEL, formatYear } from "@/content/meta";
 import { computeLayout, edgePath, shortTitle } from "@/lib/layout";
 import type { TopicMeta } from "@/lib/meta";
 import type { Strand } from "@/lib/schema";
+import { ancestors, dependentsOf, descendants, learnableNow, topicState, type TopicState } from "@/lib/chain";
 import { rulerTicks, scaleNote } from "@/lib/timescale";
 import { gsap, prefersReducedMotion, useGSAP } from "@/lib/gsap";
-import { isUnlocked, progress, useProgress } from "@/lib/store";
+import { progress, useProgress } from "@/lib/store";
+import { FocusPanel } from "@/components/FocusPanel";
+import { VerticalTimeline } from "@/components/VerticalTimeline";
 
 const ZOOM_MIN = 0.4;
 const ZOOM_MAX = 3;
 const clampZoom = (z: number) => Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, +z.toFixed(3)));
+const TIERS = [1, 2, 3, 4, 5] as const;
+const TIER_SHORT: Record<number, string> = { 1: "Elementary", 2: "School", 3: "Undergrad", 4: "Advanced", 5: "Graduate" };
 
-export function TimeMap({ topics }: { topics: TopicMeta[] }) {
+export interface TimeMapHandle {
+  /** Select a topic: opens the focus panel, highlights its chain and scrolls it into view. */
+  focusTopic(id: string): void;
+  /** Show only one branch of mathematics (others collapse) and scroll to it. */
+  showBranch(strand: Strand): void;
+  /** Bring the map into view. */
+  scrollToMap(): void;
+}
+
+export function TimeMap({ topics, ref }: { topics: TopicMeta[]; ref?: Ref<TimeMapHandle> }) {
   const { completed, prefs } = useProgress();
   const byId = useMemo(() => Object.fromEntries(topics.map((t) => [t.id, t])), [topics]);
-  const dependents = useMemo(() => {
-    const m: Record<string, string[]> = {};
-    for (const t of topics) for (const p of t.prerequisites) (m[p] ??= []).push(t.id);
-    return m;
-  }, [topics]);
+  const dependents = useMemo(() => dependentsOf(topics), [topics]);
 
   const [view, setViewState] = useState<"map" | "list">("map");
   const [hidden, setHidden] = useState<Set<Strand>>(new Set());
+  const [collapsed, setCollapsedState] = useState<Set<Strand>>(new Set());
+  const [tiers, setTiers] = useState<Set<number>>(new Set(TIERS));
   const [lessonsOnly, setLessonsOnly] = useState(false);
+  const [learnOnly, setLearnOnly] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [active, setActive] = useState<string | null>(null);
+  const [selected, setSelected] = useState<string | null>(null);
   const [focusId, setFocusId] = useState<string>("tally-counting");
   const [cursorYear, setCursorYear] = useState<number | null>(null);
   const [scroll, setScroll] = useState({ left: 0, width: 1, client: 1 });
   const scrollRef = useRef<HTMLDivElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
+  const sectionRef = useRef<HTMLElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const anchorRef = useRef<{ year: number; px: number } | null>(null);
+  const pendingScroll = useRef<string | null>(null);
+  const urlReady = useRef(false);
+  const collapsedLoaded = useRef(false);
 
-  const layout = useMemo(() => computeLayout(topics, { zoom }), [topics, zoom]);
+  const layout = useMemo(() => computeLayout(topics, { zoom, collapsed }), [topics, zoom, collapsed]);
   const { scale } = layout;
   const ticks = useMemo(() => rulerTicks(scale), [scale]);
+  const spanStart = scale.segments[0].start;
+  const spanEnd = scale.segments[scale.segments.length - 1].end;
 
-  // Remember the preferred view; small screens default to the list.
+  // ----- view preference: small screens default to the vertical timeline -----
   useEffect(() => {
     const preferred = prefs.view ?? (window.matchMedia("(max-width: 800px)").matches ? "list" : "map");
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -51,23 +71,32 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
     progress.setView(v);
   };
 
-  const visible = useCallback((t: TopicMeta) => !hidden.has(t.strand) && (!lessonsOnly || t.status === "available"), [hidden, lessonsOnly]);
+  // ----- collapsed branches are remembered -----
+  useEffect(() => {
+    if (collapsedLoaded.current || !prefs.collapsed) return;
+    collapsedLoaded.current = true;
+    setCollapsedState(new Set(prefs.collapsed as Strand[]));
+  }, [prefs.collapsed]);
+  const setCollapsed = (next: Set<Strand>) => {
+    collapsedLoaded.current = true;
+    setCollapsedState(next);
+    progress.setCollapsed([...next]);
+  };
 
-  const stateOf = useCallback(
-    (t: TopicMeta): "done" | "ready" | "locked" | "planned" => {
-      if (t.status === "planned") return "planned";
-      if (completed[t.id]) return "done";
-      return isUnlocked(t.prerequisites, completed) ? "ready" : "locked";
-    },
-    [completed],
+  // ----- derived state -----
+  const stateOf = useCallback((t: TopicMeta): TopicState => topicState(t, completed), [completed]);
+  const learnableCount = useMemo(() => topics.filter((t) => learnableNow(t, completed)).length, [topics, completed]);
+  const visible = useCallback(
+    (t: TopicMeta) =>
+      !hidden.has(t.strand) && (!lessonsOnly || t.status === "available") && tiers.has(t.difficulty) && (!learnOnly || learnableNow(t, completed)),
+    [hidden, lessonsOnly, tiers, learnOnly, completed],
   );
+  const nextUp = useMemo(() => topics.find((t) => learnableNow(t, completed)), [topics, completed]);
 
-  const nextUp = useMemo(
-    () => topics.find((t) => t.status === "available" && !completed[t.id] && isUnlocked(t.prerequisites, completed)),
-    [topics, completed],
-  );
+  const up = useMemo(() => (selected ? ancestors(selected, byId) : new Set<string>()), [selected, byId]);
+  const down = useMemo(() => (selected ? descendants(selected, dependents) : new Set<string>()), [selected, dependents]);
 
-  // ----- Intro animation (respects reduced motion) -----
+  // ----- intro animation (skipped for reduced motion) -----
   useGSAP(
     () => {
       if (view !== "map" || prefersReducedMotion()) return;
@@ -84,7 +113,7 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
     { scope: rootRef, dependencies: [view] },
   );
 
-  // ----- Scroll sync -----
+  // ----- scroll sync -----
   const syncScroll = useCallback(() => {
     const el = scrollRef.current;
     if (!el) return;
@@ -92,9 +121,15 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
   }, []);
   useEffect(() => {
     syncScroll();
+    const el = scrollRef.current;
+    const ro = typeof ResizeObserver !== "undefined" && el ? new ResizeObserver(syncScroll) : null;
+    if (el) ro?.observe(el);
     window.addEventListener("resize", syncScroll);
-    return () => window.removeEventListener("resize", syncScroll);
-  }, [syncScroll, view, zoom]);
+    return () => {
+      ro?.disconnect();
+      window.removeEventListener("resize", syncScroll);
+    };
+  }, [syncScroll, view, zoom, selected]);
 
   // Keep the year under the anchor fixed when the zoom changes.
   useLayoutEffect(() => {
@@ -106,32 +141,118 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
     syncScroll();
   }, [scale, syncScroll]);
 
-  const changeZoom = (next: number) => {
-    const z = clampZoom(next);
-    if (z === zoom) return;
-    const el = scrollRef.current;
-    if (el) {
-      const px = el.clientWidth / 2;
-      anchorRef.current = { year: scale.yearOf(el.scrollLeft + px), px };
-    }
-    setZoom(z);
-  };
-
-  const scrollToX = (x: number, behavior: ScrollBehavior = prefersReducedMotion() ? "auto" : "smooth") => {
-    scrollRef.current?.scrollTo({ left: Math.max(0, x), behavior });
-  };
+  const behavior = (): ScrollBehavior => (prefersReducedMotion() ? "auto" : "smooth");
+  const scrollToX = (x: number, b: ScrollBehavior = behavior()) => scrollRef.current?.scrollTo({ left: Math.max(0, x), behavior: b });
   const jumpTo = (x: number) => scrollToX(x - 20);
-
   const centerYearAt = (year: number) => {
     const el = scrollRef.current;
     if (el) scrollToX(scale.xOf(year) - el.clientWidth / 2);
   };
 
-  // ----- Which era is centred in view -----
-  const centerX = scroll.left + scroll.client / 2;
-  const currentBand = layout.bands.find((b) => centerX >= b.x0 && centerX < b.x1) ?? layout.bands[0];
+  /** Zoom around a year kept under `px` (defaults to the middle of the viewport). */
+  const zoomAround = (next: number, px?: number) => {
+    const z = clampZoom(next);
+    if (z === zoom) return;
+    const el = scrollRef.current;
+    if (el) {
+      const at = px ?? el.clientWidth / 2;
+      anchorRef.current = { year: scale.yearOf(el.scrollLeft + at), px: at };
+    }
+    setZoom(z);
+  };
 
-  // ----- Year cursor -----
+  // ----- which era is centred in view -----
+  const centerX = scroll.left + scroll.client / 2;
+  const bandIndex = Math.max(0, layout.bands.findIndex((b) => centerX >= b.x0 && centerX < b.x1));
+  const currentBand = layout.bands[bandIndex] ?? layout.bands[0];
+
+  // ----- selection -----
+  const selectTopic = useCallback(
+    (id: string, opts: { scroll?: boolean } = {}) => {
+      const t = byId[id];
+      if (!t) return;
+      setSelected(id);
+      setFocusId(id);
+      setHidden((h) => {
+        if (!h.has(t.strand)) return h;
+        const n = new Set(h);
+        n.delete(t.strand);
+        return n;
+      });
+      if (collapsed.has(t.strand)) {
+        const n = new Set(collapsed);
+        n.delete(t.strand);
+        setCollapsed(n);
+      }
+      if (layout.nodes[id]?.cluster) {
+        anchorRef.current = { year: t.year, px: (scrollRef.current?.clientWidth ?? 800) / 2 };
+        setZoom((z) => clampZoom(Math.max(1, z)));
+      }
+      if (opts.scroll !== false) pendingScroll.current = id;
+    },
+    [byId, collapsed, layout],
+  );
+  const clearSelection = useCallback(() => setSelected(null), []);
+
+  // Scroll a requested topic into view once it is rendered.
+  useLayoutEffect(() => {
+    const id = pendingScroll.current;
+    if (!id) return;
+    const sel = view === "map" ? `[data-node="${id}"]` : `[data-vcard="${id}"]`;
+    const el = rootRef.current?.querySelector<Element>(sel);
+    if (!el) return;
+    pendingScroll.current = null;
+    el.scrollIntoView({ block: "center", inline: "center", behavior: behavior() });
+  });
+
+  useImperativeHandle(ref, () => ({
+    focusTopic: (id) => selectTopic(id),
+    showBranch: (strand) => {
+      const first = topics.filter((t) => t.strand === strand).sort((a, b) => a.year - b.year)[0];
+      setHidden(new Set());
+      setCollapsed(new Set(STRAND_META.map((s) => s.key).filter((k) => k !== strand)));
+      setSelected(null);
+      if (view !== "map") setView("map");
+      if (first) pendingScroll.current = first.id;
+    },
+    scrollToMap: () => (sectionRef.current ?? rootRef.current)?.scrollIntoView({ block: "start", behavior: behavior() }),
+  }));
+
+  // ----- URL state: ?t=<topic>&y=<year> -----
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const t = q.get("t");
+    const y = q.get("y");
+    if (t && byId[t]) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setSelected(t);
+      setFocusId(t);
+      pendingScroll.current = t;
+    }
+    if (y !== null && y !== "" && Number.isFinite(Number(y))) {
+      const yr = Math.round(Math.min(spanEnd, Math.max(spanStart, Number(y))));
+      setCursorYear(yr);
+      if (!t) {
+        const el = scrollRef.current;
+        if (el) el.scrollLeft = Math.max(0, scale.xOf(yr) - el.clientWidth / 2);
+      }
+    }
+    urlReady.current = true;
+    // read once on mount
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  useEffect(() => {
+    if (!urlReady.current) return;
+    const url = new URL(window.location.href);
+    if (selected) url.searchParams.set("t", selected);
+    else url.searchParams.delete("t");
+    if (cursorYear !== null) url.searchParams.set("y", String(cursorYear));
+    else url.searchParams.delete("y");
+    const next = url.pathname + url.search + url.hash;
+    if (next !== window.location.pathname + window.location.search + window.location.hash) window.history.replaceState(window.history.state, "", next);
+  }, [selected, cursorYear]);
+
+  // ----- year cursor -----
   const nearest = useMemo(() => {
     if (cursorYear === null) return null;
     let best: TopicMeta | null = null;
@@ -145,44 +266,105 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
     if (!rect) return;
     setCursorYear(Math.round(scale.yearOf(clientX - rect.left)));
   };
-  const dragging = useRef(false);
+  const rulerDrag = useRef(false);
   const onRulerDown = (e: React.PointerEvent<SVGRectElement>) => {
-    dragging.current = true;
+    rulerDrag.current = true;
     e.currentTarget.setPointerCapture(e.pointerId);
     cursorFromPointer(e.clientX);
   };
   const onRulerMove = (e: React.PointerEvent<SVGRectElement>) => {
-    if (dragging.current) cursorFromPointer(e.clientX);
+    if (rulerDrag.current) cursorFromPointer(e.clientX);
   };
   const onRulerUp = (e: React.PointerEvent<SVGRectElement>) => {
-    dragging.current = false;
+    rulerDrag.current = false;
     if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
   };
   const onCursorKey = (e: React.KeyboardEvent) => {
     if (cursorYear === null) return;
     const seg = scale.segmentAt(cursorYear);
-    const step = Math.max(1, Math.round(10 / seg.ppy / zoom)) * (e.shiftKey ? 10 : 1);
+    const step = Math.max(1, Math.round(10 / seg.ppy)) * (e.shiftKey ? 10 : 1);
     let next = cursorYear;
     if (e.key === "ArrowRight" || e.key === "ArrowUp") next += step;
     else if (e.key === "ArrowLeft" || e.key === "ArrowDown") next -= step;
-    else if (e.key === "Home") next = scale.segments[0].start;
-    else if (e.key === "End") next = scale.segments[scale.segments.length - 1].end;
+    else if (e.key === "Home") next = spanStart;
+    else if (e.key === "End") next = spanEnd;
     else return;
     e.preventDefault();
     e.stopPropagation();
-    setCursorYear(Math.round(next));
+    setCursorYear(Math.round(Math.min(spanEnd, Math.max(spanStart, next))));
   };
 
-  // ----- Related set for highlighting -----
-  const related = useMemo(() => {
-    if (!active) return null;
-    const s = new Set<string>([active]);
-    for (const p of byId[active]?.prerequisites ?? []) s.add(p);
-    for (const d of dependents[active] ?? []) s.add(d);
-    return s;
-  }, [active, byId, dependents]);
+  // ----- pan (mouse drag), pinch (two touches) and wheel / trackpad zoom -----
+  const pan = useRef<{ x: number; left: number; id: number; moved: boolean } | null>(null);
+  const justPanned = useRef(false);
+  const touches = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<{ dist: number; zoom: number } | null>(null);
 
-  // ----- Keyboard navigation (roving tabindex) -----
+  const onScrollPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    if (e.pointerType === "touch") {
+      touches.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (touches.current.size === 2) {
+        const [a, b] = [...touches.current.values()];
+        pinch.current = { dist: Math.hypot(a.x - b.x, a.y - b.y), zoom };
+      }
+      return;
+    }
+    if (e.button !== 0) return;
+    if ((e.target as Element).closest("[data-node],[data-cluster],[role=slider],[data-testid=ruler-hit]")) return;
+    pan.current = { x: e.clientX, left: el.scrollLeft, id: e.pointerId, moved: false };
+  };
+  const onScrollPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    if (e.pointerType === "touch") {
+      if (!touches.current.has(e.pointerId)) return;
+      touches.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (touches.current.size === 2 && pinch.current) {
+        const [a, b] = [...touches.current.values()];
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        const mid = (a.x + b.x) / 2 - el.getBoundingClientRect().left;
+        zoomAround(pinch.current.zoom * (dist / (pinch.current.dist || 1)), mid);
+      }
+      return;
+    }
+    const p = pan.current;
+    if (!p || p.id !== e.pointerId) return;
+    const dx = e.clientX - p.x;
+    if (!p.moved && Math.abs(dx) > 4) {
+      p.moved = true;
+      el.setPointerCapture(e.pointerId);
+    }
+    if (p.moved) el.scrollLeft = p.left - dx;
+  };
+  const onScrollPointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+    touches.current.delete(e.pointerId);
+    if (touches.current.size < 2) pinch.current = null;
+    const p = pan.current;
+    if (p && p.id === e.pointerId) {
+      justPanned.current = p.moved;
+      pan.current = null;
+      if (scrollRef.current?.hasPointerCapture(e.pointerId)) scrollRef.current.releasePointerCapture(e.pointerId);
+      if (p.moved) window.setTimeout(() => (justPanned.current = false), 0);
+    }
+  };
+  const onWheel = useEffectEvent((e: WheelEvent) => {
+    if (!(e.ctrlKey || e.metaKey)) return; // plain wheel scrolls the page; ctrl/cmd or trackpad pinch zooms
+    e.preventDefault();
+    const el = scrollRef.current;
+    if (!el) return;
+    zoomAround(zoom * Math.exp(-e.deltaY * 0.01), e.clientX - el.getBoundingClientRect().left);
+  });
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const h = (e: WheelEvent) => onWheel(e);
+    el.addEventListener("wheel", h, { passive: false });
+    return () => el.removeEventListener("wheel", h);
+  }, [view]);
+
+  // ----- keyboard -----
   const ordered = useMemo(
     () => [...topics].sort((a, b) => layout.nodes[a.id].x - layout.nodes[b.id].x || layout.nodes[a.id].y - layout.nodes[b.id].y),
     [topics, layout],
@@ -193,9 +375,29 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
     el?.focus({ preventScroll: false });
   };
   const onKey = (e: React.KeyboardEvent) => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    switch (e.key) {
+      case "+":
+      case "=":
+        e.preventDefault();
+        zoomAround(zoom * 1.25);
+        return;
+      case "-":
+      case "_":
+        e.preventDefault();
+        zoomAround(zoom / 1.25);
+        return;
+      case "[":
+      case "]": {
+        e.preventDefault();
+        const i = Math.min(layout.bands.length - 1, Math.max(0, bandIndex + (e.key === "]" ? 1 : -1)));
+        jumpTo(layout.bands[i].x0);
+        return;
+      }
+    }
     const cur = layout.nodes[focusId];
     if (!cur) return;
-    const vis = ordered.filter((t) => visible(t) && !layout.nodes[t.id].cluster);
+    const vis = ordered.filter((t) => visible(t) && !layout.nodes[t.id].cluster && !collapsed.has(t.strand));
     let target: TopicMeta | undefined;
     const idx = vis.findIndex((t) => t.id === focusId);
     switch (e.key) {
@@ -240,6 +442,19 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
       else n.add(s);
       return n;
     });
+  const toggleTier = (d: number) =>
+    setTiers((cur) => {
+      const n = new Set(cur);
+      if (n.has(d)) n.delete(d);
+      else n.add(d);
+      return n.size === 0 ? new Set(TIERS) : n;
+    });
+  const toggleCollapsed = (s: Strand) => {
+    const n = new Set(collapsed);
+    if (n.has(s)) n.delete(s);
+    else n.add(s);
+    setCollapsed(n);
+  };
 
   const frontierX = useMemo(() => {
     let m = 0;
@@ -247,18 +462,42 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
     return m;
   }, [topics, completed, layout]);
 
-  const activeTopic = active ? byId[active] : undefined;
+  // highlight set: the selected chain wins over hover
+  const related = useMemo(() => {
+    if (selected) return new Set<string>([selected, ...up, ...down]);
+    if (!active) return null;
+    const s = new Set<string>([active]);
+    for (const p of byId[active]?.prerequisites ?? []) s.add(p);
+    for (const d of dependents[active] ?? []) s.add(d);
+    return s;
+  }, [selected, up, down, active, byId, dependents]);
+
+  const activeTopic = active ? byId[active] : selected ? byId[selected] : undefined;
+  const selectedTopic = selected ? byId[selected] : undefined;
   const W = layout.width;
   const H = layout.height;
   const rulerY = 62;
+  const anyCollapsed = collapsed.size > 0;
 
   const zoomIntoCluster = (from: number, to: number) => {
-    const target = Math.max(1, zoom);
     const mid = (from + to) / 2;
     anchorRef.current = { year: mid, px: (scrollRef.current?.clientWidth ?? 800) / 2 };
-    setZoom(clampZoom(target));
+    setZoom(clampZoom(Math.max(1, zoom)));
     setCursorYear(Math.round(mid));
   };
+
+  const panel = selectedTopic && (
+    <FocusPanel
+      topic={selectedTopic}
+      byId={byId}
+      dependents={dependents}
+      completed={completed}
+      chain={{ up: up.size, down: down.size }}
+      onPick={(id) => selectTopic(id)}
+      onClose={clearSelection}
+      variant={view === "map" ? "dock" : "sheet"}
+    />
+  );
 
   return (
     <div ref={rootRef} className="mx-auto w-full max-w-[1500px] px-3 sm:px-5">
@@ -268,46 +507,53 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
           <button type="button" className="btn rounded-none border-0" aria-pressed={view === "map"} onClick={() => setView("map")}>
             Map
           </button>
-          <button type="button" className="btn rounded-none border-0" aria-pressed={view === "list"} onClick={() => setView("list")}>
-            List
+          <button type="button" className="btn rounded-none border-0" aria-pressed={view === "list"} onClick={() => setView("list")} data-testid="view-timeline">
+            Timeline
           </button>
         </div>
         <button type="button" className="btn" aria-pressed={lessonsOnly} onClick={() => setLessonsOnly((v) => !v)}>
           Lessons ready
         </button>
+        <button type="button" className="btn" aria-pressed={learnOnly} onClick={() => setLearnOnly((v) => !v)} data-testid="learnable-toggle">
+          Learnable now ({learnableCount})
+        </button>
         {view === "map" && (
           <div className="flex items-center gap-1" role="group" aria-label="Zoom">
-            <button type="button" className="btn" aria-label="Zoom out" onClick={() => changeZoom(zoom / 1.25)}>
+            <button type="button" className="btn" aria-label="Zoom out" onClick={() => zoomAround(zoom / 1.25)}>
               −
             </button>
             <span className="w-12 text-center font-mono text-xs text-dim" aria-live="polite" data-testid="zoom-level">
               {Math.round(zoom * 100)}%
             </span>
-            <button type="button" className="btn" aria-label="Zoom in" onClick={() => changeZoom(zoom * 1.25)}>
+            <button type="button" className="btn" aria-label="Zoom in" onClick={() => zoomAround(zoom * 1.25)}>
               +
             </button>
           </div>
         )}
-        {view === "map" && (
-          <label className="flex items-center gap-2 font-mono text-xs text-dim">
-            Go to year
-            <input
-              type="number"
-              inputMode="numeric"
-              aria-label="Go to year (negative numbers are BCE)"
-              placeholder="e.g. -300"
-              className="w-28 rounded border border-line bg-panel px-2 py-1 text-chalk"
-              data-testid="year-input"
-              onKeyDown={(e) => {
-                if (e.key !== "Enter") return;
-                const v = Number((e.target as HTMLInputElement).value);
-                if (!Number.isFinite(v) || (e.target as HTMLInputElement).value === "") return;
-                const y = Math.min(scale.segments[scale.segments.length - 1].end, Math.max(scale.segments[0].start, Math.round(v)));
-                setCursorYear(y);
-                centerYearAt(y);
-              }}
-            />
-          </label>
+        <label className="flex items-center gap-2 font-mono text-xs text-dim">
+          Go to year
+          <input
+            type="number"
+            inputMode="numeric"
+            aria-label="Go to year (negative numbers are BCE)"
+            placeholder="e.g. -300"
+            className="w-28 rounded border border-line bg-panel px-2 py-1 text-chalk"
+            data-testid="year-input"
+            onKeyDown={(e) => {
+              if (e.key !== "Enter") return;
+              const raw = (e.target as HTMLInputElement).value;
+              const v = Number(raw);
+              if (raw === "" || !Number.isFinite(v)) return;
+              const y = Math.min(spanEnd, Math.max(spanStart, Math.round(v)));
+              setCursorYear(y);
+              if (view === "map") centerYearAt(y);
+            }}
+          />
+        </label>
+        {anyCollapsed && (
+          <button type="button" className="btn" onClick={() => setCollapsed(new Set())} data-testid="expand-all">
+            Expand all branches
+          </button>
         )}
         {nextUp && (
           <Link href={`/topic/${nextUp.id}`} className="btn btn-primary ml-auto" data-testid="next-up">
@@ -316,7 +562,7 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
         )}
       </div>
 
-      <div className="no-print mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Filter by branch of mathematics">
+      <div className="no-print mb-2 flex flex-wrap gap-1.5" role="group" aria-label="Filter by branch of mathematics">
         {STRAND_META.map((s) => (
           <button
             key={s.key}
@@ -330,6 +576,28 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
             {s.short}
           </button>
         ))}
+      </div>
+      <div className="no-print mb-3 flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by difficulty">
+        <span className="label mr-1">Difficulty</span>
+        {TIERS.map((d) => (
+          <button
+            key={d}
+            type="button"
+            className="chip"
+            aria-pressed={tiers.has(d)}
+            onClick={() => toggleTier(d)}
+            title={DIFFICULTY_LABEL[d]}
+            data-testid={`tier-${d}`}
+            style={{ opacity: tiers.has(d) ? 1 : 0.45 }}
+          >
+            {d} · {TIER_SHORT[d]}
+          </button>
+        ))}
+        {learnOnly && learnableCount === 0 && (
+          <span className="font-mono text-[0.7rem] text-faint" role="status">
+            Nothing is ready yet. Finish a lesson to unlock the next ones.
+          </span>
+        )}
       </div>
 
       {/* ---------- Number line of time ---------- */}
@@ -360,7 +628,6 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                 </button>
               );
             })}
-            {/* viewport window */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-y-0 rounded border-2 border-cyan/80 bg-cyan/10"
@@ -370,94 +637,118 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
           <Minimap layout={layout} topics={topics} scroll={scroll} onSeek={(x) => scrollToX(x - scroll.client / 2, "auto")} completed={completed} />
           <p className="mt-1 font-mono text-[0.68rem] text-faint" role="status">
             Viewing {currentBand.name}: {formatYear(currentBand.start)} to {formatYear(currentBand.end)}. Position is to scale: each era has its own
-            labelled scale (see the ruler), and the scale changes only at the dashed era lines.
+            labelled scale (see the ruler), and the scale changes only at the dashed era lines. Drag to pan, Ctrl or pinch to zoom, [ and ] jump eras.
           </p>
         </nav>
       )}
 
-      {view === "map" && (
-        <div className="no-print mb-3 grid gap-3 md:grid-cols-[1fr_minmax(0,22rem)]">
-          <div className="card min-h-[104px] p-3.5" aria-live="polite" data-testid="preview">
-            {activeTopic ? (
-              <>
-                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                  <h2 className="font-display text-xl font-semibold">{activeTopic.title}</h2>
-                  <span className="font-mono text-xs text-amber">{formatYear(activeTopic.year)}</span>
-                  <span className="font-mono text-xs text-faint">{STRAND_BY_KEY[activeTopic.strand].name}</span>
-                  <span className="font-mono text-xs text-faint">
-                    {DIFFICULTY_LABEL[activeTopic.difficulty]} · {activeTopic.status === "available" ? `${activeTopic.problemCount} problems` : "lesson planned"}
-                  </span>
-                </div>
-                <p className="mt-1 max-w-3xl text-[0.98rem] text-dim">{activeTopic.summary}</p>
-                <p className="mt-1 font-mono text-[0.72rem] text-faint">
-                  {activeTopic.origin}
-                  {activeTopic.prerequisites.length > 0 && (
-                    <>
-                      {" · needs: "}
-                      {activeTopic.prerequisites.map((p) => `${completed[p] ? "✓ " : ""}${byId[p]?.title ?? p}`).join(", ")}
-                    </>
-                  )}
-                </p>
-              </>
-            ) : (
-              <p className="text-dim">
-                Hover, tap or focus a topic to preview it. Use the arrow keys to move along time (left and right) or between branches (up and
-                down), and press Enter to open a topic. Amber lines show what you have already connected.
-              </p>
-            )}
-          </div>
-          <div className="card p-3.5" data-testid="cursor-readout" aria-live="polite">
-            <p className="label">Year cursor</p>
-            {cursorYear === null || !nearest ? (
-              <p className="mt-1 text-sm text-dim">Click or drag along the ruler to place a year cursor, or type a year above.</p>
-            ) : (
-              <>
-                <p className="mt-1 font-display text-2xl font-semibold text-amber" data-testid="cursor-year">
-                  {formatYear(cursorYear)}
-                </p>
-                <p className="text-sm text-dim">{nearest.era.name}</p>
-                {nearest.topic && (
-                  <p className="mt-1 text-sm text-dim">
-                    Nearest topic: <Link className="text-cyan underline underline-offset-2" href={`/topic/${nearest.topic.id}`}>{nearest.topic.title}</Link> (
-                    {STRAND_BY_KEY[nearest.topic.strand].short}, {formatYear(nearest.topic.year)})
-                  </p>
+      <div className="no-print mb-3 grid gap-3 md:grid-cols-[1fr_minmax(0,22rem)]">
+        <div className="card h-[148px] overflow-hidden p-3.5 md:h-[132px]" aria-live="polite" data-testid="preview">
+          {activeTopic ? (
+            <>
+              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <h2 className="font-display text-xl font-semibold">{activeTopic.title}</h2>
+                <span className="font-mono text-xs text-amber">{formatYear(activeTopic.year)}</span>
+                <span className="font-mono text-xs text-faint">{STRAND_BY_KEY[activeTopic.strand].name}</span>
+                <span className="font-mono text-xs text-faint">
+                  {DIFFICULTY_LABEL[activeTopic.difficulty]} · {activeTopic.status === "available" ? `${activeTopic.problemCount} problems` : "lesson planned"}
+                </span>
+              </div>
+              <p className="mt-1 max-w-3xl text-[0.98rem] text-dim">{activeTopic.summary}</p>
+              <p className="mt-1 font-mono text-[0.72rem] text-faint">
+                {activeTopic.origin}
+                {activeTopic.prerequisites.length > 0 && (
+                  <>
+                    {" · needs: "}
+                    {activeTopic.prerequisites.map((p) => `${completed[p] ? "✓ " : ""}${byId[p]?.title ?? p}`).join(", ")}
+                  </>
                 )}
-                <button type="button" className="btn mt-2" onClick={() => setCursorYear(null)}>
-                  Clear cursor
-                </button>
-              </>
-            )}
-          </div>
+              </p>
+            </>
+          ) : (
+            <p className="text-dim">
+              Select a topic to open its focus panel: prerequisites, what it unlocks, and its whole chain highlighted back to counting. Arrow keys move
+              along time (left and right) and between branches (up and down); Enter selects; + and − zoom; Escape closes.
+            </p>
+          )}
         </div>
-      )}
+        <div className="card p-3.5" data-testid="cursor-readout" aria-live="polite">
+          <p className="label">Year cursor</p>
+          {cursorYear === null || !nearest ? (
+            <p className="mt-1 text-sm text-dim">Click or drag along the ruler to place a year cursor, or type a year above.</p>
+          ) : (
+            <>
+              <p className="mt-1 font-display text-2xl font-semibold text-amber" data-testid="cursor-year">
+                {formatYear(cursorYear)}
+              </p>
+              <p className="text-sm text-dim">{nearest.era.name}</p>
+              {nearest.topic && (
+                <p className="mt-1 text-sm text-dim">
+                  Nearest topic:{" "}
+                  <button type="button" className="text-cyan underline underline-offset-2" onClick={() => selectTopic(nearest.topic!.id)}>
+                    {nearest.topic.title}
+                  </button>{" "}
+                  ({STRAND_BY_KEY[nearest.topic.strand].short}, {formatYear(nearest.topic.year)})
+                </p>
+              )}
+              <button type="button" className="btn mt-2" onClick={() => setCursorYear(null)}>
+                Clear cursor
+              </button>
+            </>
+          )}
+        </div>
+      </div>
 
       {/* ---------- MAP ---------- */}
       {view === "map" && (
-        <section aria-label="Dependency map of mathematics, in chronological order" className="card overflow-hidden">
+        <section ref={sectionRef} aria-label="Dependency map of mathematics, in chronological order" className="card overflow-hidden" onKeyDown={onKey}>
           <div className="flex">
-            <div className="sticky left-0 z-10 w-[84px] shrink-0 border-r border-line bg-ink/95 sm:w-[112px]" style={{ height: H }} aria-hidden="true">
+            <div className="sticky left-0 z-10 w-[84px] shrink-0 border-r border-line bg-ink/95 sm:w-[112px]" style={{ height: H }} role="group" aria-label="Branches. Collapse or expand a branch.">
               {layout.lanes.map((l) => {
                 const s = STRAND_BY_KEY[l.key];
                 return (
-                  <div
+                  <button
                     key={l.key}
-                    className="absolute left-0 flex w-full items-center gap-1.5 px-2"
+                    type="button"
+                    aria-expanded={!l.collapsed}
+                    aria-label={`${s.name} branch, ${l.collapsed ? "collapsed. Expand" : "expanded. Collapse"}`}
+                    data-lane={l.key}
+                    onClick={() => toggleCollapsed(l.key)}
+                    className="absolute left-0 flex w-full items-center gap-1.5 px-2 text-left hover:bg-panel2/60"
                     style={{ top: l.top, height: l.height, opacity: hidden.has(l.key) ? 0.3 : 1 }}
                   >
-                    <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: s.color }} />
+                    <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: s.color }} aria-hidden="true" />
                     <span className="font-mono text-[0.62rem] uppercase leading-tight tracking-wider text-dim sm:text-[0.68rem]">{s.short}</span>
-                  </div>
+                    <span aria-hidden="true" className="ml-auto font-mono text-[0.7rem] text-faint">
+                      {l.collapsed ? "▸" : "▾"}
+                    </span>
+                  </button>
                 );
               })}
             </div>
-            <div ref={scrollRef} className="map-scroll relative grow" onScroll={syncScroll} data-testid="map-scroll">
+            <div
+              ref={scrollRef}
+              className="map-scroll relative min-w-0 grow cursor-grab"
+              onScroll={syncScroll}
+              data-testid="map-scroll"
+              style={{ touchAction: "pan-x pan-y" }}
+              onPointerDown={onScrollPointerDown}
+              onPointerMove={onScrollPointerMove}
+              onPointerUp={onScrollPointerUp}
+              onPointerCancel={onScrollPointerUp}
+              onClickCapture={(e) => {
+                if (justPanned.current) {
+                  e.preventDefault();
+                  e.stopPropagation();
+                }
+              }}
+            >
               <svg
                 ref={svgRef}
                 width={W}
                 height={H}
                 role="group"
-                aria-label="Topics. Use the arrow keys to move between topics and Enter to open one."
-                onKeyDown={onKey}
+                aria-label="Topics. Use the arrow keys to move between topics and Enter to select one."
                 className={related ? "map-dim" : undefined}
                 data-testid="map-svg"
                 data-zoom={zoom}
@@ -502,7 +793,18 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                       )}
                     </g>
                   ))}
-                  {/* draggable hit area for the year cursor */}
+                  {selectedTopic && (
+                    <line
+                      x1={layout.nodes[selectedTopic.id].x}
+                      x2={layout.nodes[selectedTopic.id].x}
+                      y1={rulerY - 14}
+                      y2={rulerY + 14}
+                      stroke="#ffc857"
+                      strokeWidth={3}
+                      aria-hidden="true"
+                      data-testid="selected-year-mark"
+                    />
+                  )}
                   <rect
                     x={0}
                     y={rulerY - 16}
@@ -540,9 +842,18 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                       const a = layout.nodes[p];
                       const b = layout.nodes[t.id];
                       if (!a || !b || a.cluster || b.cluster || !visible(t) || !visible(byId[p])) return null;
-                      const hot = active === t.id || active === p;
+                      if (collapsed.has(t.strand) || collapsed.has(byId[p].strand)) return null;
+                      const hot = !selected && (active === t.id || active === p);
+                      const chainUp = !!selected && (t.id === selected || up.has(t.id)) && up.has(p);
+                      const chainDown = !!selected && (p === selected || down.has(p)) && down.has(t.id);
                       const cls = completed[p] && completed[t.id] ? "done" : completed[p] && t.status === "available" ? "ready" : "";
-                      return <path key={`${p}>${t.id}`} d={edgePath(a, b)} className={`edge ${cls} ${hot ? "hot" : ""}`} />;
+                      return (
+                        <path
+                          key={`${p}>${t.id}`}
+                          d={edgePath(a, b)}
+                          className={`edge ${cls} ${hot ? "hot" : ""} ${chainUp ? "chain-up" : ""} ${chainDown ? "chain-down" : ""}`}
+                        />
+                      );
                     }),
                   )}
                 </g>
@@ -590,11 +901,16 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                     if (!visible(t) || pos.cluster) return null;
                     const st = stateOf(t);
                     const color = STRAND_BY_KEY[t.strand].color;
+                    if (collapsed.has(t.strand)) {
+                      return <circle key={t.id} cx={pos.x} cy={pos.y} r={3} fill={st === "done" ? color : "#0b1530"} stroke={color} strokeWidth={1.2} aria-hidden="true" data-collapsed-dot={t.id} />;
+                    }
                     const r = t.status === "available" ? 11 : 7;
-                    const isActive = active === t.id || focusId === t.id;
+                    const isSel = selected === t.id;
+                    const isActive = active === t.id || focusId === t.id || isSel;
                     const label = `${t.title}, ${formatYear(t.year)}. ${
                       st === "done" ? "Completed." : st === "ready" ? "Lesson ready." : st === "locked" ? "Lesson ready, prerequisites not complete." : "Planned, lesson not written yet."
                     }`;
+                    const chainCls = isSel ? "selected" : up.has(t.id) ? "chain-up" : down.has(t.id) ? "chain-down" : "";
                     return (
                       <Link
                         key={t.id}
@@ -604,8 +920,14 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                         data-year={t.year}
                         data-x={pos.x.toFixed(2)}
                         aria-label={label}
+                        aria-current={isSel ? "true" : undefined}
                         tabIndex={focusId === t.id ? 0 : -1}
-                        className={`map-node ${related?.has(t.id) ? "related" : ""}`}
+                        className={`map-node ${related?.has(t.id) ? "related" : ""} ${chainCls}`}
+                        onClick={(e) => {
+                          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                          e.preventDefault();
+                          selectTopic(t.id, { scroll: false });
+                        }}
                         onMouseEnter={() => setActive(t.id)}
                         onMouseLeave={() => setActive(null)}
                         onFocus={() => {
@@ -615,10 +937,12 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                         onBlur={() => setActive(null)}
                         style={{ transformBox: "fill-box", transformOrigin: "center" }}
                       >
-                        {/* year guide: a faint tick from the node down to the ruler position */}
                         {isActive && <line x1={pos.x} x2={pos.x} y1={rulerY + 4} y2={pos.y - r} stroke="#ffc857" strokeOpacity={0.45} strokeDasharray="2 3" />}
                         <circle cx={pos.x} cy={pos.y} r={Math.max(r + 6, 14)} fill="transparent" />
                         <circle className="focus-ring" cx={pos.x} cy={pos.y} r={r + 6} />
+                        {isSel && <circle cx={pos.x} cy={pos.y} r={r + 7} fill="none" stroke="#ffc857" strokeWidth={2.5} />}
+                        {!isSel && up.has(t.id) && <circle cx={pos.x} cy={pos.y} r={r + 5} fill="none" stroke="#ffc857" strokeWidth={2} />}
+                        {!isSel && down.has(t.id) && <circle cx={pos.x} cy={pos.y} r={r + 5} fill="none" stroke="#5ad1ff" strokeWidth={2} />}
                         {st === "ready" && <circle cx={pos.x} cy={pos.y} r={r + 4} fill="none" stroke="#ffc857" strokeOpacity={0.5} strokeWidth={1.5} />}
                         <circle
                           className="ring"
@@ -635,7 +959,7 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                         {st === "done" && <path d={`M${pos.x - 4.5} ${pos.y} l3.2 3.4 l5.8 -6.6`} fill="none" stroke="#070d1c" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" />}
                         {st === "ready" && <circle cx={pos.x} cy={pos.y} r={3.2} fill="#ffc857" />}
                         {(pos.labelled || isActive) && (
-                          <g style={{ paintOrder: "stroke" }}>
+                          <g>
                             <text
                               x={pos.x + r + 6}
                               y={pos.y - 1}
@@ -672,8 +996,8 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                       tabIndex={0}
                       aria-label="Year cursor"
                       aria-orientation="horizontal"
-                      aria-valuemin={scale.segments[0].start}
-                      aria-valuemax={scale.segments[scale.segments.length - 1].end}
+                      aria-valuemin={spanStart}
+                      aria-valuemax={spanEnd}
                       aria-valuenow={cursorYear}
                       aria-valuetext={formatYear(cursorYear)}
                       onKeyDown={onCursorKey}
@@ -689,6 +1013,7 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
                 )}
               </svg>
             </div>
+            {panel}
           </div>
         </section>
       )}
@@ -702,60 +1027,25 @@ export function TimeMap({ topics }: { topics: TopicMeta[] }) {
         </ul>
       )}
 
-      {/* ---------- LIST ---------- */}
+      {/* ---------- VERTICAL TIMELINE (true-year spine) ---------- */}
       {view === "list" && (
-        <div className="space-y-8" data-testid="topic-list">
-          {ERAS.map((era) => {
-            const items = topics.filter((t) => t.era === era.key && visible(t)).sort((a, b) => a.year - b.year);
-            if (!items.length) return null;
-            return (
-              <section key={era.key} aria-labelledby={`era-${era.key}`}>
-                <div className="mb-2 flex flex-wrap items-baseline gap-x-4">
-                  <h2 id={`era-${era.key}`} className="font-display text-2xl font-semibold">
-                    {era.name}
-                  </h2>
-                  <span className="font-mono text-xs text-faint">
-                    {formatYear(era.start)} → {formatYear(era.end)}
-                  </span>
-                </div>
-                <p className="mb-3 max-w-3xl text-dim">{era.blurb}</p>
-                <ol className="card divide-y divide-line/60">
-                  {items.map((t) => {
-                    const st = stateOf(t);
-                    return (
-                      <li key={t.id}>
-                        <Link href={`/topic/${t.id}`} className="grid grid-cols-[auto_1fr_auto] items-center gap-3 px-4 py-2.5 hover:bg-panel2">
-                          <span
-                            aria-hidden="true"
-                            className="grid h-5 w-5 place-items-center rounded-full border-2 text-[0.65rem] text-ink"
-                            style={{
-                              borderColor: STRAND_BY_KEY[t.strand].color,
-                              background: st === "done" ? STRAND_BY_KEY[t.strand].color : "transparent",
-                              borderStyle: st === "planned" ? "dashed" : "solid",
-                            }}
-                          >
-                            {st === "done" ? "✓" : ""}
-                          </span>
-                          <span>
-                            <span className="font-display font-semibold">{t.title}</span>
-                            <span className="ml-2 font-mono text-[0.72rem] text-faint">
-                              {formatYear(t.year)} · {STRAND_BY_KEY[t.strand].short}
-                            </span>
-                            <span className="block text-sm text-dim">{t.summary}</span>
-                          </span>
-                          <span className="font-mono text-[0.7rem] text-dim">
-                            {st === "planned" ? "planned" : st === "done" ? "complete" : st === "ready" ? "ready" : "lesson"}
-                          </span>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ol>
-              </section>
-            );
-          })}
+        <div className="mx-auto max-w-2xl pb-24">
+          <p className="no-print mb-3 font-mono text-[0.7rem] text-faint" role="status">
+            Vertical timeline on the same true-year scale as the map: dots sit at their year on the spine, cards hang off to the right. Tap a card for its focus panel.
+          </p>
+          <VerticalTimeline
+            topics={topics}
+            visible={visible}
+            stateOf={stateOf}
+            selected={selected}
+            up={up}
+            down={down}
+            onSelect={(id) => selectTopic(id, { scroll: false })}
+            cursorYear={cursorYear}
+          />
         </div>
       )}
+      {view === "list" && panel}
     </div>
   );
 }

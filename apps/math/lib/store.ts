@@ -16,7 +16,16 @@ export interface ProgressState {
   v: 1;
   /** topicId -> completion timestamp (ms). */
   completed: Record<string, number>;
-  prefs: { view?: "map" | "list" };
+  prefs: {
+    /** "list" is the vertical true-year timeline. */
+    view?: "map" | "list";
+    /** Journey mode on the home page. */
+    mode?: "follow" | "explore" | "branch";
+    /** Last lesson page opened, for the "continue" card. */
+    last?: { id: string; at: number };
+    /** Branches (strands) the reader collapsed on the map. */
+    collapsed?: string[];
+  };
   /** problemId -> aggregate attempts. */
   attempts: Record<string, Attempt>;
   /** problemId -> SM-2 spaced repetition card. */
@@ -107,6 +116,20 @@ export const progress = {
   setView(view: "map" | "list"): void {
     load();
     commit({ ...state, prefs: { ...state.prefs, view } });
+  },
+  setMode(mode: "follow" | "explore" | "branch"): void {
+    load();
+    commit({ ...state, prefs: { ...state.prefs, mode } });
+  },
+  setCollapsed(collapsed: string[]): void {
+    load();
+    commit({ ...state, prefs: { ...state.prefs, collapsed } });
+  },
+  /** Remember the lesson the reader opened last. */
+  visit(id: string, now = Date.now()): void {
+    load();
+    if (state.prefs.last?.id === id) return;
+    commit({ ...state, prefs: { ...state.prefs, last: { id, at: now } } });
   },
   /**
    * Record a resolved problem. mode "review" always reschedules; "practice" only creates or reschedules

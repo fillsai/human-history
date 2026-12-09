@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { STRAND_BY_KEY, formatYear } from "@/content/meta";
 import type { TopicMeta } from "@/lib/meta";
 import { gsap, prefersReducedMotion } from "@/lib/gsap";
@@ -67,4 +67,12 @@ export function PrereqList({ items, empty, heading }: { items: TopicMeta[]; empt
       )}
     </section>
   );
+}
+
+/** Records the lesson as "last opened" so the home page can offer to continue. Renders nothing. */
+export function VisitTracker({ id }: { id: string }) {
+  useEffect(() => {
+    progress.visit(id);
+  }, [id]);
+  return null;
 }

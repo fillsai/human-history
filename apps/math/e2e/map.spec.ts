@@ -164,7 +164,7 @@ test("zooming out merges dense planned topics into cluster bubbles; activating o
   expect(await page.locator("[data-cluster]").count()).toBe(0);
 });
 
-test("keyboard moves between nodes and Enter opens a lesson", async ({ page }) => {
+test("keyboard moves between nodes, Enter selects, and the panel opens the lesson", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await open(page);
   const first = page.locator('[data-node="tally-counting"]');
@@ -175,7 +175,10 @@ test("keyboard moves between nodes and Enter opens a lesson", async ({ page }) =
   expect(focused).not.toBe("tally-counting");
   await page.keyboard.press("Home");
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/topic\/body-counting-number-words|\/topic\/tally-counting/);
+  await expect(page.getByTestId("focus-panel")).toBeVisible();
+  await expect(page.getByTestId("focus-panel")).toHaveAttribute("data-topic", "tally-counting");
+  await page.getByTestId("focus-open").click();
+  await expect(page).toHaveURL(/\/topic\/tally-counting/);
 });
 
 test("lesson page renders KaTeX, practice and cheat sheet; completing fills the map", async ({ page }) => {

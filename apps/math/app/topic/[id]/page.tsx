@@ -5,7 +5,7 @@ import { DEPENDENTS, TOPICS, TOPIC_BY_ID } from "@/content";
 import { DIFFICULTY_LABEL, ERA_BY_KEY, STRAND_BY_KEY, formatYear } from "@/content/meta";
 import { headingsOf, renderInline, renderMd } from "@/lib/md";
 import { toMeta } from "@/lib/meta";
-import { CompleteButton, PrereqList } from "@/components/TopicClient";
+import { CompleteButton, PrereqList, VisitTracker } from "@/components/TopicClient";
 import { SheetView } from "@/components/SheetView";
 import { PracticeSet } from "@/components/PracticeSet";
 import { AvailabilityBadge } from "@/components/LibraryClient";
@@ -44,6 +44,7 @@ export default async function TopicPage({ params }: Props) {
 
   return (
     <article className="mx-auto max-w-[1200px] px-5 pt-8">
+      <VisitTracker id={topic.id} />
       <nav aria-label="Breadcrumb" className="mb-5 font-mono text-xs text-faint">
         <Link href="/" className="hover:text-chalk">
           Map

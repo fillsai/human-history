@@ -166,6 +166,7 @@ body {
 /* ---------- Map ---------- */
 .map-scroll {
   overflow-x: auto;
+  user-select: none;
   overflow-y: hidden;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
@@ -215,8 +216,24 @@ body {
   opacity: 1;
   stroke-width: 2.4;
 }
-.map-dim .edge:not(.hot) {
-  opacity: 0.12;
+.map-dim .edge:not(.hot):not(.chain-up):not(.chain-down) {
+  opacity: 0.1;
+}
+.edge.chain-up {
+  stroke: var(--amber);
+  opacity: 1;
+  stroke-width: 2.6;
+}
+.edge.chain-down {
+  stroke: var(--cyan);
+  opacity: 1;
+  stroke-width: 2.6;
+}
+.map-node.selected .ring {
+  stroke-width: 4;
+}
+.map-scroll:active {
+  cursor: grabbing;
 }
 .map-dim .map-node:not(.related) {
   opacity: 0.5;
@@ -344,6 +361,9 @@ body {
 
 /* ---------- Motion safety ---------- */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
   * {
     animation-duration: 0.001ms !important;
     transition-duration: 0.001ms !important;
