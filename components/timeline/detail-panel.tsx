@@ -26,10 +26,10 @@ export function DetailPanel({
   nearest = false,
 }: DetailPanelProps) {
   const containing = eventsAtYear(events, year);
-  const list = containing.length > 0 ? containing : nearestEvents(events, year);
+  const list = containing.length > 0 ? containing : nearestEvents(events, year, 4);
   const showNearest = containing.length === 0 || nearest;
   const selected =
-    events.find((e) => e.id === selectedEventId) ?? list[0];
+    list.find((e) => e.id === selectedEventId) ?? list[0];
   const context = findContextForYear(contexts, year);
 
   return (
@@ -37,10 +37,13 @@ export function DetailPanel({
       aria-label="Timeline detail"
       className="flex h-full min-h-0 flex-col rounded-xl border border-white/10 bg-[#12100e]/90"
     >
-      <div className="border-b border-white/10 p-4">
-        <p className="text-xs uppercase tracking-[0.2em] text-[#8a8278]">Selected moment</p>
-        <h2 className="font-serif text-2xl text-[#f3efe8]">{formatAstronomicalYear(year)}</h2>
-        <p className="mt-1 text-xs text-[#8a8278]">Astronomical year {year}</p>
+      <div className="border-b border-white/10 px-5 py-5">
+        <p className="text-[11px] uppercase tracking-[0.22em] text-[#8a8278]">
+          This moment
+        </p>
+        <h2 className="mt-1 font-serif text-3xl leading-tight text-[#f3efe8]">
+          {formatAstronomicalYear(year)}
+        </h2>
       </div>
       <ScrollArea className="flex-1 p-4">
         {showNearest && containing.length === 0 && (
@@ -87,10 +90,15 @@ function EventDetail({ event }: { event: TimelineEvent }) {
         <Badge variant="outline">{ERA_LABELS[event.era]}</Badge>
         <Badge variant="outline">{event.dateCertainty}</Badge>
       </div>
-      <h3 className="font-serif text-xl text-[#f3efe8]">{event.title}</h3>
+      <h3 className="font-serif text-2xl leading-snug text-[#f3efe8]">{event.title}</h3>
+      <p className="text-sm uppercase tracking-[0.14em] text-[#8a8278] capitalize">
+        {event.region.replace("-", " ")}
+      </p>
       <p className="text-sm leading-relaxed text-[#d4cbbd]">{event.summary}</p>
-      <p className="text-sm text-[#f3efe8]">
-        <span className="text-[#c9b59a]">Why it matters: </span>
+      <p className="text-sm leading-relaxed text-[#f3efe8]">
+        <span className="block text-[11px] uppercase tracking-[0.16em] text-[#c9b59a]">
+          Why it matters
+        </span>
         {event.whyItMatters}
       </p>
       {event.dispute && (
@@ -130,12 +138,12 @@ function ContextBlock({ context }: { context: ContextSlice }) {
   ] as const;
   return (
     <section>
-      <h4 className="mb-2 font-serif text-lg text-[#f3efe8]">World context</h4>
-      <dl className="space-y-2 text-sm text-[#d4cbbd]">
+      <h4 className="mb-3 font-serif text-lg text-[#f3efe8]">World context</h4>
+      <dl className="grid gap-3 text-sm text-[#d4cbbd]">
         {rows.map(([k, v]) => (
           <div key={k}>
-            <dt className="text-xs uppercase tracking-wide text-[#8a8278]">{k}</dt>
-            <dd>{v}</dd>
+            <dt className="text-[10px] uppercase tracking-[0.16em] text-[#8a8278]">{k}</dt>
+            <dd className="mt-0.5 leading-relaxed">{v}</dd>
           </div>
         ))}
       </dl>

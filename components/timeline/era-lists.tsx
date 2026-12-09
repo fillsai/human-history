@@ -3,6 +3,7 @@
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { useRef } from "react";
 import { ERA_LABELS } from "@/lib/categories";
+import { formatYearShort } from "@/lib/format-year";
 import type { EventEra, TimelineEvent } from "@/lib/schema";
 
 type EraListsProps = {
@@ -69,7 +70,9 @@ function EraVirtualList({
                 }}
               >
                 <span className="text-[#f3efe8]">{event.title}</span>
-                <span className="text-xs text-[#8a8278]">{event.start}</span>
+                <span className="shrink-0 text-xs text-[#8a8278]">
+                  {formatYearShort(event.start)}
+                </span>
               </button>
             );
           })}

@@ -33,7 +33,7 @@ export function TimelineExperience() {
   const setCommandOpen = useUiStore((s) => s.setCommandOpen);
 
   const containerRef = useRef<HTMLDivElement>(null);
-  const [width, setWidth] = useState(1440);
+  const [width, setWidth] = useState(0);
   const [isNarrow, setIsNarrow] = useState(false);
 
   useEffect(() => {
@@ -67,6 +67,14 @@ export function TimelineExperience() {
       void setYear(y);
     },
     [setYear],
+  );
+
+  const onAxisSeek = useCallback(
+    (y: number) => {
+      void setYear(y);
+      void setEventId(null);
+    },
+    [setEventId, setYear],
   );
 
   const onSelectEvent = useCallback(
@@ -117,49 +125,61 @@ export function TimelineExperience() {
       <section id="timeline" className="scroll-mt-8">
         <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-6">
           <div>
-          <div className="mb-4 flex flex-wrap items-center gap-3">
-            <h2 className="font-serif text-3xl text-[#f3efe8]">Overview</h2>
-            <PlayControl landmarks={landmarks} year={year} onYear={onYearChange} />
-            <Button
-              type="button"
-              variant="ghost"
-              size="sm"
-              onClick={() => setCommandOpen(true)}
-            >
-              Search ⌘K
-            </Button>
-            {cat && (
-              <span className="text-xs text-[#c9b59a]">Filter: {cat}</span>
-            )}
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="text-[11px] uppercase tracking-[0.22em] text-[#8a8278]">
+                The timeline
+              </p>
+              <h2 className="font-serif text-4xl text-[#f3efe8]">
+                Seven million years, one axis.
+              </h2>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <PlayControl landmarks={landmarks} year={year} onYear={onYearChange} />
+              <Button
+                type="button"
+                variant="ghost"
+                size="sm"
+                onClick={() => setCommandOpen(true)}
+              >
+                Search ⌘K
+              </Button>
+              {cat && (
+                <span className="text-xs text-[#c9b59a]">Filter: {cat}</span>
+              )}
+            </div>
           </div>
           <div
             ref={containerRef}
             className="overflow-x-auto pb-2 lg:overflow-visible"
           >
-            <OverviewStrip
-              width={width}
-              year={year}
-              events={timelineEvents}
-              categoryFilter={cat}
-              brushFrom={from}
-              brushTo={to}
-              onYearChange={onYearChange}
-              onSelectEvent={onSelectEvent}
-              onBrushChange={(f, t) => {
-                void setFrom(f);
-                void setTo(t);
-              }}
-            />
-          </div>
-          <div className="mt-4">
-            <DetailLane
-              width={width}
-              year={year}
-              from={from}
-              to={to}
-              events={timelineEvents}
-              onYearChange={onYearChange}
-            />
+            {width > 0 && (
+              <>
+                <OverviewStrip
+                  width={width}
+                  year={year}
+                  events={timelineEvents}
+                  categoryFilter={cat}
+                  brushFrom={from}
+                  brushTo={to}
+                  onYearChange={onYearChange}
+                  onAxisSeek={onAxisSeek}
+                  onSelectEvent={onSelectEvent}
+                  onBrushChange={(f, t) => {
+                    void setFrom(f);
+                    void setTo(t);
+                  }}
+                />
+                <DetailLane
+                  width={width}
+                  year={year}
+                  from={from}
+                  to={to}
+                  events={timelineEvents}
+                  onYearChange={onYearChange}
+                />
+              </>
+            )}
           </div>
           </div>
           {!isNarrow && (
