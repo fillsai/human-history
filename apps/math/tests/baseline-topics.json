@@ -1,0 +1,2151 @@
+[
+ {
+  "id": "abel-ruffini",
+  "title": "Abel–Ruffini: The Quintic",
+  "strand": "algebra",
+  "era": "enlightenment",
+  "year": 1824,
+  "difficulty": 5,
+  "prerequisites": [
+   "lagrange-permutations",
+   "fundamental-theorem-algebra"
+  ]
+ },
+ {
+  "id": "al-karaji-induction",
+  "title": "Al-Karaji and Early Induction",
+  "strand": "discrete",
+  "era": "transmission",
+  "year": 1000,
+  "difficulty": 3,
+  "prerequisites": [
+   "al-khwarizmi-algebra"
+  ]
+ },
+ {
+  "id": "al-khwarizmi-algebra",
+  "title": "Al-Khwarizmi and Algebra",
+  "strand": "algebra",
+  "era": "transmission",
+  "year": 820,
+  "difficulty": 2,
+  "prerequisites": [
+   "babylonian-quadratics",
+   "hindu-arabic-numerals"
+  ]
+ },
+ {
+  "id": "algebraic-geometry",
+  "title": "Algebraic Geometry",
+  "strand": "geometry",
+  "era": "modern",
+  "year": 1957,
+  "difficulty": 5,
+  "prerequisites": [
+   "category-theory",
+   "rings-and-ideals",
+   "fields-and-extensions"
+  ]
+ },
+ {
+  "id": "algebraic-number-theory",
+  "title": "Algebraic Number Theory",
+  "strand": "discrete",
+  "era": "rigor",
+  "year": 1871,
+  "difficulty": 5,
+  "prerequisites": [
+   "rings-and-ideals",
+   "quadratic-reciprocity"
+  ]
+ },
+ {
+  "id": "algorithm-concept",
+  "title": "Algorithms",
+  "strand": "computation",
+  "era": "transmission",
+  "year": 820,
+  "difficulty": 2,
+  "prerequisites": [
+   "hindu-arabic-numerals"
+  ]
+ },
+ {
+  "id": "apollonius-conics",
+  "title": "Apollonius' Conics",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -200,
+  "difficulty": 4,
+  "prerequisites": [
+   "conic-sections-menaechmus"
+  ]
+ },
+ {
+  "id": "archimedes-pi",
+  "title": "Circles and Archimedes' Bounds on Pi",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -250,
+  "difficulty": 3,
+  "prerequisites": [
+   "pythagorean-theorem",
+   "irrational-numbers",
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "archimedes-sphere-parabola",
+  "title": "Archimedes: Sphere, Cylinder and Parabola",
+  "strand": "analysis",
+  "era": "greece",
+  "year": -250,
+  "difficulty": 4,
+  "prerequisites": [
+   "archimedes-pi",
+   "method-of-exhaustion",
+   "geometric-series"
+  ]
+ },
+ {
+  "id": "aristotle-logic",
+  "title": "Syllogistic Logic",
+  "strand": "logic",
+  "era": "greece",
+  "year": -350,
+  "difficulty": 2,
+  "prerequisites": [
+   "proof-and-deduction"
+  ]
+ },
+ {
+  "id": "arithmetic-basics",
+  "title": "Arithmetic: Adding, Subtracting, Multiplying, Dividing",
+  "strand": "numbers",
+  "era": "rivers",
+  "year": -3000,
+  "difficulty": 1,
+  "prerequisites": [
+   "tally-counting"
+  ]
+ },
+ {
+  "id": "aryabhata",
+  "title": "Aryabhata: Sines and Planetary Mathematics",
+  "strand": "geometry",
+  "era": "transmission",
+  "year": 499,
+  "difficulty": 3,
+  "prerequisites": [
+   "ptolemy-trig",
+   "place-value"
+  ]
+ },
+ {
+  "id": "babylonian-quadratics",
+  "title": "Quadratics by Completing the Square",
+  "strand": "algebra",
+  "era": "rivers",
+  "year": -1800,
+  "difficulty": 2,
+  "prerequisites": [
+   "babylonian-sexagesimal"
+  ]
+ },
+ {
+  "id": "babylonian-sexagesimal",
+  "title": "Babylonian Base-60 Mathematics",
+  "strand": "numbers",
+  "era": "rivers",
+  "year": -1800,
+  "difficulty": 2,
+  "prerequisites": [
+   "place-value"
+  ]
+ },
+ {
+  "id": "babylonian-square-roots",
+  "title": "Square Roots the Babylonian Way",
+  "strand": "numbers",
+  "era": "rivers",
+  "year": -1800,
+  "difficulty": 2,
+  "prerequisites": [
+   "babylonian-sexagesimal"
+  ]
+ },
+ {
+  "id": "backpropagation",
+  "title": "Backpropagation and Neural Networks",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1986,
+  "difficulty": 3,
+  "prerequisites": [
+   "multivariable-calculus",
+   "matrices-linear-algebra",
+   "gradient-descent"
+  ]
+ },
+ {
+  "id": "bayes-theorem",
+  "title": "Bayes' Theorem",
+  "strand": "probability",
+  "era": "enlightenment",
+  "year": 1763,
+  "difficulty": 3,
+  "prerequisites": [
+   "expected-value"
+  ]
+ },
+ {
+  "id": "bernoulli-large-numbers",
+  "title": "The Law of Large Numbers",
+  "strand": "probability",
+  "era": "calculus",
+  "year": 1713,
+  "difficulty": 4,
+  "prerequisites": [
+   "expected-value",
+   "binomial-series"
+  ]
+ },
+ {
+  "id": "binomial-series",
+  "title": "The Binomial Series",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1665,
+  "difficulty": 3,
+  "prerequisites": [
+   "pascals-triangle",
+   "geometric-series"
+  ]
+ },
+ {
+  "id": "body-counting-number-words",
+  "title": "Body Counting and Number Words",
+  "strand": "numbers",
+  "era": "counting",
+  "year": -15000,
+  "difficulty": 1,
+  "prerequisites": [
+   "tally-counting"
+  ]
+ },
+ {
+  "id": "boolean-logic",
+  "title": "Boolean Algebra",
+  "strand": "logic",
+  "era": "enlightenment",
+  "year": 1847,
+  "difficulty": 3,
+  "prerequisites": [
+   "aristotle-logic",
+   "symbolic-algebra"
+  ]
+ },
+ {
+  "id": "brahmagupta-quadratic",
+  "title": "Brahmagupta and the Quadratic Formula",
+  "strand": "algebra",
+  "era": "transmission",
+  "year": 628,
+  "difficulty": 3,
+  "prerequisites": [
+   "zero-negatives",
+   "babylonian-quadratics"
+  ]
+ },
+ {
+  "id": "brownian-ito",
+  "title": "Brownian Motion and Stochastic Calculus",
+  "strand": "probability",
+  "era": "modern",
+  "year": 1944,
+  "difficulty": 5,
+  "prerequisites": [
+   "kolmogorov-probability"
+  ]
+ },
+ {
+  "id": "calculus-of-variations",
+  "title": "Calculus of Variations",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1744,
+  "difficulty": 5,
+  "prerequisites": [
+   "differentiation-rules",
+   "differential-equations-intro"
+  ]
+ },
+ {
+  "id": "cantor-set-theory",
+  "title": "Cantor and Infinite Sets",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1874,
+  "difficulty": 4,
+  "prerequisites": [
+   "real-numbers-dedekind"
+  ]
+ },
+ {
+  "id": "cartesian-coordinates",
+  "title": "Coordinate Geometry",
+  "strand": "geometry",
+  "era": "calculus",
+  "year": 1637,
+  "difficulty": 2,
+  "prerequisites": [
+   "symbolic-algebra",
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "category-theory",
+  "title": "Category Theory",
+  "strand": "algebra",
+  "era": "modern",
+  "year": 1945,
+  "difficulty": 5,
+  "prerequisites": [
+   "group-theory",
+   "rings-and-ideals",
+   "point-set-topology"
+  ]
+ },
+ {
+  "id": "cauchy-limits",
+  "title": "Limits and Continuity (Cauchy)",
+  "strand": "analysis",
+  "era": "enlightenment",
+  "year": 1821,
+  "difficulty": 4,
+  "prerequisites": [
+   "taylor-series",
+   "differentiation-rules"
+  ]
+ },
+ {
+  "id": "cavalieri-indivisibles",
+  "title": "Cavalieri's Indivisibles",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1635,
+  "difficulty": 3,
+  "prerequisites": [
+   "archimedes-sphere-parabola"
+  ]
+ },
+ {
+  "id": "central-limit-theorem",
+  "title": "The Central Limit Theorem",
+  "strand": "probability",
+  "era": "enlightenment",
+  "year": 1810,
+  "difficulty": 4,
+  "prerequisites": [
+   "normal-distribution",
+   "bayes-theorem"
+  ]
+ },
+ {
+  "id": "chaos-theory",
+  "title": "Chaos Theory",
+  "strand": "analysis",
+  "era": "modern",
+  "year": 1963,
+  "difficulty": 4,
+  "prerequisites": [
+   "linear-ode"
+  ]
+ },
+ {
+  "id": "chi-squared-test",
+  "title": "Hypothesis Testing: χ²",
+  "strand": "probability",
+  "era": "rigor",
+  "year": 1900,
+  "difficulty": 3,
+  "prerequisites": [
+   "normal-distribution"
+  ]
+ },
+ {
+  "id": "chinese-remainder-theorem",
+  "title": "Chinese Remainder Theorem",
+  "strand": "discrete",
+  "era": "transmission",
+  "year": 400,
+  "difficulty": 3,
+  "prerequisites": [
+   "prime-numbers",
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "clay-tokens",
+  "title": "Clay Tokens and Accounting",
+  "strand": "numbers",
+  "era": "counting",
+  "year": -8000,
+  "difficulty": 1,
+  "prerequisites": [
+   "tally-counting"
+  ]
+ },
+ {
+  "id": "complex-analysis-cauchy",
+  "title": "Complex Analysis",
+  "strand": "analysis",
+  "era": "enlightenment",
+  "year": 1825,
+  "difficulty": 5,
+  "prerequisites": [
+   "cauchy-limits",
+   "euler-formula"
+  ]
+ },
+ {
+  "id": "complex-numbers",
+  "title": "Complex Numbers",
+  "strand": "algebra",
+  "era": "renaissance",
+  "year": 1572,
+  "difficulty": 3,
+  "prerequisites": [
+   "cubic-equation-solution",
+   "zero-negatives"
+  ]
+ },
+ {
+  "id": "conic-sections-menaechmus",
+  "title": "Conic Sections",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -350,
+  "difficulty": 3,
+  "prerequisites": [
+   "three-classical-problems"
+  ]
+ },
+ {
+  "id": "counting-rods",
+  "title": "Chinese Counting Rods",
+  "strand": "numbers",
+  "era": "greece",
+  "year": -300,
+  "difficulty": 1,
+  "prerequisites": [
+   "place-value"
+  ]
+ },
+ {
+  "id": "cubic-equation-solution",
+  "title": "Solving the Cubic",
+  "strand": "algebra",
+  "era": "renaissance",
+  "year": 1545,
+  "difficulty": 4,
+  "prerequisites": [
+   "omar-khayyam-cubics",
+   "al-khwarizmi-algebra"
+  ]
+ },
+ {
+  "id": "decimal-fractions",
+  "title": "Decimal Fractions",
+  "strand": "numbers",
+  "era": "transmission",
+  "year": 953,
+  "difficulty": 2,
+  "prerequisites": [
+   "hindu-arabic-numerals",
+   "egyptian-fractions"
+  ]
+ },
+ {
+  "id": "derivative-concept",
+  "title": "The Derivative",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1665,
+  "difficulty": 3,
+  "prerequisites": [
+   "cartesian-coordinates",
+   "fermat-tangents"
+  ]
+ },
+ {
+  "id": "differential-equations-intro",
+  "title": "Differential Equations",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1690,
+  "difficulty": 4,
+  "prerequisites": [
+   "fundamental-theorem-calculus",
+   "differentiation-rules"
+  ]
+ },
+ {
+  "id": "differential-topology",
+  "title": "Differential Topology",
+  "strand": "topology",
+  "era": "modern",
+  "year": 1956,
+  "difficulty": 5,
+  "prerequisites": [
+   "riemannian-geometry",
+   "homology",
+   "smooth-manifolds"
+  ]
+ },
+ {
+  "id": "differentiation-rules",
+  "title": "Differentiation Rules and Leibniz Notation",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1684,
+  "difficulty": 3,
+  "prerequisites": [
+   "derivative-concept"
+  ]
+ },
+ {
+  "id": "diophantus-equations",
+  "title": "Diophantine Equations",
+  "strand": "discrete",
+  "era": "greece",
+  "year": 250,
+  "difficulty": 3,
+  "prerequisites": [
+   "linear-equations-false-position"
+  ]
+ },
+ {
+  "id": "distribution-theory",
+  "title": "Distributions",
+  "strand": "analysis",
+  "era": "modern",
+  "year": 1945,
+  "difficulty": 5,
+  "prerequisites": [
+   "fourier-series",
+   "lebesgue-measure",
+   "functional-analysis"
+  ]
+ },
+ {
+  "id": "e-and-natural-log",
+  "title": "The Number e",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1683,
+  "difficulty": 3,
+  "prerequisites": [
+   "logarithms",
+   "geometric-series"
+  ]
+ },
+ {
+  "id": "early-measurement",
+  "title": "Weights, Lengths and Standard Units",
+  "strand": "numbers",
+  "era": "rivers",
+  "year": -2500,
+  "difficulty": 1,
+  "prerequisites": [
+   "arithmetic-basics"
+  ]
+ },
+ {
+  "id": "egyptian-fractions",
+  "title": "Egyptian Fractions",
+  "strand": "numbers",
+  "era": "rivers",
+  "year": -1650,
+  "difficulty": 2,
+  "prerequisites": [
+   "arithmetic-basics"
+  ]
+ },
+ {
+  "id": "egyptian-numerals",
+  "title": "Egyptian Hieroglyphic Numerals",
+  "strand": "numbers",
+  "era": "counting",
+  "year": -3200,
+  "difficulty": 1,
+  "prerequisites": [
+   "tally-counting"
+  ]
+ },
+ {
+  "id": "eigenvalues-diagonalization",
+  "title": "Eigenvalues and Diagonalization",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1870,
+  "difficulty": 4,
+  "prerequisites": [
+   "matrices-linear-algebra"
+  ]
+ },
+ {
+  "id": "elliptic-curves",
+  "title": "Elliptic Curves",
+  "strand": "discrete",
+  "era": "rigor",
+  "year": 1922,
+  "difficulty": 5,
+  "prerequisites": [
+   "modular-arithmetic",
+   "fields-and-extensions"
+  ]
+ },
+ {
+  "id": "epsilon-delta",
+  "title": "Epsilon–Delta Analysis",
+  "strand": "analysis",
+  "era": "rigor",
+  "year": 1861,
+  "difficulty": 4,
+  "prerequisites": [
+   "cauchy-limits"
+  ]
+ },
+ {
+  "id": "eratosthenes-earth",
+  "title": "Measuring the Earth",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -240,
+  "difficulty": 2,
+  "prerequisites": [
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "euclid-elements",
+  "title": "Euclid's Elements and the Euclidean Algorithm",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -300,
+  "difficulty": 2,
+  "prerequisites": [
+   "geometry-basics",
+   "pythagorean-theorem"
+  ]
+ },
+ {
+  "id": "eudoxus-proportion",
+  "title": "Theory of Proportion",
+  "strand": "numbers",
+  "era": "greece",
+  "year": -370,
+  "difficulty": 3,
+  "prerequisites": [
+   "irrational-numbers"
+  ]
+ },
+ {
+  "id": "euler-formula",
+  "title": "Euler's Formula",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1748,
+  "difficulty": 4,
+  "prerequisites": [
+   "taylor-series",
+   "e-and-natural-log",
+   "complex-numbers"
+  ]
+ },
+ {
+  "id": "euler-number-theory",
+  "title": "Euler's Totient and Number Theory",
+  "strand": "discrete",
+  "era": "enlightenment",
+  "year": 1763,
+  "difficulty": 4,
+  "prerequisites": [
+   "fermat-number-theory"
+  ]
+ },
+ {
+  "id": "expected-value",
+  "title": "Expected Value",
+  "strand": "probability",
+  "era": "calculus",
+  "year": 1657,
+  "difficulty": 3,
+  "prerequisites": [
+   "probability-pascal-fermat"
+  ]
+ },
+ {
+  "id": "fast-fourier-transform",
+  "title": "Fast Fourier Transform",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1965,
+  "difficulty": 4,
+  "prerequisites": [
+   "fourier-series",
+   "algorithm-concept"
+  ]
+ },
+ {
+  "id": "fermat-last-theorem",
+  "title": "Fermat's Last Theorem",
+  "strand": "discrete",
+  "era": "modern",
+  "year": 1995,
+  "difficulty": 5,
+  "prerequisites": [
+   "elliptic-curves",
+   "algebraic-number-theory",
+   "fermat-number-theory"
+  ]
+ },
+ {
+  "id": "fermat-number-theory",
+  "title": "Fermat's Little Theorem and Descent",
+  "strand": "discrete",
+  "era": "calculus",
+  "year": 1640,
+  "difficulty": 3,
+  "prerequisites": [
+   "prime-numbers",
+   "diophantus-equations"
+  ]
+ },
+ {
+  "id": "fermat-tangents",
+  "title": "Fermat's Method of Tangents and Maxima",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1638,
+  "difficulty": 3,
+  "prerequisites": [
+   "cartesian-coordinates"
+  ]
+ },
+ {
+  "id": "fibonacci-liber-abaci",
+  "title": "Liber Abaci: Arabic Arithmetic Comes to Europe",
+  "strand": "numbers",
+  "era": "renaissance",
+  "year": 1202,
+  "difficulty": 2,
+  "prerequisites": [
+   "hindu-arabic-numerals"
+  ]
+ },
+ {
+  "id": "fibonacci-sequence",
+  "title": "Fibonacci Numbers",
+  "strand": "discrete",
+  "era": "renaissance",
+  "year": 1202,
+  "difficulty": 2,
+  "prerequisites": [
+   "fibonacci-liber-abaci"
+  ]
+ },
+ {
+  "id": "fields-and-extensions",
+  "title": "Fields and Field Extensions",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1893,
+  "difficulty": 4,
+  "prerequisites": [
+   "rings-and-ideals",
+   "galois-theory"
+  ]
+ },
+ {
+  "id": "figurate-numbers",
+  "title": "Figurate Numbers",
+  "strand": "discrete",
+  "era": "greece",
+  "year": -500,
+  "difficulty": 2,
+  "prerequisites": [
+   "arithmetic-basics"
+  ]
+ },
+ {
+  "id": "finite-simple-groups",
+  "title": "Classification of Finite Simple Groups",
+  "strand": "algebra",
+  "era": "modern",
+  "year": 1983,
+  "difficulty": 5,
+  "prerequisites": [
+   "group-theory",
+   "lie-groups"
+  ]
+ },
+ {
+  "id": "fisher-inference",
+  "title": "Statistical Inference",
+  "strand": "probability",
+  "era": "rigor",
+  "year": 1925,
+  "difficulty": 4,
+  "prerequisites": [
+   "central-limit-theorem",
+   "regression-correlation"
+  ]
+ },
+ {
+  "id": "forcing-continuum",
+  "title": "Forcing and the Continuum Hypothesis",
+  "strand": "logic",
+  "era": "modern",
+  "year": 1963,
+  "difficulty": 5,
+  "prerequisites": [
+   "zfc-set-theory",
+   "goedel-incompleteness"
+  ]
+ },
+ {
+  "id": "four-colour-theorem",
+  "title": "The Four Colour Theorem",
+  "strand": "discrete",
+  "era": "modern",
+  "year": 1976,
+  "difficulty": 3,
+  "prerequisites": [
+   "graph-theory-konigsberg"
+  ]
+ },
+ {
+  "id": "fourier-heat",
+  "title": "Heat Equation and PDEs",
+  "strand": "analysis",
+  "era": "enlightenment",
+  "year": 1822,
+  "difficulty": 5,
+  "prerequisites": [
+   "fourier-series",
+   "multivariable-calculus"
+  ]
+ },
+ {
+  "id": "fourier-series",
+  "title": "Fourier Series",
+  "strand": "analysis",
+  "era": "enlightenment",
+  "year": 1807,
+  "difficulty": 4,
+  "prerequisites": [
+   "euler-formula",
+   "fundamental-theorem-calculus"
+  ]
+ },
+ {
+  "id": "fractals",
+  "title": "Fractals",
+  "strand": "geometry",
+  "era": "modern",
+  "year": 1975,
+  "difficulty": 3,
+  "prerequisites": [
+   "complex-numbers",
+   "geometric-series"
+  ]
+ },
+ {
+  "id": "frege-predicate-logic",
+  "title": "Predicate Logic",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1879,
+  "difficulty": 4,
+  "prerequisites": [
+   "boolean-logic",
+   "aristotle-logic"
+  ]
+ },
+ {
+  "id": "frustum-volume",
+  "title": "Volume of a Truncated Pyramid",
+  "strand": "geometry",
+  "era": "rivers",
+  "year": -1850,
+  "difficulty": 2,
+  "prerequisites": [
+   "geometry-basics"
+  ]
+ },
+ {
+  "id": "functional-analysis",
+  "title": "Functional Analysis",
+  "strand": "analysis",
+  "era": "modern",
+  "year": 1932,
+  "difficulty": 5,
+  "prerequisites": [
+   "hilbert-spaces",
+   "metric-spaces"
+  ]
+ },
+ {
+  "id": "fundamental-group",
+  "title": "The Fundamental Group",
+  "strand": "topology",
+  "era": "rigor",
+  "year": 1895,
+  "difficulty": 5,
+  "prerequisites": [
+   "topology-surfaces",
+   "group-theory"
+  ]
+ },
+ {
+  "id": "fundamental-theorem-algebra",
+  "title": "The Fundamental Theorem of Algebra",
+  "strand": "algebra",
+  "era": "enlightenment",
+  "year": 1799,
+  "difficulty": 4,
+  "prerequisites": [
+   "complex-numbers"
+  ]
+ },
+ {
+  "id": "fundamental-theorem-calculus",
+  "title": "The Fundamental Theorem of Calculus",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1670,
+  "difficulty": 3,
+  "prerequisites": [
+   "integral-concept",
+   "derivative-concept"
+  ]
+ },
+ {
+  "id": "galois-theory",
+  "title": "Galois Theory",
+  "strand": "algebra",
+  "era": "enlightenment",
+  "year": 1832,
+  "difficulty": 5,
+  "prerequisites": [
+   "abel-ruffini"
+  ]
+ },
+ {
+  "id": "game-theory",
+  "title": "Game Theory",
+  "strand": "discrete",
+  "era": "modern",
+  "year": 1944,
+  "difficulty": 4,
+  "prerequisites": [
+   "expected-value",
+   "matrices-linear-algebra"
+  ]
+ },
+ {
+  "id": "gauss-surfaces",
+  "title": "Differential Geometry of Surfaces",
+  "strand": "geometry",
+  "era": "enlightenment",
+  "year": 1827,
+  "difficulty": 5,
+  "prerequisites": [
+   "multivariable-calculus"
+  ]
+ },
+ {
+  "id": "generating-functions",
+  "title": "Generating Functions",
+  "strand": "discrete",
+  "era": "calculus",
+  "year": 1730,
+  "difficulty": 4,
+  "prerequisites": [
+   "binomial-series",
+   "fibonacci-sequence"
+  ]
+ },
+ {
+  "id": "geometric-series",
+  "title": "Geometric Series",
+  "strand": "analysis",
+  "era": "greece",
+  "year": -300,
+  "difficulty": 2,
+  "prerequisites": [
+   "zeno-paradoxes"
+  ]
+ },
+ {
+  "id": "geometry-basics",
+  "title": "Practical Geometry: Length, Angle and Area",
+  "strand": "geometry",
+  "era": "rivers",
+  "year": -2000,
+  "difficulty": 1,
+  "prerequisites": [
+   "arithmetic-basics"
+  ]
+ },
+ {
+  "id": "goedel-incompleteness",
+  "title": "Gödel's Incompleteness Theorems",
+  "strand": "logic",
+  "era": "modern",
+  "year": 1931,
+  "difficulty": 5,
+  "prerequisites": [
+   "zfc-set-theory",
+   "peano-axioms"
+  ]
+ },
+ {
+  "id": "gradient-descent",
+  "title": "Gradient Descent",
+  "strand": "computation",
+  "era": "enlightenment",
+  "year": 1847,
+  "difficulty": 3,
+  "prerequisites": [
+   "multivariable-calculus"
+  ]
+ },
+ {
+  "id": "graph-theory-konigsberg",
+  "title": "Graph Theory: The Königsberg Bridges",
+  "strand": "discrete",
+  "era": "calculus",
+  "year": 1736,
+  "difficulty": 2,
+  "prerequisites": [
+   "geometry-basics"
+  ]
+ },
+ {
+  "id": "group-theory",
+  "title": "Group Theory",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1854,
+  "difficulty": 4,
+  "prerequisites": [
+   "galois-theory",
+   "modular-arithmetic"
+  ]
+ },
+ {
+  "id": "hamilton-quaternions",
+  "title": "Quaternions",
+  "strand": "algebra",
+  "era": "enlightenment",
+  "year": 1843,
+  "difficulty": 4,
+  "prerequisites": [
+   "complex-numbers"
+  ]
+ },
+ {
+  "id": "heron-formula",
+  "title": "Heron's Formula",
+  "strand": "geometry",
+  "era": "greece",
+  "year": 60,
+  "difficulty": 2,
+  "prerequisites": [
+   "pythagorean-theorem"
+  ]
+ },
+ {
+  "id": "hilbert-foundations",
+  "title": "Hilbert's Axioms and Programme",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1899,
+  "difficulty": 4,
+  "prerequisites": [
+   "euclid-elements",
+   "non-euclidean-geometry"
+  ]
+ },
+ {
+  "id": "hilbert-spaces",
+  "title": "Hilbert Spaces",
+  "strand": "analysis",
+  "era": "rigor",
+  "year": 1907,
+  "difficulty": 5,
+  "prerequisites": [
+   "inner-product-spaces",
+   "metric-spaces"
+  ]
+ },
+ {
+  "id": "hindu-arabic-numerals",
+  "title": "Hindu–Arabic Numerals",
+  "strand": "numbers",
+  "era": "transmission",
+  "year": 700,
+  "difficulty": 1,
+  "prerequisites": [
+   "zero-negatives"
+  ]
+ },
+ {
+  "id": "hipparchus-trig",
+  "title": "Chord Tables and Early Trigonometry",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -150,
+  "difficulty": 3,
+  "prerequisites": [
+   "pythagorean-theorem",
+   "babylonian-sexagesimal"
+  ]
+ },
+ {
+  "id": "homology",
+  "title": "Homology",
+  "strand": "topology",
+  "era": "rigor",
+  "year": 1925,
+  "difficulty": 5,
+  "prerequisites": [
+   "fundamental-group"
+  ]
+ },
+ {
+  "id": "ibn-al-haytham-sums",
+  "title": "Sums of Powers",
+  "strand": "analysis",
+  "era": "transmission",
+  "year": 1020,
+  "difficulty": 4,
+  "prerequisites": [
+   "al-karaji-induction",
+   "archimedes-sphere-parabola"
+  ]
+ },
+ {
+  "id": "information-theory",
+  "title": "Information Theory",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1948,
+  "difficulty": 4,
+  "prerequisites": [
+   "expected-value",
+   "logarithms"
+  ]
+ },
+ {
+  "id": "inner-product-spaces",
+  "title": "Inner Product Spaces",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1904,
+  "difficulty": 4,
+  "prerequisites": [
+   "vector-spaces",
+   "eigenvalues-diagonalization"
+  ]
+ },
+ {
+  "id": "integral-concept",
+  "title": "The Integral",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1666,
+  "difficulty": 3,
+  "prerequisites": [
+   "cavalieri-indivisibles",
+   "cartesian-coordinates"
+  ]
+ },
+ {
+  "id": "irrational-numbers",
+  "title": "Irrational Numbers and the Square Root of Two",
+  "strand": "numbers",
+  "era": "greece",
+  "year": -450,
+  "difficulty": 2,
+  "prerequisites": [
+   "pythagorean-theorem",
+   "egyptian-fractions"
+  ]
+ },
+ {
+  "id": "knot-theory",
+  "title": "Knot Theory and the Jones Polynomial",
+  "strand": "topology",
+  "era": "modern",
+  "year": 1984,
+  "difficulty": 4,
+  "prerequisites": [
+   "topology-surfaces",
+   "group-theory"
+  ]
+ },
+ {
+  "id": "kolmogorov-probability",
+  "title": "Measure-Theoretic Probability",
+  "strand": "probability",
+  "era": "modern",
+  "year": 1933,
+  "difficulty": 5,
+  "prerequisites": [
+   "lebesgue-measure",
+   "bayes-theorem"
+  ]
+ },
+ {
+  "id": "lagrange-permutations",
+  "title": "Lagrange and Permutations of Roots",
+  "strand": "algebra",
+  "era": "enlightenment",
+  "year": 1770,
+  "difficulty": 4,
+  "prerequisites": [
+   "cubic-equation-solution",
+   "quartic-equation"
+  ]
+ },
+ {
+  "id": "lambda-calculus",
+  "title": "Lambda Calculus",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1936,
+  "difficulty": 5,
+  "prerequisites": [
+   "frege-predicate-logic"
+  ]
+ },
+ {
+  "id": "langlands-program",
+  "title": "The Langlands Program",
+  "strand": "discrete",
+  "era": "modern",
+  "year": 1967,
+  "difficulty": 5,
+  "prerequisites": [
+   "galois-theory",
+   "elliptic-curves",
+   "lie-groups"
+  ]
+ },
+ {
+  "id": "law-of-cosines",
+  "title": "Law of Sines and Cosines",
+  "strand": "geometry",
+  "era": "renaissance",
+  "year": 1427,
+  "difficulty": 3,
+  "prerequisites": [
+   "ptolemy-trig"
+  ]
+ },
+ {
+  "id": "least-squares",
+  "title": "Least Squares",
+  "strand": "probability",
+  "era": "enlightenment",
+  "year": 1805,
+  "difficulty": 3,
+  "prerequisites": [
+   "multivariable-calculus",
+   "expected-value"
+  ]
+ },
+ {
+  "id": "lebesgue-measure",
+  "title": "Measure and the Lebesgue Integral",
+  "strand": "analysis",
+  "era": "rigor",
+  "year": 1902,
+  "difficulty": 5,
+  "prerequisites": [
+   "riemann-integral",
+   "cantor-set-theory"
+  ]
+ },
+ {
+  "id": "lie-groups",
+  "title": "Lie Groups and Algebras",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1873,
+  "difficulty": 5,
+  "prerequisites": [
+   "group-theory",
+   "multivariable-calculus",
+   "matrices-linear-algebra"
+  ]
+ },
+ {
+  "id": "linear-equations-false-position",
+  "title": "Linear Equations by False Position",
+  "strand": "algebra",
+  "era": "rivers",
+  "year": -1650,
+  "difficulty": 2,
+  "prerequisites": [
+   "egyptian-fractions"
+  ]
+ },
+ {
+  "id": "linear-ode",
+  "title": "Linear Differential Equations",
+  "strand": "analysis",
+  "era": "enlightenment",
+  "year": 1760,
+  "difficulty": 4,
+  "prerequisites": [
+   "differential-equations-intro",
+   "euler-formula"
+  ]
+ },
+ {
+  "id": "linear-programming",
+  "title": "Linear Programming",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1947,
+  "difficulty": 3,
+  "prerequisites": [
+   "matrices-linear-algebra"
+  ]
+ },
+ {
+  "id": "linear-systems-determinants",
+  "title": "Determinants and Linear Systems",
+  "strand": "algebra",
+  "era": "enlightenment",
+  "year": 1750,
+  "difficulty": 3,
+  "prerequisites": [
+   "nine-chapters",
+   "symbolic-algebra"
+  ]
+ },
+ {
+  "id": "liu-hui-pi",
+  "title": "Liu Hui: Polygons, Pi and Volumes",
+  "strand": "geometry",
+  "era": "greece",
+  "year": 263,
+  "difficulty": 3,
+  "prerequisites": [
+   "archimedes-pi",
+   "nine-chapters"
+  ]
+ },
+ {
+  "id": "logarithms",
+  "title": "Logarithms",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1614,
+  "difficulty": 3,
+  "prerequisites": [
+   "geometric-series",
+   "symbolic-algebra"
+  ]
+ },
+ {
+  "id": "lunar-calendars",
+  "title": "Counting Time: Lunar Calendars",
+  "strand": "numbers",
+  "era": "counting",
+  "year": -8000,
+  "difficulty": 1,
+  "prerequisites": [
+   "tally-counting"
+  ]
+ },
+ {
+  "id": "madhava-series",
+  "title": "Madhava: Infinite Series for π and Sine",
+  "strand": "analysis",
+  "era": "renaissance",
+  "year": 1400,
+  "difficulty": 4,
+  "prerequisites": [
+   "aryabhata",
+   "geometric-series"
+  ]
+ },
+ {
+  "id": "markov-chains",
+  "title": "Markov Chains",
+  "strand": "probability",
+  "era": "rigor",
+  "year": 1906,
+  "difficulty": 4,
+  "prerequisites": [
+   "matrices-linear-algebra",
+   "expected-value"
+  ]
+ },
+ {
+  "id": "matrices-linear-algebra",
+  "title": "Matrices",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1858,
+  "difficulty": 3,
+  "prerequisites": [
+   "linear-systems-determinants"
+  ]
+ },
+ {
+  "id": "method-of-exhaustion",
+  "title": "Method of Exhaustion",
+  "strand": "analysis",
+  "era": "greece",
+  "year": -370,
+  "difficulty": 3,
+  "prerequisites": [
+   "irrational-numbers",
+   "eudoxus-proportion"
+  ]
+ },
+ {
+  "id": "metric-spaces",
+  "title": "Metric Spaces",
+  "strand": "topology",
+  "era": "rigor",
+  "year": 1906,
+  "difficulty": 4,
+  "prerequisites": [
+   "epsilon-delta"
+  ]
+ },
+ {
+  "id": "model-theory",
+  "title": "Model Theory",
+  "strand": "logic",
+  "era": "modern",
+  "year": 1936,
+  "difficulty": 5,
+  "prerequisites": [
+   "frege-predicate-logic",
+   "goedel-incompleteness"
+  ]
+ },
+ {
+  "id": "modular-arithmetic",
+  "title": "Modular Arithmetic",
+  "strand": "discrete",
+  "era": "enlightenment",
+  "year": 1801,
+  "difficulty": 3,
+  "prerequisites": [
+   "euler-number-theory",
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "modules-noether",
+  "title": "Abstract Algebra: Noether",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1921,
+  "difficulty": 5,
+  "prerequisites": [
+   "rings-and-ideals"
+  ]
+ },
+ {
+  "id": "monte-carlo",
+  "title": "Monte Carlo Methods",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1946,
+  "difficulty": 3,
+  "prerequisites": [
+   "expected-value",
+   "algorithm-concept"
+  ]
+ },
+ {
+  "id": "multivariable-calculus",
+  "title": "Multivariable Calculus",
+  "strand": "analysis",
+  "era": "enlightenment",
+  "year": 1760,
+  "difficulty": 3,
+  "prerequisites": [
+   "differentiation-rules",
+   "cartesian-coordinates"
+  ]
+ },
+ {
+  "id": "newtons-method",
+  "title": "Newton's Method",
+  "strand": "computation",
+  "era": "calculus",
+  "year": 1669,
+  "difficulty": 3,
+  "prerequisites": [
+   "derivative-concept"
+  ]
+ },
+ {
+  "id": "nine-chapters",
+  "title": "The Nine Chapters: Linear Systems",
+  "strand": "algebra",
+  "era": "greece",
+  "year": 50,
+  "difficulty": 3,
+  "prerequisites": [
+   "linear-equations-false-position"
+  ]
+ },
+ {
+  "id": "non-euclidean-geometry",
+  "title": "Non-Euclidean Geometry",
+  "strand": "geometry",
+  "era": "enlightenment",
+  "year": 1829,
+  "difficulty": 4,
+  "prerequisites": [
+   "euclid-elements",
+   "proof-and-deduction"
+  ]
+ },
+ {
+  "id": "nonstandard-analysis",
+  "title": "Nonstandard Analysis",
+  "strand": "logic",
+  "era": "modern",
+  "year": 1960,
+  "difficulty": 5,
+  "prerequisites": [
+   "model-theory",
+   "cauchy-limits"
+  ]
+ },
+ {
+  "id": "normal-distribution",
+  "title": "The Normal Distribution",
+  "strand": "probability",
+  "era": "calculus",
+  "year": 1733,
+  "difficulty": 3,
+  "prerequisites": [
+   "bernoulli-large-numbers",
+   "e-and-natural-log"
+  ]
+ },
+ {
+  "id": "np-completeness",
+  "title": "P vs NP and NP-Completeness",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1971,
+  "difficulty": 5,
+  "prerequisites": [
+   "turing-machines",
+   "graph-theory-konigsberg"
+  ]
+ },
+ {
+  "id": "numerical-linear-algebra",
+  "title": "Numerical Linear Algebra",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1947,
+  "difficulty": 4,
+  "prerequisites": [
+   "matrices-linear-algebra",
+   "algorithm-concept"
+  ]
+ },
+ {
+  "id": "omar-khayyam-cubics",
+  "title": "Omar Khayyam and Geometric Cubics",
+  "strand": "algebra",
+  "era": "transmission",
+  "year": 1070,
+  "difficulty": 4,
+  "prerequisites": [
+   "conic-sections-menaechmus",
+   "al-khwarizmi-algebra"
+  ]
+ },
+ {
+  "id": "oresme-graphs",
+  "title": "Oresme: Graphing and the Harmonic Series",
+  "strand": "analysis",
+  "era": "renaissance",
+  "year": 1360,
+  "difficulty": 3,
+  "prerequisites": [
+   "geometric-series"
+  ]
+ },
+ {
+  "id": "pascals-triangle",
+  "title": "Pascal's Triangle and Binomial Coefficients",
+  "strand": "discrete",
+  "era": "transmission",
+  "year": 1050,
+  "difficulty": 2,
+  "prerequisites": [
+   "al-karaji-induction"
+  ]
+ },
+ {
+  "id": "peano-axioms",
+  "title": "Peano Axioms",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1889,
+  "difficulty": 3,
+  "prerequisites": [
+   "arithmetic-basics",
+   "al-karaji-induction"
+  ]
+ },
+ {
+  "id": "pell-equation",
+  "title": "Pell's Equation",
+  "strand": "discrete",
+  "era": "transmission",
+  "year": 1150,
+  "difficulty": 4,
+  "prerequisites": [
+   "brahmagupta-quadratic",
+   "diophantus-equations"
+  ]
+ },
+ {
+  "id": "perfect-numbers",
+  "title": "Perfect Numbers",
+  "strand": "discrete",
+  "era": "greece",
+  "year": -300,
+  "difficulty": 3,
+  "prerequisites": [
+   "prime-numbers"
+  ]
+ },
+ {
+  "id": "perspective-geometry",
+  "title": "Perspective",
+  "strand": "geometry",
+  "era": "renaissance",
+  "year": 1435,
+  "difficulty": 3,
+  "prerequisites": [
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "place-value",
+  "title": "Place Value and Number Bases",
+  "strand": "numbers",
+  "era": "rivers",
+  "year": -2000,
+  "difficulty": 1,
+  "prerequisites": [
+   "arithmetic-basics"
+  ]
+ },
+ {
+  "id": "platonic-solids",
+  "title": "Platonic Solids",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -300,
+  "difficulty": 2,
+  "prerequisites": [
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "plimpton-322",
+  "title": "Plimpton 322 and Pythagorean Triples",
+  "strand": "discrete",
+  "era": "rivers",
+  "year": -1800,
+  "difficulty": 2,
+  "prerequisites": [
+   "babylonian-sexagesimal",
+   "geometry-basics"
+  ]
+ },
+ {
+  "id": "poincare-conjecture",
+  "title": "The Poincaré Conjecture",
+  "strand": "topology",
+  "era": "modern",
+  "year": 2003,
+  "difficulty": 5,
+  "prerequisites": [
+   "fundamental-group",
+   "riemannian-geometry",
+   "differential-topology"
+  ]
+ },
+ {
+  "id": "point-set-topology",
+  "title": "Point-Set Topology",
+  "strand": "topology",
+  "era": "rigor",
+  "year": 1914,
+  "difficulty": 4,
+  "prerequisites": [
+   "topology-surfaces",
+   "metric-spaces"
+  ]
+ },
+ {
+  "id": "prime-number-theorem",
+  "title": "The Prime Number Theorem",
+  "strand": "discrete",
+  "era": "rigor",
+  "year": 1896,
+  "difficulty": 5,
+  "prerequisites": [
+   "riemann-zeta"
+  ]
+ },
+ {
+  "id": "prime-numbers",
+  "title": "Prime Numbers, Factorisation and the Sieve",
+  "strand": "discrete",
+  "era": "greece",
+  "year": -300,
+  "difficulty": 2,
+  "prerequisites": [
+   "euclid-elements"
+  ]
+ },
+ {
+  "id": "probability-games",
+  "title": "Early Probability: Games of Chance",
+  "strand": "probability",
+  "era": "renaissance",
+  "year": 1564,
+  "difficulty": 2,
+  "prerequisites": [
+   "arithmetic-basics",
+   "pascals-triangle"
+  ]
+ },
+ {
+  "id": "probability-pascal-fermat",
+  "title": "The Pascal–Fermat Correspondence",
+  "strand": "probability",
+  "era": "calculus",
+  "year": 1654,
+  "difficulty": 3,
+  "prerequisites": [
+   "probability-games",
+   "pascals-triangle"
+  ]
+ },
+ {
+  "id": "projective-geometry",
+  "title": "Projective Geometry",
+  "strand": "geometry",
+  "era": "calculus",
+  "year": 1639,
+  "difficulty": 4,
+  "prerequisites": [
+   "perspective-geometry",
+   "apollonius-conics"
+  ]
+ },
+ {
+  "id": "proof-and-deduction",
+  "title": "Proof and Deductive Reasoning",
+  "strand": "logic",
+  "era": "greece",
+  "year": -500,
+  "difficulty": 2,
+  "prerequisites": [
+   "thales-geometry"
+  ]
+ },
+ {
+  "id": "ptolemy-trig",
+  "title": "Ptolemy's Theorem and the Almagest",
+  "strand": "geometry",
+  "era": "greece",
+  "year": 150,
+  "difficulty": 3,
+  "prerequisites": [
+   "hipparchus-trig"
+  ]
+ },
+ {
+  "id": "pythagorean-theorem",
+  "title": "The Pythagorean Theorem",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -530,
+  "difficulty": 2,
+  "prerequisites": [
+   "geometry-basics"
+  ]
+ },
+ {
+  "id": "quadratic-reciprocity",
+  "title": "Quadratic Reciprocity",
+  "strand": "discrete",
+  "era": "enlightenment",
+  "year": 1801,
+  "difficulty": 5,
+  "prerequisites": [
+   "modular-arithmetic"
+  ]
+ },
+ {
+  "id": "quantum-hilbert-space",
+  "title": "Mathematical Foundations of Quantum Mechanics",
+  "strand": "analysis",
+  "era": "modern",
+  "year": 1932,
+  "difficulty": 5,
+  "prerequisites": [
+   "hilbert-spaces"
+  ]
+ },
+ {
+  "id": "quartic-equation",
+  "title": "Solving the Quartic",
+  "strand": "algebra",
+  "era": "renaissance",
+  "year": 1545,
+  "difficulty": 4,
+  "prerequisites": [
+   "cubic-equation-solution"
+  ]
+ },
+ {
+  "id": "ramsey-theory",
+  "title": "Ramsey Theory",
+  "strand": "discrete",
+  "era": "modern",
+  "year": 1930,
+  "difficulty": 4,
+  "prerequisites": [
+   "graph-theory-konigsberg"
+  ]
+ },
+ {
+  "id": "random-graphs",
+  "title": "Random Graphs",
+  "strand": "discrete",
+  "era": "modern",
+  "year": 1959,
+  "difficulty": 4,
+  "prerequisites": [
+   "graph-theory-konigsberg",
+   "expected-value"
+  ]
+ },
+ {
+  "id": "real-numbers-dedekind",
+  "title": "Construction of the Real Numbers",
+  "strand": "analysis",
+  "era": "rigor",
+  "year": 1872,
+  "difficulty": 4,
+  "prerequisites": [
+   "irrational-numbers",
+   "epsilon-delta"
+  ]
+ },
+ {
+  "id": "regiomontanus-trig",
+  "title": "Trigonometry as a Science",
+  "strand": "geometry",
+  "era": "renaissance",
+  "year": 1464,
+  "difficulty": 3,
+  "prerequisites": [
+   "law-of-cosines"
+  ]
+ },
+ {
+  "id": "regression-correlation",
+  "title": "Regression and Correlation",
+  "strand": "probability",
+  "era": "rigor",
+  "year": 1886,
+  "difficulty": 3,
+  "prerequisites": [
+   "least-squares",
+   "normal-distribution"
+  ]
+ },
+ {
+  "id": "riemann-integral",
+  "title": "The Riemann Integral",
+  "strand": "analysis",
+  "era": "rigor",
+  "year": 1854,
+  "difficulty": 4,
+  "prerequisites": [
+   "cauchy-limits",
+   "fundamental-theorem-calculus"
+  ]
+ },
+ {
+  "id": "riemann-zeta",
+  "title": "The Riemann Zeta Function",
+  "strand": "discrete",
+  "era": "rigor",
+  "year": 1859,
+  "difficulty": 5,
+  "prerequisites": [
+   "complex-analysis-cauchy",
+   "euler-number-theory"
+  ]
+ },
+ {
+  "id": "riemannian-geometry",
+  "title": "Riemannian Geometry",
+  "strand": "geometry",
+  "era": "rigor",
+  "year": 1854,
+  "difficulty": 5,
+  "prerequisites": [
+   "gauss-surfaces",
+   "non-euclidean-geometry"
+  ]
+ },
+ {
+  "id": "rings-and-ideals",
+  "title": "Rings and Ideals",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1871,
+  "difficulty": 4,
+  "prerequisites": [
+   "group-theory",
+   "modular-arithmetic"
+  ]
+ },
+ {
+  "id": "rsa-cryptography",
+  "title": "Public-Key Cryptography (RSA)",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1977,
+  "difficulty": 4,
+  "prerequisites": [
+   "modular-arithmetic",
+   "euler-number-theory"
+  ]
+ },
+ {
+  "id": "russell-paradox",
+  "title": "Russell's Paradox",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1901,
+  "difficulty": 4,
+  "prerequisites": [
+   "cantor-set-theory",
+   "frege-predicate-logic"
+  ]
+ },
+ {
+  "id": "smooth-manifolds",
+  "title": "Smooth Manifolds",
+  "strand": "topology",
+  "era": "modern",
+  "year": 1936,
+  "difficulty": 4,
+  "prerequisites": [
+   "point-set-topology",
+   "multivariable-calculus"
+  ]
+ },
+ {
+  "id": "sumerian-numerals",
+  "title": "Proto-Cuneiform Numerals",
+  "strand": "numbers",
+  "era": "counting",
+  "year": -3200,
+  "difficulty": 1,
+  "prerequisites": [
+   "clay-tokens"
+  ]
+ },
+ {
+  "id": "symbolic-algebra",
+  "title": "Symbolic Algebra",
+  "strand": "algebra",
+  "era": "renaissance",
+  "year": 1591,
+  "difficulty": 2,
+  "prerequisites": [
+   "al-khwarizmi-algebra"
+  ]
+ },
+ {
+  "id": "tally-counting",
+  "title": "Tally Marks and the Birth of Counting",
+  "strand": "numbers",
+  "era": "counting",
+  "year": -20000,
+  "difficulty": 1,
+  "prerequisites": []
+ },
+ {
+  "id": "taylor-series",
+  "title": "Taylor Series",
+  "strand": "analysis",
+  "era": "calculus",
+  "year": 1715,
+  "difficulty": 4,
+  "prerequisites": [
+   "differentiation-rules",
+   "binomial-series"
+  ]
+ },
+ {
+  "id": "tensor-calculus",
+  "title": "Tensor Calculus",
+  "strand": "geometry",
+  "era": "rigor",
+  "year": 1900,
+  "difficulty": 5,
+  "prerequisites": [
+   "riemannian-geometry",
+   "vector-spaces"
+  ]
+ },
+ {
+  "id": "thales-geometry",
+  "title": "Thales and the First Theorems",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -585,
+  "difficulty": 2,
+  "prerequisites": [
+   "geometry-basics"
+  ]
+ },
+ {
+  "id": "three-classical-problems",
+  "title": "Squaring the Circle, Doubling the Cube, Trisecting the Angle",
+  "strand": "geometry",
+  "era": "greece",
+  "year": -430,
+  "difficulty": 3,
+  "prerequisites": [
+   "geometry-basics",
+   "irrational-numbers"
+  ]
+ },
+ {
+  "id": "topology-surfaces",
+  "title": "Surfaces and the Möbius Strip",
+  "strand": "topology",
+  "era": "rigor",
+  "year": 1858,
+  "difficulty": 3,
+  "prerequisites": [
+   "graph-theory-konigsberg"
+  ]
+ },
+ {
+  "id": "transfinite-numbers",
+  "title": "Ordinals and Cardinals",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1895,
+  "difficulty": 5,
+  "prerequisites": [
+   "cantor-set-theory"
+  ]
+ },
+ {
+  "id": "turing-machines",
+  "title": "Turing Machines and Computability",
+  "strand": "computation",
+  "era": "modern",
+  "year": 1936,
+  "difficulty": 4,
+  "prerequisites": [
+   "algorithm-concept",
+   "cantor-set-theory",
+   "frege-predicate-logic"
+  ]
+ },
+ {
+  "id": "type-theory",
+  "title": "Type Theory and Proof Assistants",
+  "strand": "logic",
+  "era": "modern",
+  "year": 1972,
+  "difficulty": 5,
+  "prerequisites": [
+   "lambda-calculus"
+  ]
+ },
+ {
+  "id": "vector-spaces",
+  "title": "Vector Spaces",
+  "strand": "algebra",
+  "era": "rigor",
+  "year": 1888,
+  "difficulty": 3,
+  "prerequisites": [
+   "matrices-linear-algebra"
+  ]
+ },
+ {
+  "id": "zeno-paradoxes",
+  "title": "Zeno's Paradoxes",
+  "strand": "analysis",
+  "era": "greece",
+  "year": -450,
+  "difficulty": 3,
+  "prerequisites": [
+   "arithmetic-basics",
+   "proof-and-deduction"
+  ]
+ },
+ {
+  "id": "zero-negatives",
+  "title": "Zero and Negative Numbers",
+  "strand": "numbers",
+  "era": "transmission",
+  "year": 628,
+  "difficulty": 2,
+  "prerequisites": [
+   "place-value"
+  ]
+ },
+ {
+  "id": "zfc-set-theory",
+  "title": "ZFC Set Theory",
+  "strand": "logic",
+  "era": "rigor",
+  "year": 1908,
+  "difficulty": 5,
+  "prerequisites": [
+   "russell-paradox"
+  ]
+ }
+]

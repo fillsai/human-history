@@ -2,17 +2,11 @@
 
 import Link from "next/link";
 import { STRAND_BY_KEY, formatYear } from "@/content/meta";
-import type { Strand } from "@/lib/schema";
+import type { BankManifestTopic } from "@/lib/bank-types";
 import { isWeak, masteryOf } from "@/lib/session";
 import { useProgress } from "@/lib/store";
 
-interface Row {
-  id: string;
-  title: string;
-  year: number;
-  strand: Strand;
-  problemIds: string[];
-}
+type Row = Pick<BankManifestTopic, "id" | "title" | "year" | "strand" | "problemIds">;
 
 export function PracticeDashboard({ topics }: { topics: Row[] }) {
   const { attempts, completed } = useProgress();

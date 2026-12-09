@@ -4,27 +4,58 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { nowMs } from "@/lib/clock";
 import { ProblemCard } from "@/components/ProblemCard";
-import type { Problem } from "@/lib/schema";
+import { bankUrl, type BankItem, type BankManifestTopic } from "@/lib/bank-types";
+import type { EraKey } from "@/lib/schema";
 import { buildSession, isWeak, masteryOf, type Session } from "@/lib/session";
 import { addDays, computeStreak, dayKey, isDue, startOfDay, type Outcome } from "@/lib/srs";
 import { useProgress } from "@/lib/store";
 
-export interface BankItem {
-  topicId: string;
-  topicTitle: string;
-  topicYear: number;
-  prerequisites: string[];
-  problem: Problem;
-}
+export type { BankItem };
 
 const noop = () => () => {};
 function useHydrated(): boolean {
   return useSyncExternalStore(noop, () => true, () => false);
 }
 
-export function TodayClient({ bank }: { bank: BankItem[] }) {
+/** Eras whose problem banks this learner can need today: eligible new topics plus topics that own a card. */
+function erasNeeded(manifest: BankManifestTopic[], completed: Record<string, number>, cards: Record<string, unknown>): EraKey[] {
+  const eras = new Set<EraKey>();
+  for (const t of manifest) {
+    const eligible = !!completed[t.id] || t.prerequisites.every((p) => completed[p]);
+    if (eligible || t.problemIds.some((id) => cards[id])) eras.add(t.era);
+  }
+  return [...eras];
+}
+
+export function TodayClient({ manifest }: { manifest: BankManifestTopic[] }) {
   const hydrated = useHydrated();
   const state = useProgress();
+  const [loaded, setLoaded] = useState<Partial<Record<EraKey, BankItem[]>>>({});
+  const [loadError, setLoadError] = useState(false);
+  const needed = useMemo(
+    () => (hydrated ? erasNeeded(manifest, state.completed, state.cards) : []),
+    [hydrated, manifest, state.completed, state.cards],
+  );
+
+  // Fetch only the era banks that are needed; each file is a static JSON and is cached by the browser.
+  useEffect(() => {
+    const missing = needed.filter((e) => !loaded[e]);
+    if (!missing.length) return;
+    let cancelled = false;
+    Promise.all(missing.map((e) => fetch(bankUrl(e)).then((r) => (r.ok ? (r.json() as Promise<BankItem[]>) : Promise.reject(new Error(String(r.status)))))))
+      .then((rows) => {
+        if (!cancelled) setLoaded((l) => ({ ...l, ...Object.fromEntries(missing.map((e, i) => [e, rows[i]])) }));
+      })
+      .catch(() => {
+        if (!cancelled) setLoadError(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [needed, loaded]);
+
+  const ready = hydrated && needed.every((e) => loaded[e]);
+  const bank = useMemo(() => needed.flatMap((e) => loaded[e] ?? []), [needed, loaded]);
   const byId = useMemo(() => Object.fromEntries(bank.map((b) => [b.problem.id, b])), [bank]);
   const [session, setSession] = useState<Session | null>(null);
   const [pos, setPos] = useState(0);
@@ -34,7 +65,7 @@ export function TodayClient({ bank }: { bank: BankItem[] }) {
 
   // Freeze today's set once (answering must not reshuffle the queue under the learner).
   useEffect(() => {
-    if (!hydrated || session) return;
+    if (!ready || session) return;
     const topics = [...new Map(bank.map((b) => [b.topicId, { id: b.topicId, year: b.topicYear, prerequisites: b.prerequisites }])).values()];
     const s = buildSession({
       bank: bank.map((b) => ({ id: b.problem.id, topicId: b.topicId, level: b.problem.level })),
@@ -46,7 +77,7 @@ export function TodayClient({ bank }: { bank: BankItem[] }) {
     });
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setSession(s);
-  }, [hydrated, session, bank, state]);
+  }, [ready, session, bank, state]);
 
   useEffect(() => {
     if (resolvedNow) nextRef.current?.focus();
@@ -60,16 +91,8 @@ export function TodayClient({ bank }: { bank: BankItem[] }) {
   const totalCards = Object.keys(state.cards).length;
 
   const weak = useMemo(() => {
-    const topics = new Map<string, { title: string; ids: string[] }>();
-    for (const b of bank) {
-      const t = topics.get(b.topicId) ?? { title: b.topicTitle, ids: [] };
-      t.ids.push(b.problem.id);
-      topics.set(b.topicId, t);
-    }
-    return [...topics.entries()]
-      .map(([id, t]) => ({ id, title: t.title, m: masteryOf(id, t.ids, state.attempts) }))
-      .filter((x) => isWeak(x.m));
-  }, [bank, state.attempts]);
+    return manifest.map((t) => ({ id: t.id, title: t.title, m: masteryOf(t.id, t.problemIds, state.attempts) })).filter((x) => isWeak(x.m));
+  }, [manifest, state.attempts]);
 
   const upcoming = useMemo(() => {
     if (!hydrated) return [];
@@ -113,7 +136,7 @@ export function TodayClient({ bank }: { bank: BankItem[] }) {
 
       <section aria-label="Today's session" className="mt-8">
         {!session ? (
-          <p className="text-dim">Loading your set…</p>
+          <p className="text-dim" role="status">{loadError ? "Could not load your problems. Check your connection and reload." : "Loading your set…"}</p>
         ) : queue.length === 0 ? (
           <div className="card-dashed p-6" data-testid="empty-session">
             <h2 className="font-display text-2xl font-semibold">Nothing due, and nothing new unlocked</h2>

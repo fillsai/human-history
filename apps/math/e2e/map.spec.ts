@@ -1,3 +1,4 @@
+import { AVAILABLE } from "../content";
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
@@ -14,7 +15,7 @@ test("home renders the map with every topic, the number line and a legend", asyn
   await expect(page.getByTestId("map-svg")).toBeVisible();
   const nodes = page.locator("[data-node]");
   expect(await nodes.count()).toBeGreaterThanOrEqual(150);
-  expect(await page.locator('[data-node][data-state="ready"], [data-node][data-state="locked"]').count()).toBe(12);
+  expect(await page.locator('[data-node][data-state="ready"], [data-node][data-state="locked"]').count()).toBe(AVAILABLE.length);
   await expect(page.getByRole("navigation", { name: /number line of time/i })).toBeVisible();
   await expect(page.getByRole("list", { name: "Legend" })).toBeVisible();
 });
@@ -192,7 +193,7 @@ test("lesson page renders KaTeX, practice and cheat sheet; completing fills the 
   const btn = page.getByTestId("complete-btn");
   await btn.click();
   await expect(btn).toContainText("Completed");
-  await expect(page.getByTestId("progress-count")).toContainText("1 / 12");
+  await expect(page.getByTestId("progress-count")).toContainText(`1 / ${AVAILABLE.length}`);
   await page.goto("/", { waitUntil: "networkidle" });
   await expect(page.locator('[data-node="pythagorean-theorem"]')).toHaveAttribute("data-state", "done");
   // persistence across reload

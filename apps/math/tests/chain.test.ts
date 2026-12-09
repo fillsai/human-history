@@ -33,7 +33,9 @@ describe("chain helpers", () => {
     const lessons = TOPICS.filter((t) => t.status === "available");
     expect(nextStep(lessons, {})?.id).toBe("tally-counting");
     const done: Record<string, number> = { "tally-counting": 1 };
-    expect(nextStep(lessons, done)?.id).toBe("arithmetic-basics");
+    const firstReady = lessons.find((t) => !done[t.id] && t.prerequisites.every((p) => done[p]));
+    expect(nextStep(lessons, done)?.id).toBe(firstReady!.id);
+    expect(nextStep(lessons, done)?.id).toBe("body-counting-number-words");
     for (const t of lessons) done[t.id] = 1;
     expect(nextStep(lessons, done)).toBeUndefined();
   });

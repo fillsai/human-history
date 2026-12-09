@@ -1,3 +1,6 @@
+import { AVAILABLE } from "../content";
+const FORMULAS = AVAILABLE.reduce((n, t) => n + t.sheet!.formulas.length, 0);
+const WORDS = AVAILABLE.reduce((n, t) => n + t.glossary.length, 0);
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
@@ -69,25 +72,25 @@ test("sheets index, topic sheet and era bundle render; print hides chrome", asyn
 test("formula index filters by text and strand", async ({ page }) => {
   await page.goto("/formulas", { waitUntil: "networkidle" });
   const count = page.getByTestId("formula-count");
-  await expect(count).toContainText("of 39 formulas");
+  await expect(count).toContainText(`of ${FORMULAS} formulas`);
   await page.getByLabel("Filter formulas").fill("circle");
-  await expect(count).not.toContainText("39 of 39");
+  await expect(count).not.toContainText(`${FORMULAS} of ${FORMULAS}`);
   const n = await page.getByTestId("formula-list").locator("li").count();
   expect(n).toBeGreaterThan(0);
   await page.getByLabel("Filter formulas").fill("qqqq");
   await expect(page.getByText("No formula matches")).toBeVisible();
   await page.getByLabel("Filter formulas").fill("");
   await page.getByRole("button", { name: "Number & Arithmetic" }).click();
-  await expect(count).not.toContainText("39 of 39");
+  await expect(count).not.toContainText(`${FORMULAS} of ${FORMULAS}`);
   await axe(page);
 });
 
 test("glossary lists etymology and origin, filters, and anchors work", async ({ page }) => {
   await page.goto("/glossary", { waitUntil: "networkidle" });
-  await expect(page.getByTestId("word-count")).toContainText("of 40 words");
+  await expect(page.getByTestId("word-count")).toContainText(`of ${WORDS} words`);
   await expect(page.getByText("Etymology").first()).toBeVisible();
   await page.getByLabel("Filter words").fill("Greek");
-  await expect(page.getByTestId("word-count")).not.toContainText("40 of 40");
+  await expect(page.getByTestId("word-count")).not.toContainText(`${WORDS} of ${WORDS}`);
   await axe(page);
   await page.goto("/glossary#hypotenuse", { waitUntil: "networkidle" });
   await expect(page.locator('[data-word="hypotenuse"]')).toBeInViewport();

@@ -100,9 +100,9 @@ describe("readability checker", () => {
   });
 });
 
-describe("the 12 full lessons: plain-language format", () => {
+describe("every full lesson: plain-language format", () => {
   it("has a boxed 'In simple words' summary, a Quick check with answers, short sentences and glossed jargon", () => {
-    expect(AVAILABLE.length).toBe(12);
+    expect(AVAILABLE.length).toBeGreaterThanOrEqual(12);
     const bad: string[] = [];
     for (const t of AVAILABLE) for (const i of lessonIssues(t.lesson!)) bad.push(`${t.id}: ${i.problem}`);
     expect(bad).toEqual([]);

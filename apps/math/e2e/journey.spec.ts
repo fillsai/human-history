@@ -1,3 +1,4 @@
+import { AVAILABLE } from "../content";
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
@@ -19,7 +20,7 @@ test.describe("journey home", () => {
     for (const m of ["follow", "explore", "branch"]) await expect(page.getByTestId(`mode-${m}`)).toBeVisible();
     await expect(page.getByTestId("mode-follow")).toHaveAttribute("aria-checked", "true");
     await expect(page.getByTestId("follow-step")).toContainText("Tally Marks");
-    await expect(page.getByTestId("follow-step")).toContainText("Step 1 of 12");
+    await expect(page.getByTestId("follow-step")).toContainText(`Step 1 of ${AVAILABLE.length}`);
     await page.getByTestId("follow-show").click();
     await expect(page.getByTestId("focus-panel")).toHaveAttribute("data-topic", "tally-counting");
     await page.getByTestId("follow-open").click();
@@ -37,7 +38,7 @@ test.describe("journey home", () => {
     await page.getByTestId("continue-open").click();
     await expect(page).toHaveURL(/\/topic\/arithmetic-basics/);
     await page.goto("/", { waitUntil: "networkidle" });
-    await expect(page.getByTestId("follow-step")).toContainText("Step 2 of 12");
+    await expect(page.getByTestId("follow-step")).toContainText(`Step 2 of ${AVAILABLE.length}`);
   });
 
   test("explore mode scrolls to the map; branch mode collapses the other branches and can expand them again", async ({ page }) => {
@@ -140,7 +141,7 @@ test.describe("pan, zoom, minimap, keyboard, filters", () => {
     expect(await scroller.evaluate((el) => el.scrollLeft)).toBeGreaterThan(startLeft + 100);
     expect(page.url()).not.toContain("/topic/");
 
-    await page.mouse.move(box.x + 500, box.y + 200);
+    await page.mouse.move(box.x + 500, Math.max(box.y + 200, 160)); // stay below the sticky header
     await page.keyboard.down("Control");
     await page.mouse.wheel(0, -200);
     await page.keyboard.up("Control");

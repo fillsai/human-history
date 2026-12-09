@@ -111,3 +111,17 @@ test("Today and a problem card pass axe", async ({ page }) => {
   const res = await new AxeBuilder({ page }).analyze();
   expect(res.violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([]);
 });
+
+test("Today lazy-loads only the era problem banks the learner can reach", async ({ page }) => {
+  const banks: string[] = [];
+  page.on("request", (r) => {
+    const m = /\/bank\/([a-z]+)$/.exec(new URL(r.url()).pathname);
+    if (m) banks.push(m[1]);
+  });
+  await fresh(page, "/today");
+  await expect(page.getByTestId("session-progress")).toBeVisible();
+  expect(banks.length).toBeGreaterThan(0);
+  expect(banks).not.toContain("modern");
+  expect(banks).not.toContain("rigor");
+  expect(new Set(banks).size).toBeLessThan(5);
+});

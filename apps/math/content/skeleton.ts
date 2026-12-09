@@ -23,11 +23,6 @@ const S = (
  */
 const RAW_SKELETON: TopicStub[] = [
   // ---------------- Counting (-40000 .. -3000) ----------------
-  S("body-counting-number-words", "Body Counting and Number Words", "numbers", -15000, "Many cultures worldwide", 1, ["tally-counting"], "Fingers, toes and body parts as counting systems, and why so many languages count in fives, tens and twenties."),
-  S("lunar-calendars", "Counting Time: Lunar Calendars", "numbers", -8000, "Mesolithic and Neolithic peoples (earliest claims debated)", 1, ["tally-counting"], "Tracking moon phases and seasons with marks: the first applied mathematics of time."),
-  S("clay-tokens", "Clay Tokens and Accounting", "numbers", -8000, "Neolithic Near East", 1, ["tally-counting"], "Small clay shapes stood for measures of grain and animals, the ancestors of written numerals."),
-  S("egyptian-numerals", "Egyptian Hieroglyphic Numerals", "numbers", -3200, "Early dynastic Egypt", 1, ["tally-counting"], "A decimal grouping system with a separate sign for each power of ten."),
-  S("sumerian-numerals", "Proto-Cuneiform Numerals", "numbers", -3200, "Uruk, Sumer", 1, ["clay-tokens"], "Impressed signs in clay for counts of grain, beer and livestock: the roots of base 60."),
 
   // ---------------- River Valleys (-3000 .. -600) ----------------
   S("early-measurement", "Weights, Lengths and Standard Units", "numbers", -2500, "Indus Valley and Mesopotamia", 1, ["arithmetic-basics"], "Standardised weights and lengths make trade and building repeatable and drive the need for exact ratios."),
