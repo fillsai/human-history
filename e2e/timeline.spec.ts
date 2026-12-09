@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
-import { xToYear } from "../lib/time-scale";
+import { maxYear, minYear, xToYear } from "../lib/time-scale";
 
 const WIDTH = 1440;
 
@@ -22,6 +22,25 @@ test("overview click sets year and URL; reload restores", async ({ page }) => {
   expect(Math.abs(y - expectedYear)).toBeLessThan(5000);
   await page.reload();
   expect(new URL(page.url()).searchParams.get("y")).toBe(String(y));
+});
+
+test("keyboard navigation on overview", async ({ page }) => {
+  await page.setViewportSize({ width: WIDTH, height: 900 });
+  await page.goto("/?y=1500");
+  const slider = page.getByRole("slider", { name: /human history timeline overview/i });
+  await slider.focus();
+  await slider.press("Home");
+  await expect.poll(() => new URL(page.url()).searchParams.get("y")).toBe(
+    String(minYear()),
+  );
+  await slider.press("End");
+  await expect.poll(() => new URL(page.url()).searchParams.get("y")).toBe(
+    String(maxYear()),
+  );
+  await slider.press("ArrowLeft");
+  await expect.poll(() => Number(new URL(page.url()).searchParams.get("y"))).toBe(
+    maxYear() - 1,
+  );
 });
 
 test("category filter via command palette", async ({ page }) => {
