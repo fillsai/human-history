@@ -370,3 +370,127 @@ body {
     color: #000 !important;
   }
 }
+
+/* ---------- Command palette (cmdk) ---------- */
+.palette-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(3, 7, 18, 0.72);
+  backdrop-filter: blur(3px);
+}
+.palette {
+  position: fixed;
+  z-index: 91;
+  top: 12vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(640px, calc(100vw - 1.5rem));
+  background: linear-gradient(180deg, #132349, #0b1530);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+.palette-input {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--chalk);
+  font-family: var(--font-mono), monospace;
+  font-size: 1rem;
+  outline: none;
+}
+.palette-list {
+  max-height: min(52vh, 420px);
+  overflow-y: auto;
+  padding: 0.4rem;
+}
+.palette-group [cmdk-group-heading] {
+  padding: 0.5rem 0.6rem 0.25rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--chalk-faint);
+}
+.palette-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.5rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--chalk);
+}
+.palette-item[data-selected="true"] {
+  background: var(--panel-2);
+  outline: 1px solid var(--amber);
+}
+.palette-title {
+  font-size: 0.95rem;
+}
+.palette-sub {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  color: var(--chalk-dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.palette-empty {
+  padding: 1.2rem;
+  color: var(--chalk-dim);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+}
+.palette-foot {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem 0.9rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.66rem;
+  color: var(--chalk-faint);
+}
+
+/* ---------- Printable sheets ---------- */
+.print-only {
+  display: none;
+}
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  .print-only {
+    display: block;
+  }
+  .print-sheet {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  .print-avoid,
+  .print-sheet section,
+  .print-sheet li {
+    break-inside: avoid;
+  }
+  .print-sheet .text-dim,
+  .print-sheet .text-faint,
+  .print-sheet .label,
+  .print-sheet h1,
+  .print-sheet h2,
+  .print-sheet h3,
+  .print-sheet dt,
+  .print-sheet dd,
+  .print-sheet span {
+    color: #000 !important;
+  }
+  .palette,
+  .palette-overlay,
+  footer,
+  .skip-link {
+    display: none !important;
+  }
+}

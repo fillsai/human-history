@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, IBM_Plex_Mono, Source_Serif_4 } from "next/font/google";
 import "katex/dist/katex.min.css";
 import "./globals.css";
+import { CommandPalette } from "@/components/CommandPalette";
 import { SiteHeader } from "@/components/SiteHeader";
 import { AVAILABLE, TOPICS } from "@/content";
 
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <SiteHeader availableIds={AVAILABLE.map((t) => t.id)} total={TOPICS.length} />
+        <CommandPalette />
         <main id="main">{children}</main>
         <footer className="no-print mx-auto mt-24 max-w-6xl border-t border-dashed border-line px-5 py-8 text-sm text-faint">
           <p className="label">Mathema · the chronology of mathematics</p>

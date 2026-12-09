@@ -94,7 +94,7 @@ export function ProblemCard({ problem, index, mode = "practice", label, onResolv
   const feedbackId = `${uid}-fb`;
 
   return (
-    <article className="card p-5" data-problem={problem.id} data-phase={phase} aria-labelledby={`${uid}-t`}>
+    <article id={problem.id} className="card p-5 scroll-mt-24" data-problem={problem.id} data-phase={phase} aria-labelledby={`${uid}-t`}>
       <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
         {index !== undefined && <span className="font-mono text-xs text-amber">#{index + 1}</span>}
         <span id={`${uid}-t`} className="label">

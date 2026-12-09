@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { nowMs } from "@/lib/clock";
+import { SearchButton } from "@/components/CommandPalette";
 import { isDue } from "@/lib/srs";
 import { useProgress } from "@/lib/store";
 
@@ -10,6 +11,9 @@ export const NAV = [
   { href: "/", label: "Map" },
   { href: "/today", label: "Today" },
   { href: "/practice", label: "Practice" },
+  { href: "/sheets", label: "Sheets" },
+  { href: "/formulas", label: "Formulas" },
+  { href: "/glossary", label: "Glossary" },
   { href: "/library", label: "Library" },
 ] as const;
 
@@ -38,7 +42,7 @@ export function SiteHeader({ availableIds, total }: { availableIds: string[]; to
           <span className="font-display text-xl font-semibold tracking-tight">Mathema</span>
           <span className="label hidden sm:inline">chronology of mathematics</span>
         </Link>
-        <nav aria-label="Primary" className="flex items-center gap-1">
+        <nav aria-label="Primary" className="flex flex-wrap items-center gap-1">
           {NAV.map((n) => {
             const active = n.href === "/" ? pathname === "/" : pathname.startsWith(n.href);
             return (
@@ -60,7 +64,8 @@ export function SiteHeader({ availableIds, total }: { availableIds: string[]; to
             );
           })}
         </nav>
-        <div className="ml-auto flex items-center gap-3" aria-label="Your progress">
+        <div className="ml-auto flex items-center gap-3">
+          <SearchButton />
           <div className="hidden text-right sm:block">
             <div className="label">lessons done</div>
             <div className="font-mono text-sm text-chalk" data-testid="progress-count">

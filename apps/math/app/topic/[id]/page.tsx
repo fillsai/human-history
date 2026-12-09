@@ -3,9 +3,10 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { DEPENDENTS, TOPICS, TOPIC_BY_ID } from "@/content";
 import { DIFFICULTY_LABEL, ERA_BY_KEY, STRAND_BY_KEY, formatYear } from "@/content/meta";
-import { headingsOf, renderInline, renderMd, renderMath } from "@/lib/md";
+import { headingsOf, renderInline, renderMd } from "@/lib/md";
 import { toMeta } from "@/lib/meta";
 import { CompleteButton, PrereqList } from "@/components/TopicClient";
+import { SheetView } from "@/components/SheetView";
 import { PracticeSet } from "@/components/PracticeSet";
 
 export const dynamicParams = false;
@@ -99,37 +100,14 @@ export default async function TopicPage({ params }: Props) {
                   <h2 id="sheet-h" className="font-display text-3xl font-bold">
                     Cheat sheet
                   </h2>
-                  <div className="card mt-4 p-5" data-testid="sheet">
-                    {topic.sheet.formulas.length > 0 && (
-                      <>
-                        <h3 className="label mb-2">Formulas</h3>
-                        <ul className="space-y-3">
-                          {topic.sheet.formulas.map((f) => (
-                            <li key={f.name} className="grid gap-1 sm:grid-cols-[220px_1fr] sm:items-center">
-                              <span className="font-mono text-xs text-dim">{f.name}</span>
-                              <span className="overflow-x-auto" dangerouslySetInnerHTML={{ __html: renderMath(f.tex, false) }} />
-                            </li>
-                          ))}
-                        </ul>
-                      </>
-                    )}
-                    <h3 className="label mb-2 mt-5">Key ideas</h3>
-                    <ul className="space-y-1.5 pl-5 text-dim" style={{ listStyle: "square" }}>
-                      {topic.sheet.keyIdeas.map((k) => (
-                        <li key={k} dangerouslySetInnerHTML={{ __html: renderInline(k) }} />
-                      ))}
-                    </ul>
-                    {topic.sheet.pitfalls.length > 0 && (
-                      <>
-                        <h3 className="label mb-2 mt-5">Common pitfalls</h3>
-                        <ul className="space-y-1.5 pl-5 text-dim" style={{ listStyle: "square" }}>
-                          {topic.sheet.pitfalls.map((k) => (
-                            <li key={k} dangerouslySetInnerHTML={{ __html: renderInline(k) }} />
-                          ))}
-                        </ul>
-                      </>
-                    )}
+                  <div className="card mt-4 p-5">
+                    <SheetView sheet={topic.sheet} />
                   </div>
+                  <p className="mt-3 font-mono text-xs">
+                    <Link href={`/sheets/topic/${topic.id}`} className="text-cyan underline underline-offset-4">
+                      Printable version
+                    </Link>
+                  </p>
                 </section>
               )}
 
