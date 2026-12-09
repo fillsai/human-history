@@ -13,6 +13,7 @@ export default defineConfig({
   webServer: {
     command: "bun run serve:e2e",
     port: 4174,
+    env: { LIBRARY_PASSCODE: "e2e-passcode", BLOB_READ_WRITE_TOKEN: "", LIBRARY_COOKIE_SECRET: "e2e-cookie-secret" },
     reuseExistingServer: !process.env.CI,
   },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],

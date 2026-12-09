@@ -1,8 +1,8 @@
 {
   "installCommand": "bun install",
   "buildCommand": "bun run build",
-  "outputDirectory": "out",
-  "framework": null,
+  "framework": "nextjs",
+  "outputDirectory": ".next",
   "git": {
     "deploymentEnabled": false
   }

@@ -8,6 +8,9 @@ import { toMeta } from "@/lib/meta";
 import { CompleteButton, PrereqList } from "@/components/TopicClient";
 import { SheetView } from "@/components/SheetView";
 import { PracticeSet } from "@/components/PracticeSet";
+import { AvailabilityBadge } from "@/components/LibraryClient";
+import { LEVEL_LABEL } from "@/content/library-map";
+import { availability, booksForTopic } from "@/lib/library";
 
 export const dynamicParams = false;
 
@@ -36,6 +39,7 @@ export default async function TopicPage({ params }: Props) {
   const prev = TOPICS[idx - 1];
   const next = TOPICS[idx + 1];
   const available = topic.status === "available";
+  const books = booksForTopic(topic.id);
   const toc = available ? headingsOf(topic.lesson!) : [];
 
   return (
@@ -181,6 +185,35 @@ export default async function TopicPage({ params }: Props) {
           )}
         </aside>
       </div>
+
+      {books.length > 0 && (
+        <section id="books" aria-labelledby="books-h" className="mt-14" data-testid="topic-books">
+          <h2 id="books-h" className="font-display text-3xl font-bold">
+            Books for this topic
+          </h2>
+          <p className="mt-1 max-w-2xl text-dim">Textbooks from the library that cover this topic at a suitable level, hosted copies first.</p>
+          <ul className="mt-4 grid gap-3 md:grid-cols-2">
+            {books.slice(0, 6).map((b) => (
+              <li key={b.id} className="card p-4">
+                <Link href={`/library/${b.id}`} className="font-display text-lg font-semibold leading-snug hover:text-amber">
+                  {b.title}
+                </Link>
+                <p className="mt-1 text-sm text-dim">
+                  {b.country} · {LEVEL_LABEL[b.level]}
+                </p>
+                <div className="mt-2">
+                  <AvailabilityBadge value={availability(b)} />
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 font-mono text-xs">
+            <Link href={`/library?topic=${topic.id}`} className="text-cyan underline underline-offset-4">
+              {books.length > 6 ? `See all ${books.length} books for this topic` : "Open in the library"}
+            </Link>
+          </p>
+        </section>
+      )}
 
       <nav aria-label="Neighbouring topics in time" className="mt-16 grid gap-3 border-t border-dashed border-line pt-6 sm:grid-cols-2">
         {prev ? (

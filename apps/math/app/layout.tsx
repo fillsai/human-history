@@ -34,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             Progress is stored only in this browser. Dates are approximate; credit for ancient results is traditional and
             often shared.
           </p>
+          <p className="mt-2 max-w-xl">Textbook library: hosted PDFs open with a passcode, every book links to its official source.</p>
         </footer>
       </body>
     </html>

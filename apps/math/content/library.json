@@ -1,0 +1,5451 @@
+{
+ "generatedAt": "2026-12-09T12:44:54.055Z",
+ "books": [
+  {
+   "id": "morris-topology-without-tears",
+   "title": "Topology Without Tears",
+   "country": "Australia",
+   "publisher": "Sidney A. Morris / University of New England & Federation University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "topology"
+   ],
+   "keywords": [
+    "metric spaces",
+    "topological spaces",
+    "compactness",
+    "connectedness"
+   ],
+   "licence": "Free author copy (non-commercial)",
+   "officialUrl": "https://www.topologywithouttears.net/",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Download failed: topbook.pdf returns 404 (file moved); see the official page for the current edition."
+  },
+  {
+   "id": "teschl-mathematical-methods-quantum-mechanics",
+   "title": "Mathematical Methods in Quantum Mechanics (with Applications to Schrödinger Operators)",
+   "country": "Austria",
+   "publisher": "Gerald Teschl / University of Vienna",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Hilbert spaces",
+    "self-adjoint operators",
+    "spectral theory",
+    "Schrödinger operators"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.mat.univie.ac.at/~gerald/ftp/book-schroe/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1538372,
+   "blobPath": "library/austria/teschl-mathematical-methods-quantum-mechanics.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "teschl-odes-dynamical-systems",
+   "title": "Ordinary Differential Equations and Dynamical Systems",
+   "country": "Austria",
+   "publisher": "Gerald Teschl / University of Vienna",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "differential-equations",
+    "analysis"
+   ],
+   "keywords": [
+    "ODE",
+    "dynamical systems",
+    "stability",
+    "Sturm-Liouville"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.mat.univie.ac.at/~gerald/ftp/book-ode/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 4133331,
+   "blobPath": "library/austria/teschl-odes-dynamical-systems.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "obmep-pic-apostila-1",
+   "title": "OBMEP PIC Apostila 1 (Olimpíada Brasileira de Matemática das Escolas Públicas)",
+   "country": "Brazil",
+   "publisher": "OBMEP / IMPA / Ministério da Educação",
+   "language": "pt",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory",
+    "geometry",
+    "discrete"
+   ],
+   "keywords": [
+    "olympiad problems",
+    "number theory",
+    "combinatorics",
+    "geometry"
+   ],
+   "licence": "Free public programme material (OBMEP)",
+   "officialUrl": "https://www.obmep.org.br/material.htm",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2457995,
+   "blobPath": "library/brazil/obmep-pic-apostila-1.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "obmep-pic-apostila-2",
+   "title": "OBMEP PIC Apostila 2 (Olimpíada Brasileira de Matemática das Escolas Públicas)",
+   "country": "Brazil",
+   "publisher": "OBMEP / IMPA / Ministério da Educação",
+   "language": "pt",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory",
+    "geometry",
+    "discrete"
+   ],
+   "keywords": [
+    "olympiad problems",
+    "number theory",
+    "combinatorics",
+    "geometry"
+   ],
+   "licence": "Free public programme material (OBMEP)",
+   "officialUrl": "https://www.obmep.org.br/material.htm",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1288518,
+   "blobPath": "library/brazil/obmep-pic-apostila-2.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "obmep-pic-apostila-3",
+   "title": "OBMEP PIC Apostila 3 (Olimpíada Brasileira de Matemática das Escolas Públicas)",
+   "country": "Brazil",
+   "publisher": "OBMEP / IMPA / Ministério da Educação",
+   "language": "pt",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory",
+    "geometry",
+    "discrete"
+   ],
+   "keywords": [
+    "olympiad problems",
+    "number theory",
+    "combinatorics",
+    "geometry"
+   ],
+   "licence": "Free public programme material (OBMEP)",
+   "officialUrl": "https://www.obmep.org.br/material.htm",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 3230926,
+   "blobPath": "library/brazil/obmep-pic-apostila-3.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "obmep-pic-apostila-4",
+   "title": "OBMEP PIC Apostila 4 (Olimpíada Brasileira de Matemática das Escolas Públicas)",
+   "country": "Brazil",
+   "publisher": "OBMEP / IMPA / Ministério da Educação",
+   "language": "pt",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory",
+    "geometry",
+    "discrete"
+   ],
+   "keywords": [
+    "olympiad problems",
+    "number theory",
+    "combinatorics",
+    "geometry"
+   ],
+   "licence": "Free public programme material (OBMEP)",
+   "officialUrl": "https://www.obmep.org.br/material.htm",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 824512,
+   "blobPath": "library/brazil/obmep-pic-apostila-4.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "obmep-pic-apostila-5",
+   "title": "OBMEP PIC Apostila 5 (Olimpíada Brasileira de Matemática das Escolas Públicas)",
+   "country": "Brazil",
+   "publisher": "OBMEP / IMPA / Ministério da Educação",
+   "language": "pt",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory",
+    "geometry",
+    "discrete"
+   ],
+   "keywords": [
+    "olympiad problems",
+    "number theory",
+    "combinatorics",
+    "geometry"
+   ],
+   "licence": "Free public programme material (OBMEP)",
+   "officialUrl": "https://www.obmep.org.br/material.htm",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1190585,
+   "blobPath": "library/brazil/obmep-pic-apostila-5.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "obmep-pic-apostila-6",
+   "title": "OBMEP PIC Apostila 6 (Olimpíada Brasileira de Matemática das Escolas Públicas)",
+   "country": "Brazil",
+   "publisher": "OBMEP / IMPA / Ministério da Educação",
+   "language": "pt",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory",
+    "geometry",
+    "discrete"
+   ],
+   "keywords": [
+    "olympiad problems",
+    "number theory",
+    "combinatorics",
+    "geometry"
+   ],
+   "licence": "Free public programme material (OBMEP)",
+   "officialUrl": "https://www.obmep.org.br/material.htm",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2671175,
+   "blobPath": "library/brazil/obmep-pic-apostila-6.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "selinger-linear-algebra",
+   "title": "Linear Algebra (Dalhousie lecture notes)",
+   "country": "Canada",
+   "publisher": "Peter Selinger / Dalhousie University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "linear systems",
+    "vector spaces",
+    "eigenvalues",
+    "orthogonality"
+   ],
+   "licence": "Free (author-hosted notes)",
+   "officialUrl": "https://www.mathstat.dal.ca/~selinger/linear-algebra/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 9265961,
+   "blobPath": "library/canada/selinger-linear-algebra.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "tongji-advanced-math-7e-vol1",
+   "title": "Advanced Mathematics (Calculus) 7th ed., Vol. 1 (同济大学 高等数学 第七版 上册)",
+   "country": "China",
+   "publisher": "Tongji University / Higher Education Press (高等教育出版社)",
+   "language": "zh",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "analysis",
+    "differential-equations"
+   ],
+   "keywords": [
+    "limits",
+    "derivatives",
+    "integrals",
+    "differential equations"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.hep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 57911657,
+   "blobPath": "library/china/tongji-advanced-math-7e-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "tongji-advanced-math-7e-vol2",
+   "title": "Advanced Mathematics (Calculus) 7th ed., Vol. 2 (同济大学 高等数学 第七版 下册)",
+   "country": "China",
+   "publisher": "Tongji University / Higher Education Press (高等教育出版社)",
+   "language": "zh",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "analysis"
+   ],
+   "keywords": [
+    "vector algebra",
+    "multivariable calculus",
+    "series"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.hep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 7383449,
+   "blobPath": "library/china/tongji-advanced-math-7e-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "tongji-linear-algebra-5e",
+   "title": "Linear Algebra, 5th ed. (同济大学 线性代数 第五版)",
+   "country": "China",
+   "publisher": "Tongji University / Higher Education Press (高等教育出版社)",
+   "language": "zh",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "determinants",
+    "matrices",
+    "vector spaces",
+    "eigenvalues",
+    "quadratic forms"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.hep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 6141338,
+   "blobPath": "library/china/tongji-linear-algebra-5e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "china-smartedu-link-only",
+   "title": "National Smart Education Platform (国家中小学智慧教育平台) mathematics textbooks",
+   "country": "China",
+   "publisher": "Ministry of Education of China / People's Education Press",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry",
+    "algebra"
+   ],
+   "keywords": [
+    "PEP primary and secondary mathematics"
+   ],
+   "licence": "Free to the public; login/token required for file download",
+   "officialUrl": "https://basic.smartedu.cn/tchMaterial",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Official portal serves PDFs only behind an authenticated viewer (403 to scripts). The PEP books themselves are downloaded from the community mirror listed under china-pep-* entries."
+  },
+  {
+   "id": "pep-primary-grade1-vol1",
+   "title": "PEP Mathematics Grade 1 Vol. 1 (人教版 数学一年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 50154321,
+   "blobPath": "library/china/pep-primary-grade1-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade1-vol2",
+   "title": "PEP Mathematics Grade 1 Vol. 2 (人教版 数学一年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 31615878,
+   "blobPath": "library/china/pep-primary-grade1-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade2-vol1",
+   "title": "PEP Mathematics Grade 2 Vol. 1 (人教版 数学二年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 45622631,
+   "blobPath": "library/china/pep-primary-grade2-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade2-vol2",
+   "title": "PEP Mathematics Grade 2 Vol. 2 (人教版 数学二年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 25106337,
+   "blobPath": "library/china/pep-primary-grade2-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade3-vol1",
+   "title": "PEP Mathematics Grade 3 Vol. 1 (人教版 数学三年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 29858964,
+   "blobPath": "library/china/pep-primary-grade3-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade3-vol2",
+   "title": "PEP Mathematics Grade 3 Vol. 2 (人教版 数学三年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 15535688,
+   "blobPath": "library/china/pep-primary-grade3-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade4-vol1",
+   "title": "PEP Mathematics Grade 4 Vol. 1 (人教版 数学四年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 22734596,
+   "blobPath": "library/china/pep-primary-grade4-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade4-vol2",
+   "title": "PEP Mathematics Grade 4 Vol. 2 (人教版 数学四年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 14949022,
+   "blobPath": "library/china/pep-primary-grade4-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade5-vol1",
+   "title": "PEP Mathematics Grade 5 Vol. 1 (人教版 数学五年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 25743599,
+   "blobPath": "library/china/pep-primary-grade5-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade5-vol2",
+   "title": "PEP Mathematics Grade 5 Vol. 2 (人教版 数学五年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 14621452,
+   "blobPath": "library/china/pep-primary-grade5-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade6-vol1",
+   "title": "PEP Mathematics Grade 6 Vol. 1 (人教版 数学六年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 18717437,
+   "blobPath": "library/china/pep-primary-grade6-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-primary-grade6-vol2",
+   "title": "PEP Mathematics Grade 6 Vol. 2 (人教版 数学六年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "operations",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 13134464,
+   "blobPath": "library/china/pep-primary-grade6-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-junior-grade7-vol1",
+   "title": "PEP Mathematics Grade 7 Vol. 1 (人教版 数学七年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "algebra",
+    "geometry",
+    "functions",
+    "statistics"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 9975261,
+   "blobPath": "library/china/pep-junior-grade7-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-junior-grade7-vol2",
+   "title": "PEP Mathematics Grade 7 Vol. 2 (人教版 数学七年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "algebra",
+    "geometry",
+    "functions",
+    "statistics"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 15097728,
+   "blobPath": "library/china/pep-junior-grade7-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-junior-grade8-vol1",
+   "title": "PEP Mathematics Grade 8 Vol. 1 (人教版 数学八年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "algebra",
+    "geometry",
+    "functions",
+    "statistics"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 9055875,
+   "blobPath": "library/china/pep-junior-grade8-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-junior-grade8-vol2",
+   "title": "PEP Mathematics Grade 8 Vol. 2 (人教版 数学八年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "algebra",
+    "geometry",
+    "functions",
+    "statistics"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 13183195,
+   "blobPath": "library/china/pep-junior-grade8-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-junior-grade9-vol1",
+   "title": "PEP Mathematics Grade 9 Vol. 1 (人教版 数学九年级上册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "algebra",
+    "geometry",
+    "functions",
+    "statistics"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 8925172,
+   "blobPath": "library/china/pep-junior-grade9-vol1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-junior-grade9-vol2",
+   "title": "PEP Mathematics Grade 9 Vol. 2 (人教版 数学九年级下册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "algebra",
+    "geometry",
+    "functions",
+    "statistics"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 9688920,
+   "blobPath": "library/china/pep-junior-grade9-vol2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-a-compulsory-1",
+   "title": "PEP Senior Mathematics (A edition) Compulsory Vol. 1 (人教版 数学A版 必修第一册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "vectors",
+    "complex numbers",
+    "solid geometry"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 66688556,
+   "blobPath": "library/china/pep-senior-a-compulsory-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-a-compulsory-2",
+   "title": "PEP Senior Mathematics (A edition) Compulsory Vol. 2 (人教版 数学A版 必修第二册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "vectors",
+    "complex numbers",
+    "solid geometry"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 13020868,
+   "blobPath": "library/china/pep-senior-a-compulsory-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-a-elective-1",
+   "title": "PEP Senior Mathematics (A edition) Selective-Compulsory Vol. 1 (人教版 数学A版 选择性必修第一册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "vectors in space",
+    "sequences",
+    "derivatives",
+    "conics",
+    "probability"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 40084360,
+   "blobPath": "library/china/pep-senior-a-elective-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-a-elective-2",
+   "title": "PEP Senior Mathematics (A edition) Selective-Compulsory Vol. 2 (人教版 数学A版 选择性必修第二册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "vectors in space",
+    "sequences",
+    "derivatives",
+    "conics",
+    "probability"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 29068682,
+   "blobPath": "library/china/pep-senior-a-elective-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-a-elective-3",
+   "title": "PEP Senior Mathematics (A edition) Selective-Compulsory Vol. 3 (人教版 数学A版 选择性必修第三册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "vectors in space",
+    "sequences",
+    "derivatives",
+    "conics",
+    "probability"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 9362033,
+   "blobPath": "library/china/pep-senior-a-elective-3.pdf",
+   "uploaded": true,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-compulsory-1",
+   "title": "PEP Senior Mathematics (B edition) Compulsory Vol. 1 (人教版 数学B版 必修第一册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "vectors",
+    "complex numbers",
+    "solid geometry"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 8825965,
+   "blobPath": "library/china/pep-senior-b-compulsory-1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-compulsory-2",
+   "title": "PEP Senior Mathematics (B edition) Compulsory Vol. 2 (人教版 数学B版 必修第二册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "vectors",
+    "complex numbers",
+    "solid geometry"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 10652249,
+   "blobPath": "library/china/pep-senior-b-compulsory-2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-compulsory-3",
+   "title": "PEP Senior Mathematics (B edition) Compulsory Vol. 3 (人教版 数学B版 必修第三册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "vectors",
+    "complex numbers",
+    "solid geometry"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 8268697,
+   "blobPath": "library/china/pep-senior-b-compulsory-3.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-compulsory-4",
+   "title": "PEP Senior Mathematics (B edition) Compulsory Vol. 4 (人教版 数学B版 必修第四册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "vectors",
+    "complex numbers",
+    "solid geometry"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 35415577,
+   "blobPath": "library/china/pep-senior-b-compulsory-4.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-elective-1",
+   "title": "PEP Senior Mathematics (B edition) Selective-Compulsory Vol. 1 (人教版 数学B版 选择性必修第一册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "vectors in space",
+    "sequences",
+    "derivatives",
+    "conics",
+    "probability"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 8620501,
+   "blobPath": "library/china/pep-senior-b-elective-1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-elective-2",
+   "title": "PEP Senior Mathematics (B edition) Selective-Compulsory Vol. 2 (人教版 数学B版 选择性必修第二册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "vectors in space",
+    "sequences",
+    "derivatives",
+    "conics",
+    "probability"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 37161638,
+   "blobPath": "library/china/pep-senior-b-elective-2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "pep-senior-b-elective-3",
+   "title": "PEP Senior Mathematics (B edition) Selective-Compulsory Vol. 3 (人教版 数学B版 选择性必修第三册)",
+   "country": "China",
+   "publisher": "People's Education Press (人民教育出版社)",
+   "language": "zh",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "vectors in space",
+    "sequences",
+    "derivatives",
+    "conics",
+    "probability"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.pep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 29896157,
+   "blobPath": "library/china/pep-senior-b-elective-3.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "zju-probability-statistics-4e",
+   "title": "Probability and Mathematical Statistics, 4th ed. (浙江大学 概率论与数理统计 第四版)",
+   "country": "China",
+   "publisher": "Zhejiang University / Higher Education Press (高等教育出版社)",
+   "language": "zh",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "probability",
+    "statistics"
+   ],
+   "keywords": [
+    "random variables",
+    "distributions",
+    "estimation",
+    "hypothesis testing"
+   ],
+   "licence": "PEP/Ministry of Education copyright; free for pupils nationally; mirrored for personal study",
+   "officialUrl": "https://www.hep.com.cn/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 34288061,
+   "blobPath": "library/china/zju-probability-statistics-4e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official publisher: People's Education Press (PEP). Official portal (basic.smartedu.cn) blocks scripted downloads, so the file is taken from the community mirror github.com/TapXWorld/ChinaTextbook, which archives the official PDFs."
+  },
+  {
+   "id": "avoin-matematiikka-7lk-osio1",
+   "title": "Avoin matematiikka 7. luokka, osio 1",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2497003,
+   "blobPath": "library/finland/avoin-matematiikka-7lk-osio1.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-7lk-osio2",
+   "title": "Avoin matematiikka 7. luokka, osio 2",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1858703,
+   "blobPath": "library/finland/avoin-matematiikka-7lk-osio2.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-7lk-osio3",
+   "title": "Avoin matematiikka 7. luokka, osio 3",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2537507,
+   "blobPath": "library/finland/avoin-matematiikka-7lk-osio3.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-8lk-osio1",
+   "title": "Avoin matematiikka 8. luokka, osio 1",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1619852,
+   "blobPath": "library/finland/avoin-matematiikka-8lk-osio1.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "avoin-matematiikka-8lk-osio2",
+   "title": "Avoin matematiikka 8. luokka, osio 2",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1969494,
+   "blobPath": "library/finland/avoin-matematiikka-8lk-osio2.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-8lk-osio3",
+   "title": "Avoin matematiikka 8. luokka, osio 3",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1735141,
+   "blobPath": "library/finland/avoin-matematiikka-8lk-osio3.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "avoin-matematiikka-9lk-osio1",
+   "title": "Avoin matematiikka 9. luokka, osio 1",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2100956,
+   "blobPath": "library/finland/avoin-matematiikka-9lk-osio1.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-9lk-osio2",
+   "title": "Avoin matematiikka 9. luokka, osio 2",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1910132,
+   "blobPath": "library/finland/avoin-matematiikka-9lk-osio2.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-9lk-osio3",
+   "title": "Avoin matematiikka 9. luokka, osio 3",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "lukujen laskutoimitukset",
+    "yhtälöt",
+    "geometria"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2585724,
+   "blobPath": "library/finland/avoin-matematiikka-9lk-osio3.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "avoin-matematiikka-tilastoja-ja-todennakoisyyksia",
+   "title": "Avoin matematiikka: Tilastoja ja todennäköisyyksiä",
+   "country": "Finland",
+   "publisher": "Marika Toivola & Tiina Härkönen (Avoin oppikirja)",
+   "language": "fi",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "statistics",
+    "probability"
+   ],
+   "keywords": [
+    "tilastot",
+    "todennäköisyys"
+   ],
+   "licence": "CC BY 3.0",
+   "officialUrl": "https://avoinoppikirja.fi/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 4160656,
+   "blobPath": "library/finland/avoin-matematiikka-tilastoja-ja-todennakoisyyksia.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "exo7-algebre-1",
+   "title": "Cours de mathématiques: Algèbre 1",
+   "country": "France",
+   "publisher": "Exo7 (Arnaud Bodin et al., Université de Lille)",
+   "language": "fr",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "logic",
+    "number-theory",
+    "linear-algebra"
+   ],
+   "keywords": [
+    "logique",
+    "ensembles",
+    "arithmétique",
+    "polynômes",
+    "groupes",
+    "matrices"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "officialUrl": "http://exo7.emath.fr/cours.html",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1371180,
+   "blobPath": "library/france/exo7-algebre-1.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "exo7-analyse-1",
+   "title": "Cours de mathématiques: Analyse 1",
+   "country": "France",
+   "publisher": "Exo7 (Arnaud Bodin et al., Université de Lille)",
+   "language": "fr",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis",
+    "calculus"
+   ],
+   "keywords": [
+    "réels",
+    "suites",
+    "limites",
+    "continuité",
+    "dérivées",
+    "intégrales"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "officialUrl": "http://exo7.emath.fr/cours.html",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1785802,
+   "blobPath": "library/france/exo7-analyse-1.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "ncert-class7-ganita-prakash-1",
+   "title": "Ganita Prakash Part 1, Class 7",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra"
+   ],
+   "keywords": [
+    "integers",
+    "fractions",
+    "algebraic expressions"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 20101057,
+   "blobPath": "library/india/ncert-class7-ganita-prakash-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class8-ganita-prakash-1",
+   "title": "Ganita Prakash Part 1, Class 8",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra"
+   ],
+   "keywords": [
+    "rational numbers",
+    "linear equations",
+    "algebra"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 25369835,
+   "blobPath": "library/india/ncert-class8-ganita-prakash-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class7-ganita-prakash-2",
+   "title": "Ganita Prakash Part 2, Class 7",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "geometry",
+    "statistics"
+   ],
+   "keywords": [
+    "geometry",
+    "data handling"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 22755326,
+   "blobPath": "library/india/ncert-class7-ganita-prakash-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class8-ganita-prakash-2",
+   "title": "Ganita Prakash Part 2, Class 8",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "geometry",
+    "statistics"
+   ],
+   "keywords": [
+    "geometry",
+    "mensuration",
+    "data"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 59164876,
+   "blobPath": "library/india/ncert-class8-ganita-prakash-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class6-ganita-prakash",
+   "title": "Ganita Prakash, Class 6",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "integers",
+    "fractions",
+    "algebra basics",
+    "geometry"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 25202809,
+   "blobPath": "library/india/ncert-class6-ganita-prakash.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class1-joyful-mathematics",
+   "title": "Joyful Mathematics, Class 1",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "shapes",
+    "patterns"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 108531846,
+   "blobPath": "library/india/ncert-class1-joyful-mathematics.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class2-joyful-mathematics",
+   "title": "Joyful Mathematics, Class 2",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "numbers",
+    "addition and subtraction",
+    "shapes"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 93965200,
+   "blobPath": "library/india/ncert-class2-joyful-mathematics.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class5-math-magic",
+   "title": "Math-Magic, Class 5",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "fractions",
+    "area",
+    "data"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 34448658,
+   "blobPath": "library/india/ncert-class5-math-magic.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class12-mathematics-1",
+   "title": "Mathematics Part I, Class 12",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "linear-algebra",
+    "calculus"
+   ],
+   "keywords": [
+    "relations",
+    "inverse trigonometry",
+    "matrices",
+    "determinants",
+    "differentiation"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 19398370,
+   "blobPath": "library/india/ncert-class12-mathematics-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class12-mathematics-2",
+   "title": "Mathematics Part II, Class 12",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "differential-equations",
+    "probability",
+    "geometry"
+   ],
+   "keywords": [
+    "integrals",
+    "differential equations",
+    "vectors",
+    "3D geometry",
+    "probability"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 25557463,
+   "blobPath": "library/india/ncert-class12-mathematics-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class10-mathematics",
+   "title": "Mathematics, Class 10",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry",
+    "trigonometry",
+    "probability"
+   ],
+   "keywords": [
+    "real numbers",
+    "quadratics",
+    "trigonometry",
+    "circles",
+    "statistics"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 33235413,
+   "blobPath": "library/india/ncert-class10-mathematics.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class11-mathematics",
+   "title": "Mathematics, Class 11",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "calculus",
+    "discrete"
+   ],
+   "keywords": [
+    "sets",
+    "functions",
+    "trigonometry",
+    "complex numbers",
+    "conics",
+    "limits",
+    "permutations"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 38683519,
+   "blobPath": "library/india/ncert-class11-mathematics.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class4-math-magic",
+   "title": "Mathematics, Class 4",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "fractions",
+    "geometry"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 45485222,
+   "blobPath": "library/india/ncert-class4-math-magic.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class7-mathematics-2006",
+   "title": "Mathematics, Class 7 (2006 series)",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "integers",
+    "triangles",
+    "algebra",
+    "symmetry"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 23696370,
+   "blobPath": "library/india/ncert-class7-mathematics-2006.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class8-mathematics-2006",
+   "title": "Mathematics, Class 8 (2006 series)",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "rational numbers",
+    "quadrilaterals",
+    "factorisation"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 19408652,
+   "blobPath": "library/india/ncert-class8-mathematics-2006.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class9-mathematics",
+   "title": "Mathematics, Class 9",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "number systems",
+    "polynomials",
+    "coordinate geometry",
+    "Euclid",
+    "probability"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 20181081,
+   "blobPath": "library/india/ncert-class9-mathematics.pdf",
+   "uploaded": true,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-class3-math-mela",
+   "title": "Maths Mela (Mathematics), Class 3",
+   "country": "India",
+   "publisher": "NCERT (National Council of Educational Research and Training)",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "multiplication",
+    "measurement"
+   ],
+   "licence": "NCERT copyright; free to download for educational use (ncert.nic.in)",
+   "officialUrl": "https://ncert.nic.in/textbook.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 87410729,
+   "blobPath": "library/india/ncert-class3-math-mela.pdf",
+   "uploaded": false,
+   "sourceNote": "Official NCERT ZIP of chapter PDFs; merged into one PDF by fetch.ts"
+  },
+  {
+   "id": "ncert-exemplar-class10-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 10",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 3594935,
+   "blobPath": "library/india/ncert-exemplar-class10-mathematics.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "ncert-exemplar-class11-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 11",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "calculus",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 33334632,
+   "blobPath": "library/india/ncert-exemplar-class11-mathematics.pdf",
+   "uploaded": true,
+   "sourceNote": "Standard JEE/board foundation problem set (classes 11-12)"
+  },
+  {
+   "id": "ncert-exemplar-class12-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 12",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "calculus",
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 25004993,
+   "blobPath": "library/india/ncert-exemplar-class12-mathematics.pdf",
+   "uploaded": true,
+   "sourceNote": "Standard JEE/board foundation problem set (classes 11-12)"
+  },
+  {
+   "id": "ncert-exemplar-class6-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 6",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2319878,
+   "blobPath": "library/india/ncert-exemplar-class6-mathematics.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "ncert-exemplar-class7-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 7",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 26867472,
+   "blobPath": "library/india/ncert-exemplar-class7-mathematics.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "ncert-exemplar-class8-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 8",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 11808231,
+   "blobPath": "library/india/ncert-exemplar-class8-mathematics.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "ncert-exemplar-class9-mathematics",
+   "title": "NCERT Exemplar Problems: Mathematics, Class 9",
+   "country": "India",
+   "publisher": "NCERT",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "exemplar",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "higher-order problems",
+    "MCQ",
+    "proofs"
+   ],
+   "licence": "NCERT copyright; free to download for educational use",
+   "officialUrl": "https://ncert.nic.in/exemplar-problems.php",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 3356489,
+   "blobPath": "library/india/ncert-exemplar-class9-mathematics.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "iitb-balachandran-real-analysis",
+   "title": "Real Mathematical Analysis (lecture notes)",
+   "country": "India",
+   "publisher": "Niranjan Balachandran, IIT Bombay",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "real line",
+    "sequences",
+    "metric spaces",
+    "Riemann integration",
+    "uniform convergence"
+   ],
+   "licence": "Author-hosted lecture notes",
+   "officialUrl": "https://www.math.iitb.ac.in/~niranj/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 639731,
+   "blobPath": "library/india/iitb-balachandran-real-analysis.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "japan-mext-textbooks-link-only",
+   "title": "Japanese MEXT-authorised mathematics textbooks (Tokyo Shoseki 新しい算数 / 新しい数学)",
+   "country": "Japan",
+   "publisher": "Tokyo Shoseki (MEXT-authorised)",
+   "language": "ja",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "geometry",
+    "algebra"
+   ],
+   "keywords": [
+    "arithmetic",
+    "geometry",
+    "algebra"
+   ],
+   "licence": "Commercial; free to students in Japan but not published as free PDFs",
+   "officialUrl": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/gaiyou/04060901/",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Japan distributes textbooks free in print to pupils; no official free PDF. English editions are sold (Tokyo Shoseki e-books). JICA workbooks are catalogued separately."
+  },
+  {
+   "id": "jica-primary-math-grade1-answers",
+   "title": "JICA Standard Learning Material: Primary Mathematics Grade 1 Answer Book",
+   "country": "Japan",
+   "publisher": "JICA (Japan International Cooperation Agency)",
+   "language": "en",
+   "level": "primary",
+   "kind": "workbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "arithmetic",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "Non-profit use only; reproduction prohibited (JICA)",
+   "officialUrl": "https://www.jica.go.jp/english/activities/issues/education/materials/math/other/english.html",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 8659594,
+   "blobPath": "library/japan/jica-primary-math-grade1-answers.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "jica-primary-math-grade1-workbook",
+   "title": "JICA Standard Learning Material: Primary Mathematics Grade 1 Workbook",
+   "country": "Japan",
+   "publisher": "JICA (Japan International Cooperation Agency)",
+   "language": "en",
+   "level": "primary",
+   "kind": "workbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "arithmetic",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "Non-profit use only; reproduction prohibited (JICA)",
+   "officialUrl": "https://www.jica.go.jp/english/activities/issues/education/materials/math/other/english.html",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 44409681,
+   "blobPath": "library/japan/jica-primary-math-grade1-workbook.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "jica-primary-math-grade2-answers",
+   "title": "JICA Standard Learning Material: Primary Mathematics Grade 2 Answer Book",
+   "country": "Japan",
+   "publisher": "JICA (Japan International Cooperation Agency)",
+   "language": "en",
+   "level": "primary",
+   "kind": "workbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "arithmetic",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "Non-profit use only; reproduction prohibited (JICA)",
+   "officialUrl": "https://www.jica.go.jp/english/activities/issues/education/materials/math/other/english.html",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 6276919,
+   "blobPath": "library/japan/jica-primary-math-grade2-answers.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "jica-primary-math-grade2-workbook",
+   "title": "JICA Standard Learning Material: Primary Mathematics Grade 2 Workbook",
+   "country": "Japan",
+   "publisher": "JICA (Japan International Cooperation Agency)",
+   "language": "en",
+   "level": "primary",
+   "kind": "workbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "arithmetic",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "Non-profit use only; reproduction prohibited (JICA)",
+   "officialUrl": "https://www.jica.go.jp/english/activities/issues/education/materials/math/other/english.html",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 35775682,
+   "blobPath": "library/japan/jica-primary-math-grade2-workbook.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "jica-primary-math-grade3-answers",
+   "title": "JICA Standard Learning Material: Primary Mathematics Grade 3 Answer Book",
+   "country": "Japan",
+   "publisher": "JICA (Japan International Cooperation Agency)",
+   "language": "en",
+   "level": "primary",
+   "kind": "workbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "arithmetic",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "Non-profit use only; reproduction prohibited (JICA)",
+   "officialUrl": "https://www.jica.go.jp/english/activities/issues/education/materials/math/other/english.html",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 6457369,
+   "blobPath": "library/japan/jica-primary-math-grade3-answers.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "jica-primary-math-grade3-workbook",
+   "title": "JICA Standard Learning Material: Primary Mathematics Grade 3 Workbook",
+   "country": "Japan",
+   "publisher": "JICA (Japan International Cooperation Agency)",
+   "language": "en",
+   "level": "primary",
+   "kind": "workbook",
+   "areas": [
+    "arithmetic",
+    "geometry"
+   ],
+   "keywords": [
+    "arithmetic",
+    "shapes",
+    "measurement"
+   ],
+   "licence": "Non-profit use only; reproduction prohibited (JICA)",
+   "officialUrl": "https://www.jica.go.jp/english/activities/issues/education/materials/math/other/english.html",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 34997364,
+   "blobPath": "library/japan/jica-primary-math-grade3-workbook.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "kenya-kicd-link-only",
+   "title": "Kenya KICD secondary mathematics student books",
+   "country": "Kenya",
+   "publisher": "Kenya Institute of Curriculum Development / Kenya Literature Bureau",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "Form 1-4 mathematics"
+   ],
+   "licence": "Commercial publisher (KLB)",
+   "officialUrl": "https://kicd.ac.ke/books/",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "KICD lists the books but exposes no free PDF download."
+  },
+  {
+   "id": "mir-g-n-berman-collection-of-problems-on-a-course-of-mathematical-analysis",
+   "title": "A Collection Of Problems On A Course Of Mathematical Analysis (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "A Collection Of Problems On A Course Of Mathematical Analysis"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/g.-n.-berman-collection-of-problems-on-a-course-of-mathematical-analysis-1965",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 23605675,
+   "blobPath": "library/russia/mir-g-n-berman-collection-of-problems-on-a-course-of-mathematical-analysis.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gnedenko-khinchin-an-elementary-introduction-to-the-theory-of-probabil",
+   "title": "An Elementary Introduction To The Theory Of Probability (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "probability"
+   ],
+   "keywords": [
+    "An Elementary Introduction To The Theory Of Probability"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gnedenko-khinchin-an-elementary-introduction-to-the-theory-of-probability",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 2194876,
+   "blobPath": "library/russia/mir-gnedenko-khinchin-an-elementary-introduction-to-the-theory-of-probabil.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-an-unusual-algebra-little-mathematics-library",
+   "title": "An Unusual Algebra ( Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "An Unusual Algebra ( Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/an-unusual-algebra-little-mathematics-library",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 5322780,
+   "blobPath": "library/russia/mir-an-unusual-algebra-little-mathematics-library.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-calculusofrationalfunctionslittlemathematicslibrary",
+   "title": "Calculus of Rational Functions (Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Calculus of Rational Functions (Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/CalculusOfRationalFunctionslittleMathematicsLibrary",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 4045862,
+   "blobPath": "library/russia/mir-calculusofrationalfunctionslittlemathematicslibrary.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gelfand-fomin-calculus-of-variations",
+   "title": "Calculus Of Variations (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Calculus Of Variations"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gelfand-fomin-calculus-of-variations",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 4813351,
+   "blobPath": "library/russia/mir-gelfand-fomin-calculus-of-variations.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-aleksandrov-combinatorial-topology-vol-2",
+   "title": "Combinatorial Topology Vol. 2 (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "topology",
+    "discrete"
+   ],
+   "keywords": [
+    "Combinatorial Topology Vol. 2"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/aleksandrov-combinatorial-topology-vol.-2",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 8678593,
+   "blobPath": "library/russia/mir-aleksandrov-combinatorial-topology-vol-2.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-danilina-dubrovskaya-kvasha-smirnov-computational-mathematics",
+   "title": "Computational Mathematics (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Computational Mathematics"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/danilina-dubrovskaya-kvasha-smirnov-computational-mathematics",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 11053326,
+   "blobPath": "library/russia/mir-danilina-dubrovskaya-kvasha-smirnov-computational-mathematics.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-b-i-argunov-l-a-skornyakov-configuration-theorems-topics-in-mathematic",
+   "title": "Configuration Theorems (Topics In Mathematics) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Configuration Theorems (Topics In Mathematics)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/b.-i.-argunov-l.-a.-skornyakov-configuration-theorems-topics-in-mathematics",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 2171455,
+   "blobPath": "library/russia/mir-b-i-argunov-l-a-skornyakov-configuration-theorems-topics-in-mathematic.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-khinchin-continued-fractions",
+   "title": "Continued Fractions (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "number-theory"
+   ],
+   "keywords": [
+    "Continued Fractions"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/khinchin-continued-fractions",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 2931622,
+   "blobPath": "library/russia/mir-khinchin-continued-fractions.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-elsgoltsdifferentialequationsandthecalculusofvariations",
+   "title": "Differential Equations And The Calculus Of Variations (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis",
+    "algebra",
+    "differential-equations"
+   ],
+   "keywords": [
+    "Differential Equations And The Calculus Of Variations"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/ElsgoltsDifferentialEquationsAndTheCalculusOfVariations",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 22761809,
+   "blobPath": "library/russia/mir-elsgoltsdifferentialequationsandthecalculusofvariations.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-dorofeev-potapov-rozov-elementary-mathematics-selected-topics-and-prob",
+   "title": "Elementary Mathematics ( Selected Topics And Problem Solving) Mir (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Elementary Mathematics ( Selected Topics And Problem Solving) Mir"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/dorofeev-potapov-rozov-elementary-mathematics-selected-topics-and-problem-solving-mir-1982",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 21542864,
+   "blobPath": "library/russia/mir-dorofeev-potapov-rozov-elementary-mathematics-selected-topics-and-prob.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-bugrov-y-s-nikolsky-s-m-fundamentals-of-linear-algebra-and-analytical-",
+   "title": "Fundamentals Of Linear Algebra And Analytical Geometry (Higher Mathematics Vol. 1) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "geometry",
+    "linear-algebra",
+    "algebra"
+   ],
+   "keywords": [
+    "Fundamentals Of Linear Algebra And Analytical Geometry (Higher Mathematics Vol. 1)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/bugrov-y.-s.-nikolsky-s.-m-fundamentals-of-linear-algebra-and-analytical-geometry-mir-1982",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 6104206,
+   "blobPath": "library/russia/mir-bugrov-y-s-nikolsky-s-m-fundamentals-of-linear-algebra-and-analytical-.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gelfand-shilov-generalized-functions-vol-2-spaces-of-fundamental-and-g",
+   "title": "Generalized Functions Vol 2 Spaces Of Fundamental And Generalized Functions (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Generalized Functions Vol 2 Spaces Of Fundamental And Generalized Functions"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gelfand-shilov-generalized-functions-vol-2-spaces-of-fundamental-and-generalized-functions",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 3489305,
+   "blobPath": "library/russia/mir-gelfand-shilov-generalized-functions-vol-2-spaces-of-fundamental-and-g.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gelfand-shilov-generalized-functions-vol-3-theory-of-differential-equa",
+   "title": "Generalized Functions Vol 3 Theory Of Differential Equations (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "differential-equations"
+   ],
+   "keywords": [
+    "Generalized Functions Vol 3 Theory Of Differential Equations"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gelfand-shilov-generalized-functions-vol-3-theory-of-differential-equations",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 2833657,
+   "blobPath": "library/russia/mir-gelfand-shilov-generalized-functions-vol-3-theory-of-differential-equa.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gelfand-vilenkin-generalized-functions-vol-4-applications-of-harmonic-",
+   "title": "Generalized Functions Vol 4 Applications Of Harmonic Analysis (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Generalized Functions Vol 4 Applications Of Harmonic Analysis"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gelfand-vilenkin-generalized-functions-vol-4-applications-of-harmonic-analysis",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 5236353,
+   "blobPath": "library/russia/mir-gelfand-vilenkin-generalized-functions-vol-4-applications-of-harmonic-.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gelfand-graev-vilenkin-generalized-functions-vol-5-integral-geometry-a",
+   "title": "Generalized Functions Vol 5 Integral Geometry And Representation Theory (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "geometry",
+    "analysis"
+   ],
+   "keywords": [
+    "Generalized Functions Vol 5 Integral Geometry And Representation Theory"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gelfand-graev-vilenkin-generalized-functions-vol-5-integral-geometry-and-representation-theory",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 6182896,
+   "blobPath": "library/russia/mir-gelfand-graev-vilenkin-generalized-functions-vol-5-integral-geometry-a.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-a-kostovskii-geometrical-constructions-using-compasses-only-little-mat",
+   "title": "Geometrical Constructions Using Compasses Only ( Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "geometry"
+   ],
+   "keywords": [
+    "Geometrical Constructions Using Compasses Only ( Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/a.-kostovskii-geometrical-constructions-using-compasses-only-little-mathematics-library-mir-1986-vv",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 4220969,
+   "blobPath": "library/russia/mir-a-kostovskii-geometrical-constructions-using-compasses-only-little-mat.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-kostovskii-geometrical-constructions-using-compasses-only-popular-lect",
+   "title": "Geometrical Constructions Using Compasses Only (Popular Lectures In Mathematics Vol 4) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "geometry"
+   ],
+   "keywords": [
+    "Geometrical Constructions Using Compasses Only (Popular Lectures In Mathematics Vol 4)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/kostovskii-geometrical-constructions-using-compasses-only-popular-lectures-in-mathematics-vol-4",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 1939281,
+   "blobPath": "library/russia/mir-kostovskii-geometrical-constructions-using-compasses-only-popular-lect.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-g-n-yakovlev-ed-high-school-mathematics-part-2-mir-1988",
+   "title": "High School Mathematics Part 2 (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "High School Mathematics Part 2"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/g.-n.-yakovlev-ed.-high-school-mathematics-part-2-mir-1988",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 15337457,
+   "blobPath": "library/russia/mir-g-n-yakovlev-ed-high-school-mathematics-part-2-mir-1988.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-kurosh-higher-algebra",
+   "title": "Higher Algebra (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Higher Algebra"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/kurosh-higher-algebra",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 15458508,
+   "blobPath": "library/russia/mir-kurosh-higher-algebra.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-how-to-construct-graphs-shilov-and-simplest-maxima-and-minima-problems",
+   "title": "How To Construct Graphs And Simplest Maxima And Minima Problems (Topics in Mathematics) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "How To Construct Graphs And Simplest Maxima And Minima Problems (Topics in Mathematics)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/how-to-construct-graphs-shilov-and-simplest-maxima-and-minima-problems-natanson",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 884445,
+   "blobPath": "library/russia/mir-how-to-construct-graphs-shilov-and-simplest-maxima-and-minima-problems.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-little-mathematics-library-l-i-golovina-and-i-m-yaglom-induction-in-ge",
+   "title": "Induction In Geometry ( Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "geometry",
+    "logic"
+   ],
+   "keywords": [
+    "Induction In Geometry ( Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/little-mathematics-library-l.-i.-golovina-and-i.-m.-yaglom-induction-in-geometry",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 7513915,
+   "blobPath": "library/russia/mir-little-mathematics-library-l-i-golovina-and-i-m-yaglom-induction-in-ge.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-inequalitieslittlemathematicslibrary",
+   "title": "Inequalities (Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Inequalities (Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/InequalitieslittleMathematicsLibrary",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 3310461,
+   "blobPath": "library/russia/mir-inequalitieslittlemathematicslibrary.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-borisovichbliznyakovizrailevichfomenkointroductiontotopologymir",
+   "title": "Introduction To Topology (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "topology"
+   ],
+   "keywords": [
+    "Introduction To Topology"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/borisovichbliznyakovizrailevichfomenkointroductiontotopologymir",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 25358376,
+   "blobPath": "library/russia/mir-borisovichbliznyakovizrailevichfomenkointroductiontotopologymir.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-a-d-myskis-introductory-mathematics-for-engineers-lectures-in-higher-m",
+   "title": "Introductory Mathematics For Engineers - Lectures In Higher Mathematics (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Introductory Mathematics For Engineers - Lectures In Higher Mathematics"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/a-d.-myskis-introductory-mathematics-for-engineers-lectures-in-higher-mathematics-mir-1972",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 28358888,
+   "blobPath": "library/russia/mir-a-d-myskis-introductory-mathematics-for-engineers-lectures-in-higher-m.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-bakelman-inversions-popular-lectures-in-mathematics",
+   "title": "Inversions (Popular Lectures In Mathematics) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Inversions (Popular Lectures In Mathematics)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/bakelman-inversions-popular-lectures-in-mathematics",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2714245,
+   "blobPath": "library/russia/mir-bakelman-inversions-popular-lectures-in-mathematics.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-learn-limits-through-problems-pocket-mathematical-library-workbook-2",
+   "title": "Learn Limits Through Problems! ( Pocket Mathematical Library Workbook 2) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Learn Limits Through Problems! ( Pocket Mathematical Library Workbook 2)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/learn-limits-through-problems-pocket-mathematical-library-workbook-2",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2075659,
+   "blobPath": "library/russia/mir-learn-limits-through-problems-pocket-mathematical-library-workbook-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-gnedenko-kolmogorov-limit-distributions-for-sums-of-independent-random",
+   "title": "Limit Distributions For Sums Of Independent Random Variables (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Limit Distributions For Sums Of Independent Random Variables"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/gnedenko-kolmogorov-limit-distributions-for-sums-of-independent-random-variables",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 4857771,
+   "blobPath": "library/russia/mir-gnedenko-kolmogorov-limit-distributions-for-sums-of-independent-random.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-korovkin-limits-and-continuity-pocket-mathematical-library",
+   "title": "Limits And Continuity ( Pocket Mathematical Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Limits And Continuity ( Pocket Mathematical Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/korovkin-limits-and-continuity-pocket-mathematical-library",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2335328,
+   "blobPath": "library/russia/mir-korovkin-limits-and-continuity-pocket-mathematical-library.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-linear-algebra-with-elements-of-analytic-geometry-mir-1990",
+   "title": "Linear Algebra With Elements Of Analytic Geometry (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "geometry",
+    "linear-algebra",
+    "algebra"
+   ],
+   "keywords": [
+    "Linear Algebra With Elements Of Analytic Geometry"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/linear-algebra-with-elements-of-analytic-geometry-mir-1990",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 9606288,
+   "blobPath": "library/russia/mir-linear-algebra-with-elements-of-analytic-geometry-mir-1990.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-lyusternik-yanpolskii-mathematical-analysis-functions-limits-series-co",
+   "title": "Mathematical Analysis - Functions, Limits, Series, Continued Fractions (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory",
+    "analysis"
+   ],
+   "keywords": [
+    "Mathematical Analysis - Functions, Limits, Series, Continued Fractions"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/lyusternik-yanpolskii-mathematical-analysis-functions-limits-series-continued-fractions",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 12785464,
+   "blobPath": "library/russia/mir-lyusternik-yanpolskii-mathematical-analysis-functions-limits-series-co.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-khinchin-mathematical-foundations-of-information-theory",
+   "title": "Mathematical Foundations Of Information Theory (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Mathematical Foundations Of Information Theory"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/khinchin-mathematical-foundations-of-information-theory",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 2683766,
+   "blobPath": "library/russia/mir-khinchin-mathematical-foundations-of-information-theory.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-dynkin-uspenskii-multicolor-problems-mathematical-conversations-part-1",
+   "title": "Multicolor Problems ( Mathematical Conversations Part 1) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Multicolor Problems ( Mathematical Conversations Part 1)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/dynkin-uspenskii-multicolor-problems-mathematical-conversations-part-1",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2907244,
+   "blobPath": "library/russia/mir-dynkin-uspenskii-multicolor-problems-mathematical-conversations-part-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-fomin-number-systems",
+   "title": "Number Systems (Popular Lectures in Mathematics) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "number-theory"
+   ],
+   "keywords": [
+    "Number Systems (Popular Lectures in Mathematics)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/fomin-number-systems",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2913683,
+   "blobPath": "library/russia/mir-fomin-number-systems.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-a-i-kiselev-m-l-krasnov-g-i-makarenko-ordinary-differential-equations-",
+   "title": "Ordinary Differential Equations (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "differential-equations"
+   ],
+   "keywords": [
+    "Ordinary Differential Equations"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/a.-i.-kiselev-m.-l.-krasnov-g.-i.-makarenko-ordinary-differential-equations-1961",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 6843490,
+   "blobPath": "library/russia/mir-a-i-kiselev-m-l-krasnov-g-i-makarenko-ordinary-differential-equations-.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-i-g-petrovskii-partial-differential-equations-1967",
+   "title": "Partial Differential Equations (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "differential-equations"
+   ],
+   "keywords": [
+    "Partial Differential Equations"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/i.-g.-petrovskii-partial-differential-equations-1967",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 10082551,
+   "blobPath": "library/russia/mir-i-g-petrovskii-partial-differential-equations-1967.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-i-a-maron-problems-in-calculus-of-one-variable-mir-publishers-moscow-1",
+   "title": "Problems In Calculus Of One Variable (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Problems In Calculus Of One Variable"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/i.-a-maron-problems-in-calculus-of-one-variable-mir-publishers-moscow-1973",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 20901690,
+   "blobPath": "library/russia/mir-i-a-maron-problems-in-calculus-of-one-variable-mir-publishers-moscow-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-asmishchenkoyu-p-solovyevatfomenkoproblemsindifferentialgeometryandtop",
+   "title": "Problems In Differential Geometry And Topology (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "geometry",
+    "topology",
+    "differential-equations"
+   ],
+   "keywords": [
+    "Problems In Differential Geometry And Topology"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/ASMishchenkoYu.P.SolovyevATFomenkoProblemsInDifferentialGeometryAndTopologyMirPublishers1985",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 6173085,
+   "blobPath": "library/russia/mir-asmishchenkoyu-p-solovyevatfomenkoproblemsindifferentialgeometryandtop.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-a-kutepov-a-rubanov-problems-in-geometry-1978-mir-publishers",
+   "title": "Problems In Geometry (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "geometry"
+   ],
+   "keywords": [
+    "Problems In Geometry"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/a.-kutepov-a.-rubanov-problems-in-geometry-1978-mir-publishers",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2712839,
+   "blobPath": "library/russia/mir-a-kutepov-a-rubanov-problems-in-geometry-1978-mir-publishers.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-demidovichetalproblemsinmathematicalanalysismir1970",
+   "title": "Problems In Mathematical Analysis (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "Problems In Mathematical Analysis"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/DemidovichEtAlProblemsInMathematicalAnalysisMir1970",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 16205576,
+   "blobPath": "library/russia/mir-demidovichetalproblemsinmathematicalanalysismir1970.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-fetisov-proof-in-geometry-little-mathematics-library",
+   "title": "Proof In Geometry ( Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "geometry",
+    "logic"
+   ],
+   "keywords": [
+    "Proof In Geometry ( Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/fetisov-proof-in-geometry-little-mathematics-library",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 1809071,
+   "blobPath": "library/russia/mir-fetisov-proof-in-geometry-little-mathematics-library.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-dynkin-uspenskii-random-walks-mathematical-conversations-part-3",
+   "title": "Random Walks ( Mathematical Conversations Part 3) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Random Walks ( Mathematical Conversations Part 3)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/dynkin-uspenskii-random-walks-mathematical-conversations-part-3",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 3125083,
+   "blobPath": "library/russia/mir-dynkin-uspenskii-random-walks-mathematical-conversations-part-3.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-lml-remarkable-curves",
+   "title": "Remarkable Curves (Little Mathematics Library) (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "olympiad-jee",
+   "kind": "problems",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "Remarkable Curves (Little Mathematics Library)"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/lml-remarkable-curves",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 668244,
+   "blobPath": "library/russia/mir-lml-remarkable-curves.pdf",
+   "uploaded": true,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-a-i-markushevich-the-theory-of-analytic-functions-a-brief-course-mir-1",
+   "title": "The Theory Of Analytic Functions - A Brief Course (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "complex-analysis"
+   ],
+   "keywords": [
+    "The Theory Of Analytic Functions - A Brief Course"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/a.-i.-markushevich-the-theory-of-analytic-functions-a-brief-course-mir-1977",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 29776777,
+   "blobPath": "library/russia/mir-a-i-markushevich-the-theory-of-analytic-functions-a-brief-course-mir-1.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "mir-l-a-ljusternik-the-topology-of-the-calculus-of-variations-in-the-large",
+   "title": "The Topology Of The Calculus Of Variations In The Large (Mir Publishers / Soviet)",
+   "country": "Russia",
+   "publisher": "Mir Publishers, Moscow / Soviet authors",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis",
+    "topology"
+   ],
+   "keywords": [
+    "The Topology Of The Calculus Of Variations In The Large"
+   ],
+   "licence": "Soviet-era translation; scan hosted by Internet Archive (rights status uncertain; personal study only)",
+   "officialUrl": "https://archive.org/details/l.-a.-ljusternik-the-topology-of-the-calculus-of-variations-in-the-large-1966",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 3142203,
+   "blobPath": "library/russia/mir-l-a-ljusternik-the-topology-of-the-calculus-of-variations-in-the-large.pdf",
+   "uploaded": false,
+   "sourceNote": "Internet Archive scan of a Mir Publishers (Moscow) title"
+  },
+  {
+   "id": "moe-sg-secondary-maths-syllabus-g2-g3",
+   "title": "Secondary Mathematics Syllabuses G2 & G3 (Sec 1-4)",
+   "country": "Singapore",
+   "publisher": "Ministry of Education Singapore",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "syllabus",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry",
+    "statistics"
+   ],
+   "keywords": [
+    "number and algebra",
+    "geometry and measurement",
+    "statistics and probability"
+   ],
+   "licence": "Personal / non-commercial educational use (MOE)",
+   "officialUrl": "https://www.moe.gov.sg/secondary/courses/mathematics",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 972563,
+   "blobPath": "library/singapore/moe-sg-secondary-maths-syllabus-g2-g3.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "singapore-textbooks-link-only",
+   "title": "Singapore MOE-approved textbooks (Marshall Cavendish / Shing Lee)",
+   "country": "Singapore",
+   "publisher": "Ministry of Education Singapore / commercial publishers",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic"
+   ],
+   "keywords": [
+    "Singapore Math",
+    "bar models"
+   ],
+   "licence": "Commercial; not freely distributed",
+   "officialUrl": "https://www.moe.gov.sg/primary/curriculum/syllabus",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "No free official PDF: MOE publishes syllabuses only; approved textbooks are sold by commercial publishers."
+  },
+  {
+   "id": "siyavula-everything-maths-gr10",
+   "title": "Everything Maths Grade 10 (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "calculus",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "functions",
+    "calculus",
+    "trigonometry",
+    "Euclidean geometry",
+    "probability",
+    "finance"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 7089873,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr10.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr11",
+   "title": "Everything Maths Grade 11 (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "calculus",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "functions",
+    "calculus",
+    "trigonometry",
+    "Euclidean geometry",
+    "probability",
+    "finance"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 11284036,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr11.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr12",
+   "title": "Everything Maths Grade 12 (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "calculus",
+    "geometry",
+    "probability"
+   ],
+   "keywords": [
+    "functions",
+    "calculus",
+    "trigonometry",
+    "Euclidean geometry",
+    "probability",
+    "finance"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 5015777,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr12.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr7a",
+   "title": "Everything Maths Grade 7A (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "algebra",
+    "geometry",
+    "data"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 32791794,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr7a.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr7b",
+   "title": "Everything Maths Grade 7B (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "algebra",
+    "geometry",
+    "data"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 44233612,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr7b.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr8a",
+   "title": "Everything Maths Grade 8A (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "algebra",
+    "geometry",
+    "data"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 21275323,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr8a.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr8b",
+   "title": "Everything Maths Grade 8B (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "algebra",
+    "geometry",
+    "data"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 50509992,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr8b.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr9a",
+   "title": "Everything Maths Grade 9A (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "algebra",
+    "geometry",
+    "data"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 30508282,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr9a.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "siyavula-everything-maths-gr9b",
+   "title": "Everything Maths Grade 9B (Learner's book, CAPS)",
+   "country": "South Africa",
+   "publisher": "Siyavula Education / Department of Basic Education",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "numbers",
+    "algebra",
+    "geometry",
+    "data"
+   ],
+   "licence": "CC BY-ND 3.0 (branded, DBE-endorsed Everything Maths)",
+   "officialUrl": "https://www.siyavula.com/read",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 34021839,
+   "blobPath": "library/south-africa/siyavula-everything-maths-gr9b.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "korea-ebs-textbooks-link-only",
+   "title": "Korean national curriculum mathematics textbooks (Ministry of Education / KICE)",
+   "country": "South Korea",
+   "publisher": "Ministry of Education Korea",
+   "language": "ko",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "calculus"
+   ],
+   "keywords": [
+    "curriculum"
+   ],
+   "licence": "Government curriculum; textbooks via private publishers",
+   "officialUrl": "https://www.moe.go.kr/",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Textbooks are published by authorised commercial publishers; only the 2022 curriculum document is public (not a textbook)."
+  },
+  {
+   "id": "leinster-basic-category-theory",
+   "title": "Basic Category Theory",
+   "country": "United Kingdom",
+   "publisher": "Tom Leinster / Cambridge University Press (arXiv)",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "category-theory",
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "categories",
+    "functors",
+    "adjunctions",
+    "limits",
+    "monads"
+   ],
+   "licence": "arXiv, author-approved free distribution",
+   "officialUrl": "https://arxiv.org/abs/1612.09375",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1244772,
+   "blobPath": "library/united-kingdom/leinster-basic-category-theory.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "deisenroth-mathematics-for-machine-learning",
+   "title": "Mathematics for Machine Learning",
+   "country": "United Kingdom",
+   "publisher": "Deisenroth, Faisal, Ong / Imperial College & Cambridge University Press",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra",
+    "calculus",
+    "probability",
+    "statistics"
+   ],
+   "keywords": [
+    "linear algebra",
+    "analytic geometry",
+    "matrix decompositions",
+    "vector calculus",
+    "probability",
+    "optimisation"
+   ],
+   "licence": "Free PDF for personal use (CUP)",
+   "officialUrl": "https://mml-book.github.io/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 17565898,
+   "blobPath": "library/united-kingdom/deisenroth-mathematics-for-machine-learning.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "shoup-computational-number-theory",
+   "title": "A Computational Introduction to Number Theory and Algebra (2nd ed.)",
+   "country": "United States",
+   "publisher": "Victor Shoup / NYU",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory",
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "congruences",
+    "finite fields",
+    "primality",
+    "cryptography basics"
+   ],
+   "licence": "CC BY-NC-ND (author-hosted)",
+   "officialUrl": "https://shoup.net/ntb/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 3647756,
+   "blobPath": "library/united-states/shoup-computational-number-theory.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "beck-complex-variables",
+   "title": "A First Course in Complex Analysis",
+   "country": "United States",
+   "publisher": "Matthias Beck, Gerald Marchesi, Dennis Pixton, Lucas Sabalka / SFSU",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "complex-analysis",
+    "analysis"
+   ],
+   "keywords": [
+    "analytic functions",
+    "Cauchy integral theorem",
+    "residues"
+   ],
+   "licence": "CC BY-NC-SA 3.0",
+   "officialUrl": "https://math.sfsu.edu/beck/complex.html",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Download blocked: math.sfsu.edu returns HTTP 403 to scripted clients (https://math.sfsu.edu/beck/papers/complexorange.pdf)."
+  },
+  {
+   "id": "beezer-first-course-linear-algebra",
+   "title": "A First Course in Linear Algebra",
+   "country": "United States",
+   "publisher": "Robert A. Beezer / University of Puget Sound",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "systems",
+    "vector spaces",
+    "determinants",
+    "eigenvalues",
+    "linear transformations"
+   ],
+   "licence": "GFDL 1.2",
+   "officialUrl": "https://linear.pugetsound.edu/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2539460,
+   "blobPath": "library/united-states/beezer-first-course-linear-algebra.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "milne-av",
+   "title": "Abelian Varieties (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "algebraic-geometry"
+   ],
+   "keywords": [
+    "abelian varieties",
+    "Jacobians"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1291594,
+   "blobPath": "library/united-states/milne-av.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "judson-abstract-algebra",
+   "title": "Abstract Algebra: Theory and Applications",
+   "country": "United States",
+   "publisher": "Thomas W. Judson / Stephen F. Austin State University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "groups",
+    "rings",
+    "fields",
+    "Galois theory",
+    "coding theory"
+   ],
+   "licence": "GFDL 1.2",
+   "officialUrl": "http://abstract.ups.edu/",
+   "priority": 1,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Download failed: abstract.ups.edu (now abstract.pugetsound.edu) did not resolve/serve a PDF from this network; official page is the source."
+  },
+  {
+   "id": "openstax-algebra-1",
+   "title": "Algebra 1 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "functions",
+    "linear equations",
+    "exponents",
+    "quadratics"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/algebra-1",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 82715252,
+   "blobPath": "library/united-states/openstax-algebra-1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-algebra-and-trigonometry-2e",
+   "title": "Algebra and Trigonometry 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry"
+   ],
+   "keywords": [
+    "functions",
+    "trigonometry",
+    "analytic geometry",
+    "sequences"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/algebra-and-trigonometry-2e",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 116281063,
+   "blobPath": "library/united-states/openstax-algebra-and-trigonometry-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "milne-ag",
+   "title": "Algebraic Geometry (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "algebraic-geometry"
+   ],
+   "keywords": [
+    "varieties",
+    "schemes"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2833201,
+   "blobPath": "library/united-states/milne-ag.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "milne-ant",
+   "title": "Algebraic Number Theory (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory",
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "number fields",
+    "ideal class group",
+    "ramification"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1296815,
+   "blobPath": "library/united-states/milne-ant.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "hatcher-algebraic-topology",
+   "title": "Algebraic Topology",
+   "country": "United States",
+   "publisher": "Allen Hatcher / Cornell",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "topology"
+   ],
+   "keywords": [
+    "fundamental group",
+    "homology",
+    "cohomology",
+    "homotopy"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://pi.math.cornell.edu/~hatcher/AT/ATpage.html",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 8121741,
+   "blobPath": "library/united-states/hatcher-algebraic-topology.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "chen-napkin",
+   "title": "An Infinitely Large Napkin",
+   "country": "United States",
+   "publisher": "Evan Chen",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "abstract-algebra",
+    "topology",
+    "complex-analysis",
+    "algebraic-geometry",
+    "category-theory",
+    "logic"
+   ],
+   "keywords": [
+    "abstract algebra",
+    "topology",
+    "complex analysis",
+    "algebraic geometry",
+    "set theory",
+    "category theory"
+   ],
+   "licence": "Author-hosted, free (CC BY-NC-SA 4.0)",
+   "officialUrl": "https://web.evanchen.cc/napkin.html",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 8950972,
+   "blobPath": "library/united-states/chen-napkin.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "guichard-combinatorics-graph-theory",
+   "title": "An Introduction to Combinatorics and Graph Theory",
+   "country": "United States",
+   "publisher": "David Guichard / Whitman College",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "discrete"
+   ],
+   "keywords": [
+    "counting",
+    "graph theory",
+    "Ramsey theory"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "officialUrl": "https://www.whitman.edu/mathematics/cgt_online/book/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 3373977,
+   "blobPath": "library/united-states/guichard-combinatorics-graph-theory.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "lebl-basic-analysis-1",
+   "title": "Basic Analysis I: Introduction to Real Analysis, Vol. 1",
+   "country": "United States",
+   "publisher": "Jiří Lebl",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "real numbers",
+    "sequences",
+    "continuity",
+    "derivatives",
+    "Riemann integral"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "officialUrl": "https://www.jirka.org/ra/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 1901622,
+   "blobPath": "library/united-states/lebl-basic-analysis-1.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "lebl-basic-analysis-2",
+   "title": "Basic Analysis II: Introduction to Real Analysis, Vol. 2",
+   "country": "United States",
+   "publisher": "Jiří Lebl",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "metric spaces",
+    "several-variable calculus",
+    "Fourier series"
+   ],
+   "licence": "CC BY-NC-SA 4.0",
+   "officialUrl": "https://www.jirka.org/ra/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1564040,
+   "blobPath": "library/united-states/lebl-basic-analysis-2.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "hammack-book-of-proof",
+   "title": "Book of Proof (3rd ed.)",
+   "country": "United States",
+   "publisher": "Richard Hammack / Virginia Commonwealth University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "logic",
+    "discrete"
+   ],
+   "keywords": [
+    "logic",
+    "sets",
+    "proof techniques",
+    "relations",
+    "cardinality"
+   ],
+   "licence": "CC BY-ND 4.0",
+   "officialUrl": "https://www.people.vcu.edu/~rhammack/BookOfProof/",
+   "priority": 1,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Download failed: www.people.vcu.edu TLS handshake rejected from this machine (https://www.people.vcu.edu/~rhammack/BookOfProof/Main.pdf)."
+  },
+  {
+   "id": "openstax-calculo-volumen-1",
+   "title": "Cálculo Volumen 1 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "es",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus"
+   ],
+   "keywords": [
+    "límites",
+    "derivadas",
+    "integración"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/subjects/math",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 43346007,
+   "blobPath": "library/united-states/openstax-calculo-volumen-1.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-calculo-volumen-2",
+   "title": "Cálculo Volumen 2 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "es",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "analysis"
+   ],
+   "keywords": [
+    "integración",
+    "series",
+    "ecuaciones diferenciales"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/subjects/math",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 40585825,
+   "blobPath": "library/united-states/openstax-calculo-volumen-2.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-calculo-volumen-3",
+   "title": "Cálculo Volumen 3 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "es",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus"
+   ],
+   "keywords": [
+    "cálculo multivariable"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/subjects/math",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 66713511,
+   "blobPath": "library/united-states/openstax-calculo-volumen-3.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "guichard-calculus",
+   "title": "Calculus (Early Transcendentals)",
+   "country": "United States",
+   "publisher": "David Guichard / Whitman College",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "analysis"
+   ],
+   "keywords": [
+    "limits",
+    "derivatives",
+    "integrals",
+    "series",
+    "vector calculus"
+   ],
+   "licence": "CC BY-NC-SA 3.0",
+   "officialUrl": "https://www.whitman.edu/mathematics/calculus_online/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2398631,
+   "blobPath": "library/united-states/guichard-calculus.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "openstax-calculus-volume-1",
+   "title": "Calculus Volume 1 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus"
+   ],
+   "keywords": [
+    "limits",
+    "derivatives",
+    "integration"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/calculus-volume-1",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 52104540,
+   "blobPath": "library/united-states/openstax-calculus-volume-1.pdf",
+   "uploaded": true,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-calculus-volume-2",
+   "title": "Calculus Volume 2 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus",
+    "analysis",
+    "differential-equations"
+   ],
+   "keywords": [
+    "integration techniques",
+    "sequences and series",
+    "parametric curves",
+    "differential equations"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/calculus-volume-2",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 47350759,
+   "blobPath": "library/united-states/openstax-calculus-volume-2.pdf",
+   "uploaded": true,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-calculus-volume-3",
+   "title": "Calculus Volume 3 (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "calculus"
+   ],
+   "keywords": [
+    "multivariable calculus",
+    "vector calculus"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/calculus-volume-3",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 79186757,
+   "blobPath": "library/united-states/openstax-calculus-volume-3.pdf",
+   "uploaded": true,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "riehl-category-theory-in-context",
+   "title": "Category Theory in Context",
+   "country": "United States",
+   "publisher": "Emily Riehl / Dover (author-hosted)",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "category-theory"
+   ],
+   "keywords": [
+    "categories",
+    "universal properties",
+    "Yoneda lemma",
+    "adjunctions"
+   ],
+   "licence": "Free author copy (Dover, CC BY-NC-SA)",
+   "officialUrl": "https://emilyriehl.github.io/files/context.pdf",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1949974,
+   "blobPath": "library/united-states/riehl-category-theory-in-context.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "milne-cft",
+   "title": "Class Field Theory (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory"
+   ],
+   "keywords": [
+    "class field theory",
+    "adeles"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2072714,
+   "blobPath": "library/united-states/milne-cft.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "stitz-zeager-college-algebra",
+   "title": "College Algebra",
+   "country": "United States",
+   "publisher": "Carl Stitz & Jeff Zeager / Lakeland CC",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "linear and quadratic functions",
+    "polynomials",
+    "rational functions",
+    "logarithms"
+   ],
+   "licence": "CC BY-NC-SA 3.0",
+   "officialUrl": "https://www.stitz-zeager.com/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 6105538,
+   "blobPath": "library/united-states/stitz-zeager-college-algebra.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "openstax-college-algebra-2e",
+   "title": "College Algebra 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "functions",
+    "polynomials",
+    "exponential and log",
+    "sequences"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/college-algebra-2e",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 84220165,
+   "blobPath": "library/united-states/openstax-college-algebra-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-college-algebra-corequisite-2e",
+   "title": "College Algebra with Corequisite Support 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "algebra review",
+    "functions"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/college-algebra-corequisite-2e",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 91254385,
+   "blobPath": "library/united-states/openstax-college-algebra-corequisite-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "milne-cm",
+   "title": "Complex Multiplication (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory"
+   ],
+   "keywords": [
+    "CM elliptic curves"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 954397,
+   "blobPath": "library/united-states/milne-cm.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "openstax-contemporary-mathematics",
+   "title": "Contemporary Mathematics (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "logic",
+    "discrete",
+    "number-theory"
+   ],
+   "keywords": [
+    "logic",
+    "sets",
+    "number theory",
+    "graph theory",
+    "voting"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/contemporary-mathematics",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 106819604,
+   "blobPath": "library/united-states/openstax-contemporary-mathematics.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-elementary-algebra-2e",
+   "title": "Elementary Algebra 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "linear equations",
+    "polynomials",
+    "factoring",
+    "quadratics"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/elementary-algebra-2e",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 56728705,
+   "blobPath": "library/united-states/openstax-elementary-algebra-2e.pdf",
+   "uploaded": true,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "clark-elementary-number-theory",
+   "title": "Elementary Number Theory (UGA lecture notes)",
+   "country": "United States",
+   "publisher": "Pete L. Clark / University of Georgia",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory"
+   ],
+   "keywords": [
+    "divisibility",
+    "congruences",
+    "quadratic forms",
+    "arithmetic functions"
+   ],
+   "licence": "Author-hosted lecture notes",
+   "officialUrl": "https://alpha.math.uga.edu/~pete/",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Download failed: alpha.math.uga.edu connection timed out (https://alpha.math.uga.edu/~pete/4400FULL.pdf); retry later."
+  },
+  {
+   "id": "stein-elementary-number-theory",
+   "title": "Elementary Number Theory: Primes, Congruences, and Secrets",
+   "country": "United States",
+   "publisher": "William Stein",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory"
+   ],
+   "keywords": [
+    "primes",
+    "congruences",
+    "quadratic reciprocity",
+    "cryptography",
+    "elliptic curves"
+   ],
+   "licence": "CC BY-SA 3.0 (author-hosted)",
+   "officialUrl": "https://wstein.org/ent/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2771146,
+   "blobPath": "library/united-states/stein-elementary-number-theory.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "milne-lec",
+   "title": "Elliptic Curves (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory",
+    "algebraic-geometry"
+   ],
+   "keywords": [
+    "elliptic curves",
+    "group law"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1514442,
+   "blobPath": "library/united-states/milne-lec.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "engageny-eureka-link-only",
+   "title": "EngageNY / Eureka Math (NYSED), all grades, archive.org mirror",
+   "country": "United States",
+   "publisher": "New York State Education Department",
+   "language": "en",
+   "level": "primary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra",
+    "geometry"
+   ],
+   "keywords": [
+    "K-12 modules"
+   ],
+   "licence": "CC BY-NC-SA 3.0 US",
+   "officialUrl": "https://www.nysed.gov/curriculum-instruction/engageny",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Distributed as many per-module ZIPs of lesson PDFs (e.g. Grade 8 modules 29-73 MB each); catalogued as link-only. Source: https://archive.org/details/engageny-mathematics"
+  },
+  {
+   "id": "milne-ft",
+   "title": "Fields and Galois Theory (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "field extensions",
+    "Galois groups"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1853550,
+   "blobPath": "library/united-states/milne-ft.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "milne-gt",
+   "title": "Group Theory (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "groups",
+    "Sylow theorems",
+    "solvable groups"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1717134,
+   "blobPath": "library/united-states/milne-gt.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "openstax-intermediate-algebra-2e",
+   "title": "Intermediate Algebra 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra"
+   ],
+   "keywords": [
+    "functions",
+    "systems",
+    "radicals",
+    "logarithms",
+    "conics"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/intermediate-algebra-2e",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 80988726,
+   "blobPath": "library/united-states/openstax-intermediate-algebra-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-introduccion-estadistica",
+   "title": "Introducción a la estadística (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "es",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "statistics"
+   ],
+   "keywords": [
+    "estadística descriptiva",
+    "inferencia"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/subjects/math",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 25398040,
+   "blobPath": "library/united-states/openstax-introduccion-estadistica.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "grinstead-snell-probability",
+   "title": "Introduction to Probability",
+   "country": "United States",
+   "publisher": "Charles Grinstead & J. Laurie Snell / Dartmouth",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "probability"
+   ],
+   "keywords": [
+    "discrete probability",
+    "Markov chains",
+    "random walks"
+   ],
+   "licence": "GNU FDL",
+   "officialUrl": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2993135,
+   "blobPath": "library/united-states/grinstead-snell-probability.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "trench-real-analysis",
+   "title": "Introduction to Real Analysis",
+   "country": "United States",
+   "publisher": "William F. Trench / Trinity University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "analysis"
+   ],
+   "keywords": [
+    "real numbers",
+    "differential calculus",
+    "integration",
+    "series",
+    "metric spaces"
+   ],
+   "licence": "Free (Trinity Digital Commons, CC BY-NC-SA)",
+   "officialUrl": "https://digitalcommons.trinity.edu/mono/7/",
+   "priority": 2,
+   "linkOnly": true,
+   "sizeBytes": null,
+   "blobPath": null,
+   "uploaded": false,
+   "note": "Download blocked: Trinity Digital Commons returns HTTP 403 to scripted clients."
+  },
+  {
+   "id": "openstax-introductory-business-statistics-2e",
+   "title": "Introductory Business Statistics 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "statistics"
+   ],
+   "keywords": [
+    "descriptive statistics",
+    "inference",
+    "regression"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/introductory-business-statistics-2e",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 22795257,
+   "blobPath": "library/united-states/openstax-introductory-business-statistics-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-introductory-statistics-2e",
+   "title": "Introductory Statistics 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "statistics",
+    "probability"
+   ],
+   "keywords": [
+    "distributions",
+    "hypothesis tests",
+    "regression"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/introductory-statistics-2e",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 23503369,
+   "blobPath": "library/united-states/openstax-introductory-statistics-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "hefferon-linear-algebra",
+   "title": "Linear Algebra",
+   "country": "United States",
+   "publisher": "Jim Hefferon / Saint Michael's College",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "linear systems",
+    "vector spaces",
+    "maps",
+    "determinants",
+    "similarity"
+   ],
+   "licence": "CC BY-SA 2.5 or GFDL",
+   "officialUrl": "https://hefferon.net/linearalgebra/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 7626685,
+   "blobPath": "library/united-states/hefferon-linear-algebra.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "ucdavis-linear-algebra",
+   "title": "Linear Algebra (Cherney, Denton, Thomas, Waldron)",
+   "country": "United States",
+   "publisher": "UC Davis",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "linear systems",
+    "vector spaces",
+    "eigenvectors",
+    "diagonalisation"
+   ],
+   "licence": "CC BY-NC-SA",
+   "officialUrl": "https://www.math.ucdavis.edu/~linear/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 5895711,
+   "blobPath": "library/united-states/ucdavis-linear-algebra.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "axler-ladr-4e",
+   "title": "Linear Algebra Done Right (4th ed.)",
+   "country": "United States",
+   "publisher": "Sheldon Axler / Springer (open access)",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "vector spaces",
+    "operators",
+    "eigenvalues",
+    "inner products",
+    "spectral theorem"
+   ],
+   "licence": "CC BY-NC 4.0 (open access edition)",
+   "officialUrl": "https://linear.axler.net/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 2795296,
+   "blobPath": "library/united-states/axler-ladr-4e.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "treil-linear-algebra-done-wrong",
+   "title": "Linear Algebra Done Wrong",
+   "country": "United States",
+   "publisher": "Sergei Treil / Brown University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "linear-algebra"
+   ],
+   "keywords": [
+    "vector spaces",
+    "spectral theory",
+    "inner products",
+    "Jordan form"
+   ],
+   "licence": "Free for personal/educational use (author-hosted)",
+   "officialUrl": "https://www.math.brown.edu/streil/papers/LADW/LADW.html",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1328389,
+   "blobPath": "library/united-states/treil-linear-algebra-done-wrong.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "milne-lag",
+   "title": "Linear Algebraic Groups (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "algebraic-geometry",
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "algebraic groups",
+    "Lie algebras"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1409581,
+   "blobPath": "library/united-states/milne-lag.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "mit-mathematics-for-computer-science",
+   "title": "Mathematics for Computer Science",
+   "country": "United States",
+   "publisher": "Lehman, Leighton, Meyer / MIT",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "discrete",
+    "logic",
+    "number-theory",
+    "probability"
+   ],
+   "keywords": [
+    "proofs",
+    "induction",
+    "number theory",
+    "graph theory",
+    "probability"
+   ],
+   "licence": "CC BY-SA 3.0",
+   "officialUrl": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 13269308,
+   "blobPath": "library/united-states/mit-mathematics-for-computer-science.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "milne-mf",
+   "title": "Modular Functions and Modular Forms (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "number-theory",
+    "complex-analysis"
+   ],
+   "keywords": [
+    "modular forms",
+    "elliptic curves"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1010364,
+   "blobPath": "library/united-states/milne-mf.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "lebl-differential-equations",
+   "title": "Notes on Diffy Qs: Differential Equations for Engineers",
+   "country": "United States",
+   "publisher": "Jiří Lebl",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "differential-equations",
+    "calculus"
+   ],
+   "keywords": [
+    "ODE",
+    "Laplace transforms",
+    "Fourier series",
+    "PDE"
+   ],
+   "licence": "CC BY-SA 4.0",
+   "officialUrl": "https://www.jirka.org/diffyqs/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 4104777,
+   "blobPath": "library/united-states/lebl-differential-equations.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "hatcher-point-set-topology-notes",
+   "title": "Notes on Introductory Point-Set Topology",
+   "country": "United States",
+   "publisher": "Allen Hatcher / Cornell",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "topology"
+   ],
+   "keywords": [
+    "topological spaces",
+    "continuity",
+    "compactness",
+    "connectedness",
+    "quotients"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://pi.math.cornell.edu/~hatcher/Top/TopNotes.pdf",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 475486,
+   "blobPath": "library/united-states/hatcher-point-set-topology-notes.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "open-logic-project",
+   "title": "Open Logic Project (complete)",
+   "country": "United States",
+   "publisher": "Open Logic Project (Awodey, Bruckner, Button, Zach et al.)",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "logic"
+   ],
+   "keywords": [
+    "propositional logic",
+    "first-order logic",
+    "computability",
+    "incompleteness",
+    "set theory"
+   ],
+   "licence": "CC BY 4.0",
+   "officialUrl": "https://openlogicproject.org/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 4382978,
+   "blobPath": "library/united-states/open-logic-project.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "openstax-prealgebra-2e",
+   "title": "Prealgebra 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "lower-secondary",
+   "kind": "textbook",
+   "areas": [
+    "arithmetic",
+    "algebra"
+   ],
+   "keywords": [
+    "whole numbers",
+    "fractions",
+    "decimals",
+    "ratios",
+    "intro algebra"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/prealgebra-2e",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 63194495,
+   "blobPath": "library/united-states/openstax-prealgebra-2e.pdf",
+   "uploaded": true,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-precalculo-2ed",
+   "title": "Precálculo 2ed (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "es",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry"
+   ],
+   "keywords": [
+    "funciones",
+    "trigonometría"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/subjects/math",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 104457432,
+   "blobPath": "library/united-states/openstax-precalculo-2ed.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "stitz-zeager-precalculus",
+   "title": "Precalculus",
+   "country": "United States",
+   "publisher": "Carl Stitz & Jeff Zeager / Lakeland CC",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry"
+   ],
+   "keywords": [
+    "functions",
+    "polynomials",
+    "exponentials",
+    "trigonometry",
+    "conics"
+   ],
+   "licence": "CC BY-NC-SA 3.0",
+   "officialUrl": "https://www.stitz-zeager.com/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 11783266,
+   "blobPath": "library/united-states/stitz-zeager-precalculus.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "openstax-precalculus-2e",
+   "title": "Precalculus 2e (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "algebra",
+    "trigonometry",
+    "calculus"
+   ],
+   "keywords": [
+    "functions",
+    "trigonometry",
+    "vectors",
+    "conics",
+    "limits intro"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/precalculus-2e",
+   "priority": 1,
+   "linkOnly": false,
+   "sizeBytes": 114386806,
+   "blobPath": "library/united-states/openstax-precalculus-2e.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "openstax-principles-data-science",
+   "title": "Principles of Data Science (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "statistics",
+    "probability"
+   ],
+   "keywords": [
+    "data",
+    "probability",
+    "regression",
+    "machine learning"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/principles-data-science",
+   "priority": 3,
+   "linkOnly": false,
+   "sizeBytes": 37337845,
+   "blobPath": "library/united-states/openstax-principles-data-science.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "milne-rg",
+   "title": "Reductive Groups (J. S. Milne course notes)",
+   "country": "United States",
+   "publisher": "James S. Milne",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "abstract-algebra"
+   ],
+   "keywords": [
+    "reductive groups",
+    "root data"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://www.jmilne.org/math/CourseNotes/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1188120,
+   "blobPath": "library/united-states/milne-rg.pdf",
+   "uploaded": true
+  },
+  {
+   "id": "openstax-statistics",
+   "title": "Statistics (High School) (OpenStax)",
+   "country": "United States",
+   "publisher": "OpenStax, Rice University",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "statistics",
+    "probability"
+   ],
+   "keywords": [
+    "descriptive statistics",
+    "probability",
+    "inference"
+   ],
+   "licence": "CC BY 4.0 (OpenStax, Rice University)",
+   "officialUrl": "https://openstax.org/details/books/statistics",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 31451137,
+   "blobPath": "library/united-states/openstax-statistics.pdf",
+   "uploaded": false,
+   "sourceNote": "Official OpenStax high-resolution PDF (assets.openstax.org)"
+  },
+  {
+   "id": "downey-think-stats-2",
+   "title": "Think Stats (2nd ed.)",
+   "country": "United States",
+   "publisher": "Allen B. Downey / Green Tea Press",
+   "language": "en",
+   "level": "undergrad",
+   "kind": "textbook",
+   "areas": [
+    "statistics",
+    "probability"
+   ],
+   "keywords": [
+    "exploratory statistics",
+    "distributions",
+    "hypothesis testing",
+    "regression"
+   ],
+   "licence": "CC BY-NC 3.0",
+   "officialUrl": "https://greenteapress.com/wp/think-stats-2e/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 2088824,
+   "blobPath": "library/united-states/downey-think-stats-2.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "stitz-zeager-trigonometry",
+   "title": "Trigonometry (Stitz-Zeager)",
+   "country": "United States",
+   "publisher": "Carl Stitz & Jeff Zeager / Lakeland CC",
+   "language": "en",
+   "level": "upper-secondary",
+   "kind": "textbook",
+   "areas": [
+    "trigonometry",
+    "geometry"
+   ],
+   "keywords": [
+    "trigonometric functions",
+    "identities",
+    "polar coordinates"
+   ],
+   "licence": "CC BY-NC-SA 3.0",
+   "officialUrl": "https://www.stitz-zeager.com/",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 5095810,
+   "blobPath": "library/united-states/stitz-zeager-trigonometry.pdf",
+   "uploaded": false
+  },
+  {
+   "id": "hatcher-vector-bundles-k-theory",
+   "title": "Vector Bundles and K-Theory",
+   "country": "United States",
+   "publisher": "Allen Hatcher / Cornell",
+   "language": "en",
+   "level": "grad",
+   "kind": "textbook",
+   "areas": [
+    "topology"
+   ],
+   "keywords": [
+    "vector bundles",
+    "K-theory",
+    "characteristic classes"
+   ],
+   "licence": "Author-hosted, free for personal use",
+   "officialUrl": "https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html",
+   "priority": 2,
+   "linkOnly": false,
+   "sizeBytes": 1563812,
+   "blobPath": "library/united-states/hatcher-vector-bundles-k-theory.pdf",
+   "uploaded": true
+  }
+ ]
+}

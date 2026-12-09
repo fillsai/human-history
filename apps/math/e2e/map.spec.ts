@@ -73,7 +73,7 @@ test("list view works on a small screen and the Library slot exists", async ({ p
   await open(page);
   await expect(page.getByTestId("topic-list")).toBeVisible();
   await page.getByRole("link", { name: "Library" }).click();
-  await expect(page.getByTestId("library-placeholder")).toBeVisible();
+  await expect(page.getByTestId("library-summary")).toBeVisible();
 });
 
 test("no serious accessibility violations on map, list and lesson", async ({ page }) => {

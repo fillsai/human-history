@@ -28,6 +28,7 @@
   --color-faint: var(--chalk-faint);
   --color-amber: var(--amber);
   --color-cyan: var(--cyan);
+  --color-red: var(--red);
   --font-display: var(--font-display);
   --font-serif: var(--font-serif);
   --font-mono: var(--font-mono);
