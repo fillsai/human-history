@@ -15,7 +15,7 @@ describe("problem bank is split by era", () => {
   it("the manifest has ids but no problem bodies", () => {
     const m = bankManifest();
     expect(m.length).toBe(AVAILABLE.length);
-    expect(JSON.stringify(m)).not.toContain("solution");
+    for (const t of m) expect(Object.keys(t).sort()).toEqual(["era", "id", "prerequisites", "problemIds", "strand", "title", "year"]);
     for (const t of m) expect(t.problemIds.length).toBeGreaterThanOrEqual(4);
   });
 });

@@ -29,18 +29,6 @@ const RAW_SKELETON: TopicStub[] = [
   // ---------------- Greek Proof (-600 .. 300) ----------------
 
   // ---------------- India, China & Islam (300 .. 1200) ----------------
-  S("chinese-remainder-theorem", "Chinese Remainder Theorem", "discrete", 400, "Sunzi (Sunzi Suanjing)", 3, ["prime-numbers", "euclid-elements"], "Solving several congruences at once."),
-  S("aryabhata", "Aryabhata: Sines and Planetary Mathematics", "geometry", 499, "Aryabhata", 3, ["ptolemy-trig", "place-value"], "Sine tables, π ≈ 3.1416 and algorithmic astronomy."),
-  S("brahmagupta-quadratic", "Brahmagupta and the Quadratic Formula", "algebra", 628, "Brahmagupta", 3, ["zero-negatives", "babylonian-quadratics"], "Rules for zero and negatives and a general solution to quadratics."),
-  S("hindu-arabic-numerals", "Hindu–Arabic Numerals", "numbers", 700, "India, transmitted via the Islamic world", 1, ["zero-negatives"], "The ten-digit decimal system that conquered the world."),
-  S("al-khwarizmi-algebra", "Al-Khwarizmi and Algebra", "algebra", 820, "Muhammad ibn Musa al-Khwarizmi", 2, ["babylonian-quadratics", "hindu-arabic-numerals"], "Al-jabr: balancing equations and the classification of quadratics."),
-  S("algorithm-concept", "Algorithms", "computation", 820, "Al-Khwarizmi", 2, ["hindu-arabic-numerals"], "Step-by-step procedures: the word and idea named for al-Khwarizmi."),
-  S("decimal-fractions", "Decimal Fractions", "numbers", 953, "Al-Uqlidisi", 2, ["hindu-arabic-numerals", "egyptian-fractions"], "Extending place value to the right of the point."),
-  S("al-karaji-induction", "Al-Karaji and Early Induction", "discrete", 1000, "Al-Karaji", 3, ["al-khwarizmi-algebra"], "Algebra of polynomials, binomial coefficients and an early inductive argument."),
-  S("ibn-al-haytham-sums", "Sums of Powers", "analysis", 1020, "Ibn al-Haytham", 4, ["al-karaji-induction", "archimedes-sphere-parabola"], "Summing fourth powers to find the volume of a paraboloid."),
-  S("pascals-triangle", "Pascal's Triangle and Binomial Coefficients", "discrete", 1050, "Pingala, Jia Xian, Omar Khayyam; later Yang Hui and Pascal", 2, ["al-karaji-induction"], "The triangle of binomial coefficients and its patterns."),
-  S("omar-khayyam-cubics", "Omar Khayyam and Geometric Cubics", "algebra", 1070, "Omar Khayyam", 4, ["conic-sections-menaechmus", "al-khwarizmi-algebra"], "Solving cubics by intersecting conic sections."),
-  S("pell-equation", "Pell's Equation", "discrete", 1150, "Brahmagupta, Bhaskara II (chakravala)", 4, ["brahmagupta-quadratic", "diophantus-equations"], "The cyclic method for x² − Ny² = 1."),
 
   // ---------------- Renaissance (1200 .. 1600) ----------------
   S("fibonacci-liber-abaci", "Liber Abaci: Arabic Arithmetic Comes to Europe", "numbers", 1202, "Leonardo of Pisa (Fibonacci)", 2, ["hindu-arabic-numerals"], "Merchants' arithmetic with the new numerals."),
