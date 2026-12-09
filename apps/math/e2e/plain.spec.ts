@@ -1,3 +1,4 @@
+import { TOPICS } from "../content";
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
@@ -42,8 +43,11 @@ test("Simple / Detailed toggle hides and shows closer-look blocks, and remembers
   await expect(page.getByTestId("lesson-view")).toHaveAttribute("data-mode", "simple");
 });
 
+const PLANNED = TOPICS.find((t) => t.status === "planned");
+
 test("a planned topic is never empty: it shows its plain-words explainer", async ({ page }) => {
-  await fresh(page, "/topic/zeno-paradoxes");
+  test.skip(!PLANNED, "every topic is authored, so no planned page remains");
+  await fresh(page, `/topic/${PLANNED!.id}`);
   await expect(page.getByTestId("planned")).toBeVisible();
   await expect(page.getByTestId("explainer")).toBeVisible();
   expect((await page.getByTestId("explainer-simple").innerText()).length).toBeGreaterThan(100);

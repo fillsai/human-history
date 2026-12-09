@@ -27,28 +27,6 @@ const RAW_SKELETON: TopicStub[] = [
   // ---------------- River Valleys (-3000 .. -600) ----------------
 
   // ---------------- Greek Proof (-600 .. 300) ----------------
-  S("thales-geometry", "Thales and the First Theorems", "geometry", -585, "Thales of Miletus", 2, ["geometry-basics"], "Angles in a semicircle and similar triangles: geometry starts to be argued, not just used."),
-  S("proof-and-deduction", "Proof and Deductive Reasoning", "logic", -500, "Greek geometers", 2, ["thales-geometry"], "What counts as a proof, direct and indirect, and why Greek mathematics changed the game."),
-  S("figurate-numbers", "Figurate Numbers", "discrete", -500, "Pythagorean school", 2, ["arithmetic-basics"], "Triangular, square and polygonal numbers: patterns you can see and prove."),
-  S("zeno-paradoxes", "Zeno's Paradoxes", "analysis", -450, "Zeno of Elea", 3, ["arithmetic-basics", "proof-and-deduction"], "Motion, infinity and sums of infinitely many parts."),
-  S("three-classical-problems", "Squaring the Circle, Doubling the Cube, Trisecting the Angle", "geometry", -430, "Greek geometers", 3, ["geometry-basics", "irrational-numbers"], "Three construction puzzles that took 2,000 years to settle."),
-  S("eudoxus-proportion", "Theory of Proportion", "numbers", -370, "Eudoxus of Cnidus", 3, ["irrational-numbers"], "Comparing magnitudes without numbers: the root of the real number line."),
-  S("method-of-exhaustion", "Method of Exhaustion", "analysis", -370, "Eudoxus of Cnidus", 3, ["irrational-numbers", "eudoxus-proportion"], "Squeezing curved areas between polygons: the seed of integration."),
-  S("conic-sections-menaechmus", "Conic Sections", "geometry", -350, "Menaechmus (c. 350 BCE); systematised by Euclid and Apollonius", 3, ["three-classical-problems"], "Ellipses, parabolas and hyperbolas as slices of a cone."),
-  S("aristotle-logic", "Syllogistic Logic", "logic", -350, "Aristotle", 2, ["proof-and-deduction"], "The first formal system of valid reasoning."),
-  S("platonic-solids", "Platonic Solids", "geometry", -300, "Theaetetus and Euclid (Elements XIII)", 2, ["euclid-elements"], "Why exactly five regular polyhedra exist."),
-  S("perfect-numbers", "Perfect Numbers", "discrete", -300, "Euclid (Elements IX)", 3, ["prime-numbers"], "Numbers equal to the sum of their proper divisors and their link to Mersenne primes."),
-  S("eratosthenes-earth", "Measuring the Earth", "geometry", -240, "Eratosthenes of Cyrene", 2, ["euclid-elements"], "Estimating Earth's circumference from shadows and angles."),
-  S("geometric-series", "Geometric Series", "analysis", -300, "Euclid (Elements IX.35) and Archimedes", 2, ["zeno-paradoxes"], "Summing infinitely many terms that shrink by a constant factor."),
-  S("archimedes-sphere-parabola", "Archimedes: Sphere, Cylinder and Parabola", "analysis", -250, "Archimedes of Syracuse", 4, ["archimedes-pi", "method-of-exhaustion", "geometric-series"], "Exact areas and volumes by exhaustion and a mechanical method."),
-  S("apollonius-conics", "Apollonius' Conics", "geometry", -200, "Apollonius of Perga", 4, ["conic-sections-menaechmus"], "Names and theory for ellipse, parabola and hyperbola."),
-  S("hipparchus-trig", "Chord Tables and Early Trigonometry", "geometry", -150, "Hipparchus of Nicaea", 3, ["pythagorean-theorem", "babylonian-sexagesimal"], "Relating arcs and chords: trigonometry for astronomy."),
-  S("counting-rods", "Chinese Counting Rods", "numbers", -300, "Warring States China", 1, ["place-value"], "A positional decimal system with negative numbers, computed on a board."),
-  S("nine-chapters", "The Nine Chapters: Linear Systems", "algebra", 50, "Han dynasty China", 3, ["linear-equations-false-position"], "Solving simultaneous equations by array elimination, 1,800 years before Gauss."),
-  S("heron-formula", "Heron's Formula", "geometry", 60, "Heron of Alexandria", 2, ["pythagorean-theorem"], "Area of a triangle from its three sides alone."),
-  S("ptolemy-trig", "Ptolemy's Theorem and the Almagest", "geometry", 150, "Claudius Ptolemy", 3, ["hipparchus-trig"], "Cyclic quadrilaterals and angle-sum formulas for chords."),
-  S("diophantus-equations", "Diophantine Equations", "discrete", 250, "Diophantus of Alexandria", 3, ["linear-equations-false-position"], "Seeking integer or rational solutions to polynomial equations."),
-  S("liu-hui-pi", "Liu Hui: Polygons, Pi and Volumes", "geometry", 263, "Liu Hui", 3, ["archimedes-pi", "nine-chapters"], "Approximating π with a 3072-gon and improving volume methods."),
 
   // ---------------- India, China & Islam (300 .. 1200) ----------------
   S("chinese-remainder-theorem", "Chinese Remainder Theorem", "discrete", 400, "Sunzi (Sunzi Suanjing)", 3, ["prime-numbers", "euclid-elements"], "Solving several congruences at once."),
