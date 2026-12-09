@@ -1,0 +1,69 @@
+{
+  "contexts": [
+    {
+      "id": "deep-pliocene",
+      "start": -7000000,
+      "end": -300000,
+      "population": "No consensus estimate; hominin populations were small and regional (Smithsonian; see methodology).",
+      "climate": "Pliocene warmth gave way to Pleistocene cooling and drier African interiors.",
+      "africa": "Hominin fossil record is richest here; Sahel, East Africa, and South Africa dominate evidence.",
+      "asia": "Early hominin dispersals tentative; later Homo erectus sites multiply.",
+      "americas": "Not yet peopled by hominins in this span.",
+      "europe": "Hominins appear intermittently as glacial cycles intensify.",
+      "middleEast": "Later corridor between Africa and Eurasia for hominin movement.",
+      "oceania": "Islands not yet reached by hominins."
+    },
+    {
+      "id": "late-paleolithic",
+      "start": -12000,
+      "end": -3000,
+      "population": "Roughly single-digit millions worldwide by 10,000 BCE, rising with farming (Our World in Data range).",
+      "climate": "Holocene stability after the last glacial maximum; regional monsoon shifts.",
+      "africa": "Pastoralism and fishing along the Sahara’s greener phases; Nilotic settlements grow.",
+      "asia": "Rice and millet farming; Jomon pottery in Japan.",
+      "americas": "Independent domestication of maize, potatoes, and beans.",
+      "europe": "Mesolithic foragers adopt Neolithic crops from the Near East.",
+      "middleEast": "First towns, irrigation, and temple economies.",
+      "oceania": "Lapita expansion toward Polynesia."
+    },
+    {
+      "id": "bronze-iron",
+      "start": -3000,
+      "end": 500,
+      "population": "Tens of millions by 1 CE; urban cores in China, India, Mediterranean (historical demography estimates).",
+      "climate": "Iron Age climate broadly similar to today; localized droughts drive migration.",
+      "africa": "Nok, Kush, and Axum link the Sahel and Red Sea trade.",
+      "asia": "Han China, Maurya and Gupta India, Southeast Asian states.",
+      "americas": "Olmec heirs, Maya precursors, Andean chavin legacies.",
+      "europe": "Greek poleis, Roman expansion, barbarian peripheries.",
+      "middleEast": "Empires from Assyria to Persia; birth of major religions.",
+      "oceania": "Lapita descendants maintain island horticulture."
+    },
+    {
+      "id": "medieval-early-modern",
+      "start": 500,
+      "end": 1800,
+      "population": "Hundreds of millions by 1800; growth accelerates after 1400 in Afro-Eurasia.",
+      "climate": "Medieval Warm Period and Little Ice Age reshape harvests and conflict.",
+      "africa": "Swahili coast, Mali, Songhai, Kongo, and Ethiopian states.",
+      "asia": "Song China, Mughal India, Ottoman reach, Tokugawa Japan.",
+      "americas": "Post-contact demographic collapse then creole societies and empires.",
+      "europe": "Feudal to mercantile states; Atlantic exploration.",
+      "middleEast": "Islamic caliphates, gunpowder empires, trade hubs.",
+      "oceania": "Polynesian chiefdoms; European contact from the 17th century."
+    },
+    {
+      "id": "industrial-present",
+      "start": 1800,
+      "end": 2026,
+      "population": "From ~1 billion to 8+ billion; urban majority since ~2007 (UN estimates).",
+      "climate": "Anthropogenic warming; fossil emissions reshape coasts and weather.",
+      "africa": "Independence wave, rapid urbanization, diverse resource economies.",
+      "asia": "Industrial champions; largest share of global GDP and population.",
+      "americas": "Republics, civil rights struggles, tech and agricultural exports.",
+      "europe": "Welfare states, EU integration, post-industrial services.",
+      "middleEast": "Oil economies, conflicts, youthful populations.",
+      "oceania": "High-income economies; Pacific climate vulnerability."
+    }
+  ]
+}

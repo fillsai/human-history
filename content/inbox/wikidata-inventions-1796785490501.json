@@ -1,0 +1,1568 @@
+{
+  "fetchedAt": "2026-12-09T03:04:50.501Z",
+  "rows": [
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q41225",
+      "title": "Big Ben",
+      "inception": "1843-09-28T00:00:00Z",
+      "description": "tower of the Palace of Westminster, London containing the bell Big Ben",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q41225",
+      "title": "Big Ben",
+      "inception": "1858-04-10T00:00:00Z",
+      "description": "tower of the Palace of Westminster, London containing the bell Big Ben",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q186173",
+      "title": "World Clock",
+      "inception": "1969-01-01T00:00:00Z",
+      "description": "large clock in Berlin, Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3049246",
+      "title": "Myriad year clock",
+      "inception": "1851-01-01T00:00:00Z",
+      "description": "Japanese cultural artifact",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q12697610",
+      "title": "Q12697610",
+      "inception": "1912-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q25394371",
+      "title": "Q25394371",
+      "inception": "1901-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q29332574",
+      "title": "Q29332574",
+      "inception": "1800-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q29372560",
+      "title": "Jacquemart clock of Clermont-Ferrand Cathedral",
+      "inception": "1600-01-01T00:00:00Z",
+      "description": "16th century jacquemart clock from the Saint-Austremoine church in Issoire and now located in the Notre-Dame-de-l'Assomption cathedral in Clermont-Ferrand (Puy-de-Dôme, France); classified as a Historical Monument Object",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52501551",
+      "title": "Chinese incense burner-MHS 2004",
+      "inception": "1900-01-01T00:00:00Z",
+      "description": "Clock and censer: the burning incense cuts the strings hold the weights, which fall at regular intervals",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q115801627",
+      "title": "Blackboy Clock",
+      "inception": "1774-01-01T00:00:00Z",
+      "description": "clock in Stroud",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q123405854",
+      "title": "Wall clock",
+      "inception": "1742-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q123405941",
+      "title": "Wall clock",
+      "inception": "1755-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q123997889",
+      "title": "Q123997889",
+      "inception": "1875-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q125901264",
+      "title": "Hakata Large Clock",
+      "inception": "2010-07-01T00:00:00Z",
+      "description": "large station clock on the outside wall of Hakata Station",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q125901264",
+      "title": "Hakata Large Clock",
+      "inception": "2011-02-24T00:00:00Z",
+      "description": "large station clock on the outside wall of Hakata Station",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q125901264",
+      "title": "Hakata Large Clock",
+      "inception": "2011-02-25T00:00:00Z",
+      "description": "large station clock on the outside wall of Hakata Station",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q125939712",
+      "title": "binary clock in Handlová",
+      "inception": "2012-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q125939712",
+      "title": "binary clock in Handlová",
+      "inception": "2015-11-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q134322829",
+      "title": "Kamakura Station Clock",
+      "inception": "1916-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q186596",
+      "title": "Timewheel",
+      "inception": "2004-01-01T00:00:00Z",
+      "description": "monument in Budapest, Hungary",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q222419",
+      "title": "Z3",
+      "inception": "1941-01-01T00:00:00Z",
+      "description": "first working programmable, fully automatic digital computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q230811",
+      "title": "Z2",
+      "inception": "1940-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q8062912",
+      "title": "Z5",
+      "inception": "1953-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52505671",
+      "title": "Hourglass-MHS 1908",
+      "inception": "1600-01-01T00:00:00Z",
+      "description": "16th-century hourglass with two bulbs on one side and one on the other",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q60741799",
+      "title": "Model V",
+      "inception": "1946-01-01T00:00:00Z",
+      "description": "early electromechanical general purpose computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q97658905",
+      "title": "Almaz",
+      "inception": "1967-01-01T00:00:00Z",
+      "description": "experimental Soviet military computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109419317",
+      "title": "Scarab-Shaped Hunter-Cased Pendant Watch",
+      "inception": "1890-01-01T00:00:00Z",
+      "description": "Chaux-de-Fonds watch jewel, Swiss, 1890s",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109419803",
+      "title": "Cross-shaped Pendant-watch",
+      "inception": "1650-01-01T00:00:00Z",
+      "description": "timepiece by B. Magnin, circa 1650, France",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109419940",
+      "title": "Scarab-Shaped Hunter-Cased Pendant Watch",
+      "inception": "1920-01-01T00:00:00Z",
+      "description": "Swiss timepiece, 1920s",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109516168",
+      "title": "Jasper watch on chatelaine set with diamonds",
+      "inception": "1750-01-01T00:00:00Z",
+      "description": "made by Julien Le Roy in Paris, mid 18th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109540432",
+      "title": "Pendant watch with a music scene",
+      "inception": "1820-01-01T00:00:00Z",
+      "description": "owned by Agathon Fabergé; made circa 1820 in Geneva or elsewhere in Switzerland",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109611787",
+      "title": "Hunter-Cased Pendant Watch with Two Doves and a Key on a Chain",
+      "inception": "1800-01-01T00:00:00Z",
+      "description": "made in Switzerland, 1800s",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109627430",
+      "title": "Watch on a chatelaine with diamonds and emeralds",
+      "inception": "1753-01-01T00:00:00Z",
+      "description": "made by Godfrey Poy in London, active 1718-1753",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109630604",
+      "title": "Watch on a chatelaine with seal and key",
+      "inception": "1750-01-01T00:00:00Z",
+      "description": "made by Joseph Dudds in London, mid-18th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109646490",
+      "title": "Hunter-Cased Watch Shaped as a Mandolin",
+      "inception": "1835-01-01T00:00:00Z",
+      "description": "made by Louis Duchêne & Fils in Genève, Switzerland, Late 18th - early 19th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109654004",
+      "title": "Hunter-Cased Pendant Watch with a Lorgnette",
+      "inception": "1850-01-01T00:00:00Z",
+      "description": "made by B. Jordan in Switzerland, 1840s - 1860s",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109658771",
+      "title": "Watch and chatelaine by Joseph Dudds",
+      "inception": "1750-01-01T00:00:00Z",
+      "description": "made by Joseph Dudds, London, mid-18th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109717896",
+      "title": "Chatelaine and watch with seal and key",
+      "inception": "1730-01-01T00:00:00Z",
+      "description": "made by Henry Thornton in England, London, mid-18th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109735405",
+      "title": "Pair of stockings worn by Tsarina Alexandra Fyodorovna, wife of Tsar Nicolas II",
+      "inception": "1900-01-01T00:00:00Z",
+      "description": "made in France 1890-1910",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109746694",
+      "title": "Watch and chatelaine",
+      "inception": "1700-01-01T00:00:00Z",
+      "description": "watch made circa 1690-1710 by James Walker, London; chatelaine made later, circa 1750",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109746694",
+      "title": "Watch and chatelaine",
+      "inception": "1750-01-01T00:00:00Z",
+      "description": "watch made circa 1690-1710 by James Walker, London; chatelaine made later, circa 1750",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109810705",
+      "title": "Watch and chatelaine",
+      "inception": "1760-01-01T00:00:00Z",
+      "description": "made by Louis Dúnant watch company, Geneva, Switzerland",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109812287",
+      "title": "Watch and agate case, with a blue leather case",
+      "inception": "1690-01-01T00:00:00Z",
+      "description": "made by Jacobus Nauta, Leeuwarden, late 17th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q109815527",
+      "title": "Openfaced Watch with a Repeater",
+      "inception": "1910-01-01T00:00:00Z",
+      "description": "made in Geneva, Switzerland, early 19th century",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q115707970",
+      "title": "Q115707970",
+      "inception": "1750-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q124390841",
+      "title": "Q124390841",
+      "inception": "1789-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q130569687",
+      "title": "watch MET 17.190.1469",
+      "inception": "1650-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q5119788",
+      "title": "Cifra 3",
+      "inception": "1965-01-01T00:00:00Z",
+      "description": "type of electro-mechanical digital clock",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q23048858",
+      "title": "Monumental clock",
+      "inception": "1977-01-01T00:00:00Z",
+      "description": "public clock by Jaap Karman in The Hague",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q27076105",
+      "title": "Q27076105",
+      "inception": "1900-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q27085845",
+      "title": "The Jubilee Clock",
+      "inception": "1887-01-01T00:00:00Z",
+      "description": "street clock in Brent, London, England, UK",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q41375416",
+      "title": "Höfers musical clock",
+      "inception": "1979-01-01T00:00:00Z",
+      "description": "musical street clock in Potsdam, Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q64815876",
+      "title": "Sundial near Chabařovická street",
+      "inception": "1901-01-01T00:00:00Z",
+      "description": "sundial in Prague",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q64815876",
+      "title": "Sundial near Chabařovická street",
+      "inception": "1979-01-01T00:00:00Z",
+      "description": "sundial in Prague",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q64816287",
+      "title": "Vertical Sculpture of Time",
+      "inception": "1985-01-01T00:00:00Z",
+      "description": "world clock at the Florenc metro station in Prague",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q67176345",
+      "title": "Relógio de São Pedro",
+      "inception": "1916-11-15T00:00:00Z",
+      "description": "20th-century monument in Salvador, Bahia, Brazil",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q85338256",
+      "title": "Q85338256",
+      "inception": "1977-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q86837647",
+      "title": "Le Roy Marine clock - CnAM 1395",
+      "inception": "1766-01-01T00:00:00Z",
+      "description": "marine chronometre tested aboard \"Aurore\"in 1767",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q99578099",
+      "title": "Sluneční hodiny",
+      "inception": "1901-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q105909071",
+      "title": "Ngejaman Monument",
+      "inception": "1916-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q108698468",
+      "title": "street clock",
+      "inception": "1911-01-01T00:00:00Z",
+      "description": "cultural heritage monument in Ahlbeck, Mecklenburg-Western Pomerania, Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112159220",
+      "title": "Berthoud Marine chronometer, no. 4535- CnAM 1387",
+      "inception": "1763-01-01T00:00:00Z",
+      "description": "Marine clock",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112193177",
+      "title": "Breguet Marine chronometer, no. 847 - CnAM 16767-1",
+      "inception": "1827-01-01T00:00:00Z",
+      "description": "Clock in Musée des Arts et Métiers collection",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112239686",
+      "title": "Large marine suspension clock, no. 140 - CnAM 19555",
+      "inception": "1816-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112272570",
+      "title": "Marine chronometer",
+      "inception": "1850-01-01T00:00:00Z",
+      "description": "object in Musée national de la Marine",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112272572",
+      "title": "Qwartz Marine chronometer",
+      "inception": "1985-01-01T00:00:00Z",
+      "description": "object in Musée national de la Marine",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q113027464",
+      "title": "Berthoud marine chronometer no. 1- CnAM 1393-4",
+      "inception": "1777-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q114437905",
+      "title": "Banco di Roma clock",
+      "inception": "1924-01-01T00:00:00Z",
+      "description": "Street clock in Bolonia in Liberty style",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q116550923",
+      "title": "Blumenuhr",
+      "inception": "1975-01-01T00:00:00Z",
+      "description": "Flower clock in Wernigerode, Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q116783135",
+      "title": "Q116783135",
+      "inception": "1970-01-01T00:00:00Z",
+      "description": "monument, street clock in Tverskoy District, Russia",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q119149676",
+      "title": "Carroll's Jewelers Street Clock",
+      "inception": "1913-01-01T00:00:00Z",
+      "description": "street clock in Seattle",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q126722630",
+      "title": "Bernau coat of arms clock",
+      "inception": "2022-01-01T00:00:00Z",
+      "description": "public clock with mechanism in Bernau bei Berlin, Brandenburg, Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q130294404",
+      "title": "Ganta Stambham",
+      "inception": "1885-01-01T00:00:00Z",
+      "description": "Historic clock tower of Vizianagaram",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q132775606",
+      "title": "Clock (Peabody Square, Dorchester, Boston)",
+      "inception": "1910-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q140562692",
+      "title": "Q140562692",
+      "inception": "1900-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q140994333",
+      "title": "Floral Clock",
+      "inception": "1955-01-01T00:00:00Z",
+      "description": "clock at the Napier War Memorial Centre, New Zealand",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q141713940",
+      "title": "Q141713940",
+      "inception": "1750-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q858422",
+      "title": "BigDog",
+      "inception": "2005-01-01T00:00:00Z",
+      "description": "quadruped robot",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2600912",
+      "title": "Dragon Runner",
+      "inception": "2004-01-01T00:00:00Z",
+      "description": "military robot built for urban combat",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q5620816",
+      "title": "Gus the groundhog",
+      "inception": "2004-01-01T00:00:00Z",
+      "description": "\"spokesgroundhog\" in commercials for the Pennsylvania Lottery",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q16680475",
+      "title": "Q16680475",
+      "inception": "1981-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q20439288",
+      "title": "Ladybird of Szeged",
+      "inception": "1956-01-01T00:00:00Z",
+      "description": "early Hungarian robot",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q46999844",
+      "title": "Kaspar",
+      "inception": "2005-01-01T00:00:00Z",
+      "description": "a humanoid robot that acts as a social companion to improve the lives of children with autism and other communication difficulties",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q95197279",
+      "title": "Q95197279",
+      "inception": "1862-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q96574324",
+      "title": "AlphaDog",
+      "inception": "2011-01-01T00:00:00Z",
+      "description": "quadruped robot for soldiers",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q137881865",
+      "title": "VELYS Robotic-Assisted Solution",
+      "inception": "2021-01-18T00:00:00Z",
+      "description": "orthopedic surgical robot for total knee arthroplasty",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q136177",
+      "title": "water integrator",
+      "inception": "1936-01-01T00:00:00Z",
+      "description": "early analog computer based on hydraulics",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q169399",
+      "title": "ENIAC",
+      "inception": "1945-01-01T00:00:00Z",
+      "description": "First electronic general-purpose computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q169399",
+      "title": "ENIAC",
+      "inception": "1945-01-01T00:00:00Z",
+      "description": "First electronic general-purpose computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q230807",
+      "title": "Z22",
+      "inception": "1958-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q230810",
+      "title": "Z1",
+      "inception": "1936-01-01T00:00:00Z",
+      "description": "motor driven mechanical computer built by Konrad Zuse in the 1930's",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q532714",
+      "title": "UNIVAC 1101",
+      "inception": "1950-01-01T00:00:00Z",
+      "description": "American computer built in the 1950s",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q628643",
+      "title": "IBM 650",
+      "inception": "1954-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q628643",
+      "title": "IBM 650",
+      "inception": "1954-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q675128",
+      "title": "Ferranti Mark 1",
+      "inception": "1951-01-01T00:00:00Z",
+      "description": "One of the world's first commercially available general-purpose digital computers",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q770597",
+      "title": "Colossus",
+      "inception": "1943-01-01T00:00:00Z",
+      "description": "Early British cryptanalysis computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1066933",
+      "title": "IBM 1401",
+      "inception": "1959-01-01T00:00:00Z",
+      "description": "variable wordlength decimal computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1531146",
+      "title": "RAD750",
+      "inception": "2001-01-01T00:00:00Z",
+      "description": "radiation-hardened computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3267708",
+      "title": "DASK",
+      "inception": "1955-01-01T00:00:00Z",
+      "description": "first computer in Denmark, 1957",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3267708",
+      "title": "DASK",
+      "inception": "1958-01-01T00:00:00Z",
+      "description": "first computer in Denmark, 1957",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3650499",
+      "title": "Calcolatrice Elettronica Pisana",
+      "inception": "1961-01-01T00:00:00Z",
+      "description": "early Italian vacuum tube computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q4142937",
+      "title": "homeoscope",
+      "inception": "1832-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q4384176",
+      "title": "BESK",
+      "inception": "1950-01-01T00:00:00Z",
+      "description": "Sweden's first electronic computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q4476620",
+      "title": "Q4476620",
+      "inception": "1955-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q4571076",
+      "title": "NUSSE",
+      "inception": "1955-01-01T00:00:00Z",
+      "description": "Norwegian electronic computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q5204888",
+      "title": "DF-224",
+      "inception": "1980-01-01T00:00:00Z",
+      "description": "radiation-hardened computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q5444230",
+      "title": "Ferguson Big Board",
+      "inception": "1980-01-01T00:00:00Z",
+      "description": "single-board computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q7391167",
+      "title": "SMIL",
+      "inception": "1956-01-01T00:00:00Z",
+      "description": "Swedish first-generation computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q9195218",
+      "title": "Cobra 1",
+      "inception": "1984-01-01T00:00:00Z",
+      "description": "8-bit home and industrial microcomputer with ZiLOG Z-80A processor designed for independent construction",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q23828029",
+      "title": "CETA",
+      "inception": "1972-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q23999854",
+      "title": "DACICC-200",
+      "inception": "1968-01-01T00:00:00Z",
+      "description": "Romanian early computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q104778319",
+      "title": "BeagleBone Black",
+      "inception": "2013-04-23T00:00:00Z",
+      "description": "Single-board minicomputer using Texas Instruments system on a chip",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q12253",
+      "title": "Watson",
+      "inception": "2004-01-01T00:00:00Z",
+      "description": "artificial intelligence computer system made by IBM",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q44070",
+      "title": "Titan",
+      "inception": "2012-01-01T00:00:00Z",
+      "description": "supercomputer at Oak Ridge National Laboratory",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q169399",
+      "title": "ENIAC",
+      "inception": "1945-01-01T00:00:00Z",
+      "description": "First electronic general-purpose computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q183012",
+      "title": "K computer",
+      "inception": "2011-01-01T00:00:00Z",
+      "description": "supercomputer in Kobe",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q222419",
+      "title": "Z3",
+      "inception": "1941-01-01T00:00:00Z",
+      "description": "first working programmable, fully automatic digital computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q230810",
+      "title": "Z1",
+      "inception": "1936-01-01T00:00:00Z",
+      "description": "motor driven mechanical computer built by Konrad Zuse in the 1930's",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q230811",
+      "title": "Z2",
+      "inception": "1940-01-01T00:00:00Z",
+      "description": "computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q323999",
+      "title": "Goodyear Massively Parallel Processor",
+      "inception": "1979-01-01T00:00:00Z",
+      "description": "supercomputer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q485257",
+      "title": "analytical engine",
+      "inception": "1833-01-01T00:00:00Z",
+      "description": "proposed mechanical general-purpose computer, designed by Charles Babbage",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q522906",
+      "title": "Atanasoff–Berry Computer",
+      "inception": "1942-01-01T00:00:00Z",
+      "description": "early electronic digital computing device",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q795989",
+      "title": "BINAC",
+      "inception": "1949-01-01T00:00:00Z",
+      "description": "early electronic computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q818756",
+      "title": "IBM Roadrunner",
+      "inception": "2008-01-01T00:00:00Z",
+      "description": "supercomputer built by IBM",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q863565",
+      "title": "Electronic Delay Storage Automatic Calculator",
+      "inception": "1949-05-06T00:00:00Z",
+      "description": "1940s-1950s British computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1150289",
+      "title": "System X",
+      "inception": "2003-01-01T00:00:00Z",
+      "description": "supercomputer assembled by Virginia Tech's Advanced Research Computing facility",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1277662",
+      "title": "Earth Simulator",
+      "inception": "2002-01-01T00:00:00Z",
+      "description": "highly parallel vector supercomputer system for running global climate models",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1524712",
+      "title": "Nebulae",
+      "inception": "2010-01-01T00:00:00Z",
+      "description": "supercomputer in China",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1537784",
+      "title": "IBM Sequoia",
+      "inception": "2011-01-01T00:00:00Z",
+      "description": "codename for an IBM supercomputer at Lawrence Livermore National Laboratory",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1654691",
+      "title": "bomba",
+      "inception": "1938-10-01T00:00:00Z",
+      "description": "codebreaking device created at Polish Cipher Bureau",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1854929",
+      "title": "ARRA II",
+      "inception": "1953-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3267708",
+      "title": "DASK",
+      "inception": "1955-01-01T00:00:00Z",
+      "description": "first computer in Denmark, 1957",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3267708",
+      "title": "DASK",
+      "inception": "1958-01-01T00:00:00Z",
+      "description": "first computer in Denmark, 1957",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3650499",
+      "title": "Calcolatrice Elettronica Pisana",
+      "inception": "1961-01-01T00:00:00Z",
+      "description": "early Italian vacuum tube computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q4571076",
+      "title": "NUSSE",
+      "inception": "1955-01-01T00:00:00Z",
+      "description": "Norwegian electronic computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q10854779",
+      "title": "PDA phone",
+      "inception": "2000-01-01T00:00:00Z",
+      "description": "Type of mobile computers",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q11198696",
+      "title": "F-11D",
+      "inception": "2012-08-15T00:00:00Z",
+      "description": "mobile computer by Fujitsu",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q12728190",
+      "title": "Felix C",
+      "inception": "1970-01-01T00:00:00Z",
+      "description": "Romanian early computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q97660898",
+      "title": "Q97660898",
+      "inception": "1960-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q15711096",
+      "title": "Sphero, Inc.",
+      "inception": "2010-01-01T00:00:00Z",
+      "description": "Toy robot manufacturer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q55527739",
+      "title": "Ubabot",
+      "inception": "2017-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q96743510",
+      "title": "AIRo",
+      "inception": "2018-01-01T00:00:00Z",
+      "description": "Pipeline Inspection Robot",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q303363",
+      "title": "Mengenlehreuhr",
+      "inception": "1975-01-01T00:00:00Z",
+      "description": "public clock in Berlin, Germany, that tells the time by means of illuminated, coloured fields",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q22570045",
+      "title": "Picture clock with Alster panorama",
+      "inception": "1830-01-01T00:00:00Z",
+      "description": "painting with clocks, musical and movements mechanism in Museum für Hamburgische Geschichte",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q76843738",
+      "title": "Ni-Tele Really Big Clock",
+      "inception": "2006-12-01T00:00:00Z",
+      "description": "large clock and sculpture in Tokyo, Japan",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q106483638",
+      "title": "Q106483638",
+      "inception": "1851-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q113698146",
+      "title": "Tokugawa Ieyasu's Clock",
+      "inception": "1573-01-01T00:00:00Z",
+      "description": "oldest surviving clock in Japan",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q131586626",
+      "title": "Q131586626",
+      "inception": "1900-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q136295579",
+      "title": "Fairmile Clock",
+      "inception": "1897-01-01T00:00:00Z",
+      "description": "clock (part of a grade II listed building) in Fairmile, Ottery St. Mary, Devon, England, UK",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q136295579",
+      "title": "Fairmile Clock",
+      "inception": "1897-01-01T00:00:00Z",
+      "description": "clock (part of a grade II listed building) in Fairmile, Ottery St. Mary, Devon, England, UK",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q136295579",
+      "title": "Fairmile Clock",
+      "inception": "1897-01-01T00:00:00Z",
+      "description": "clock (part of a grade II listed building) in Fairmile, Ottery St. Mary, Devon, England, UK",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q136827873",
+      "title": "Street clock",
+      "inception": "1963-01-01T00:00:00Z",
+      "description": "street clock designed by Gerrit Rietveld in Bergeijk, the Netherlands",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q138510201",
+      "title": "Q138510201",
+      "inception": "1986-01-01T00:00:00Z",
+      "description": "public clock with relief and bronze figurines in Rostock, Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q139738272",
+      "title": "Public Market Center sign",
+      "inception": "1928-01-01T00:00:00Z",
+      "description": "sign at Pike Place Market in Seattle, US",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q7547898",
+      "title": "Snogo Snow Plow (Estes Park, Colorado)",
+      "inception": "1932-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52483810",
+      "title": "Electric engine-MHS 1616",
+      "inception": "1900-01-01T00:00:00Z",
+      "description": "Industrial electric motor used until the 1930s to open the curtains of an amphitheatre of the Cantonal Hospital of Geneva",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52487870",
+      "title": "Demonstration electric engine-MHS 69",
+      "inception": "1875-01-01T00:00:00Z",
+      "description": "Scale model of the electric motor built by Gustave Froment in the second half of the 19th century.",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52488452",
+      "title": "Demonstration electric engine-MHS 367",
+      "inception": "1875-01-01T00:00:00Z",
+      "description": "Demonstration electric engine built circa 1875",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52490558",
+      "title": "Electrohydrolic machine-MHS 786",
+      "inception": "2000-01-01T00:00:00Z",
+      "description": "Demonstration model of a hydroelectric turbine made by Schultze & Leppert of Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q52556862",
+      "title": "Electric motor-MHS 566",
+      "inception": "1900-01-01T00:00:00Z",
+      "description": "Late 19th-century demonstrator of a workshop powered by an electric motor",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q111132943",
+      "title": "Sheave Tower",
+      "inception": "1876-01-01T00:00:00Z",
+      "description": "hydroelectric generating station in Cambridge, Ontario, Canada",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112087585",
+      "title": "Q112087585",
+      "inception": "2000-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q112105402",
+      "title": "Q112105402",
+      "inception": "1904-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q113335584",
+      "title": "Mercklein lathe - CnAM 114",
+      "inception": "1780-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q120487931",
+      "title": "Armengaud-Lemale gas turbine",
+      "inception": "1906-01-01T00:00:00Z",
+      "description": "Early experimental turbine engine built by the Société Anonyme des Turbomoteurs. Exibited during 1906 in Paris, France.",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q124049066",
+      "title": "Sulzer high pressure gas turbine",
+      "inception": "1949-01-01T00:00:00Z",
+      "description": "Sulzer high pressure gas turbine on dispaly at EPFL, Lausanne, Switzerland",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q12253",
+      "title": "Watson",
+      "inception": "2004-01-01T00:00:00Z",
+      "description": "artificial intelligence computer system made by IBM",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q44070",
+      "title": "Titan",
+      "inception": "2012-01-01T00:00:00Z",
+      "description": "supercomputer at Oak Ridge National Laboratory",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q126079",
+      "title": "NorthStar Horizon",
+      "inception": "1977-11-01T00:00:00Z",
+      "description": "early microcomputer from NorthStar Computers",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q136177",
+      "title": "water integrator",
+      "inception": "1936-01-01T00:00:00Z",
+      "description": "early analog computer based on hydraulics",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q183012",
+      "title": "K computer",
+      "inception": "2011-01-01T00:00:00Z",
+      "description": "supercomputer in Kobe",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q323999",
+      "title": "Goodyear Massively Parallel Processor",
+      "inception": "1979-01-01T00:00:00Z",
+      "description": "supercomputer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q479362",
+      "title": "JUGENE",
+      "inception": "2000-01-01T00:00:00Z",
+      "description": "former supercomputer in Germany",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q635527",
+      "title": "ASCI White",
+      "inception": "2001-01-01T00:00:00Z",
+      "description": "former supercomputer in the United States",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q694960",
+      "title": "UNIVAC LARC",
+      "inception": "1960-06-01T00:00:00Z",
+      "description": "Livermore Advanced Research Computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q818756",
+      "title": "IBM Roadrunner",
+      "inception": "2008-01-01T00:00:00Z",
+      "description": "supercomputer built by IBM",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1051810",
+      "title": "iWarp",
+      "inception": "1990-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1112414",
+      "title": "Columbia",
+      "inception": "2004-01-01T00:00:00Z",
+      "description": "supercomputer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2936463",
+      "title": "Canon X-07",
+      "inception": "1983-01-01T00:00:00Z",
+      "description": "early personal computer made by Canon",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3129265",
+      "title": "HECTOR MX",
+      "inception": "1985-01-01T00:00:00Z",
+      "description": "computing platform manufactured by Micronique",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q4812831",
+      "title": "Atari Coldfire Project",
+      "inception": "2012-05-01T00:00:00Z",
+      "description": "volunteer project that has created a modern Atari ST computer clone called the FireBee",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q6590551",
+      "title": "Sony SMC-777",
+      "inception": "1983-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q102349667",
+      "title": "Matchbox Educable Noughts and Crosses Engine",
+      "inception": "1961-01-01T00:00:00Z",
+      "description": "analog computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q107292890",
+      "title": "Ishiguro Storm Surge Computer",
+      "inception": "1960-01-01T00:00:00Z",
+      "description": "Analog computer for predicting tidal surges",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q124487474",
+      "title": "AQuRA",
+      "inception": "2022-09-01T00:00:00Z",
+      "description": "Analog quantum computer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q130242904",
+      "title": "Mac Studio (2023)",
+      "inception": "2023-06-05T00:00:00Z",
+      "description": "compact workstation computer from Apple",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q139825958",
+      "title": "EAI Pace 231R",
+      "inception": "1958-01-01T00:00:00Z",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1150289",
+      "title": "System X",
+      "inception": "2003-01-01T00:00:00Z",
+      "description": "supercomputer assembled by Virginia Tech's Advanced Research Computing facility",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1277662",
+      "title": "Earth Simulator",
+      "inception": "2002-01-01T00:00:00Z",
+      "description": "highly parallel vector supercomputer system for running global climate models",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1524712",
+      "title": "Nebulae",
+      "inception": "2010-01-01T00:00:00Z",
+      "description": "supercomputer in China",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q1537784",
+      "title": "IBM Sequoia",
+      "inception": "2011-01-01T00:00:00Z",
+      "description": "codename for an IBM supercomputer at Lawrence Livermore National Laboratory",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2030733",
+      "title": "SGI Origin 2000",
+      "inception": "1996-01-01T00:00:00Z",
+      "description": "series of mid-range to high-end MIPS-based server computers made by Silicon Graphics",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2130906",
+      "title": "Ranger",
+      "inception": "2008-01-01T00:00:00Z",
+      "description": "supercomputer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2136099",
+      "title": "Red Storm",
+      "inception": "2006-01-01T00:00:00Z",
+      "description": "supercomputer architecture designed for the US Department of Energy’s National Nuclear Security Administration Advanced Simulation and Computing Program",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2442043",
+      "title": "Pleiades",
+      "inception": "2011-01-01T00:00:00Z",
+      "description": "NASA supercomputer at Ames Research Center/NAS",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q2442043",
+      "title": "Pleiades",
+      "inception": "2016-01-01T00:00:00Z",
+      "description": "NASA supercomputer at Ames Research Center/NAS",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3459526",
+      "title": "SGI Onyx",
+      "inception": "1993-01-01T00:00:00Z",
+      "description": "graphics system manufactured by Silicon Graphics",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3699868",
+      "title": "Cydrome",
+      "inception": "1984-01-01T00:00:00Z",
+      "description": "American computer company",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3737306",
+      "title": "FROSTBURG",
+      "inception": "1991-01-01T00:00:00Z",
+      "description": "supercomputer",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    },
+    {
+      "wikidata": "http://www.wikidata.org/entity/Q3867049",
+      "title": "Multiflow",
+      "inception": "1984-01-01T00:00:00Z",
+      "description": "Computer manufacturer and seller",
+      "status": "inbox",
+      "note": "Add primary or authoritative source before promotion to content/events.json"
+    }
+  ]
+}
