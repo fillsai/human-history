@@ -18,39 +18,71 @@ export default defineTopic({
     "Explain why sharing loaves motivated the system.",
   ],
   lesson: md`
+> **In simple words.** Egyptian scribes wrote most fractions as sums of different fractions that each have 1 on top. For example, seven eighths is a half plus a quarter plus an eighth. There is a step-by-step method that always works for any fraction.
+
 ## Fractions as shares
 
-How do you share 7 loaves among 8 people? A modern answer is "$\tfrac78$ each". An Egyptian scribe thought in terms of **unit fractions**, those with numerator 1, and wrote each share as a sum of *different* unit fractions:
+How do you share 7 loaves among 8 people? Today we say each person gets $\tfrac78$ of a loaf. An Egyptian scribe thought in **unit fractions**, which are fractions with 1 on top, such as $\tfrac12$ or $\tfrac1{16}$.
+
+The scribe wrote each share as a sum of *different* unit fractions:
 
 $$\frac78 = \frac12 + \frac14 + \frac18.$$
 
-Cut four loaves in half, two in quarters, one in eighths: each person gets a half, a quarter and an eighth. The only exception the Egyptians used for non-unit fractions was $\tfrac23$ (and sometimes $\tfrac34$), which had special signs.
+Here is how it works. Cut four loaves in half, two loaves in quarters, and one loaf in eighths. Each person then gets a half, a quarter and an eighth.
 
-The **Rhind Mathematical Papyrus** (now in the British Museum) opens with a table of $\tfrac2n$ for every odd $n$ from 3 to 101, each expressed as a sum of distinct unit fractions, for example
+The Egyptians had special signs for $\tfrac23$ (and sometimes $\tfrac34$). Every other fraction was a sum of different unit fractions.
+
+The **Rhind Mathematical Papyrus** is now in the British Museum. It starts with a table that gives $\tfrac2n$ for every odd $n$ from 3 to 101. Here are three entries:
 
 $$\frac25 = \frac13 + \frac1{15}, \qquad \frac27 = \frac14 + \frac1{28}, \qquad \frac29 = \frac16 + \frac1{18}.$$
 
-Check the first: $\tfrac13 + \tfrac1{15} = \tfrac5{15} + \tfrac1{15} = \tfrac6{15} = \tfrac25$. ✔
+Check the first: $\tfrac13 + \tfrac1{15} = \tfrac5{15} + \tfrac1{15} = \tfrac6{15} = \tfrac25$.
 
 ## The Eye of Horus
 
-The parts of the Eye of Horus symbol stood for $\tfrac12, \tfrac14, \tfrac18, \tfrac1{16}, \tfrac1{32}, \tfrac1{64}$, used for measures of grain. They add to $\tfrac{63}{64}$, not 1; the missing $\tfrac1{64}$ was said to be supplied by Thoth. It is also a geometric series, a theme returning later.
+The parts of the Eye of Horus symbol stood for $\tfrac12, \tfrac14, \tfrac18, \tfrac1{16}, \tfrac1{32}$ and $\tfrac1{64}$. They were used to measure grain. Together they make $\tfrac{63}{64}$, not 1. The missing $\tfrac1{64}$ was said to be supplied by the god Thoth.
 
-## The greedy algorithm
+## The greedy method
 
-Is every positive fraction a sum of distinct unit fractions? Yes, and a simple procedure shows it. In 1202 Fibonacci described it (and Sylvester rediscovered it in 1880):
+Can every fraction be written as a sum of different unit fractions? Yes. A simple method called the **greedy method** always works. Fibonacci described it in 1202, and Sylvester found it again in 1880.
 
-1. Given $\tfrac ab$, take the largest unit fraction not exceeding it, $\tfrac1c$ with $c = \lceil b/a \rceil$.
-2. Subtract: $\tfrac ab - \tfrac1c$ is a fraction with a smaller numerator.
-3. Repeat until the remainder is a unit fraction.
+1. Take the biggest unit fraction that is not larger than your fraction.
+2. Subtract it. The leftover is a smaller fraction.
+3. Repeat until the leftover is itself a unit fraction.
 
-Example for $\tfrac4{13}$: $\lceil 13/4\rceil = 4$, remainder $\tfrac4{13}-\tfrac14 = \tfrac3{52}$. Next $\lceil 52/3 \rceil = 18$, remainder $\tfrac3{52}-\tfrac1{18} = \tfrac{2}{936} = \tfrac1{468}$. So
+Try it on $\tfrac4{13}$. The biggest unit fraction that fits is $\tfrac14$, because $\tfrac13$ is too big. The leftover is $\tfrac4{13} - \tfrac14 = \tfrac{16}{52} - \tfrac{13}{52} = \tfrac3{52}$.
+
+Next the biggest unit fraction that fits into $\tfrac3{52}$ is $\tfrac1{18}$. The leftover is $\tfrac3{52} - \tfrac1{18} = \tfrac{54}{936} - \tfrac{52}{936} = \tfrac2{936} = \tfrac1{468}$. That is a unit fraction, so we stop:
 
 $$\frac4{13} = \frac14 + \frac1{18} + \frac1{468}.$$
 
-The numerator strictly decreases each step, so the process terminates. The result is not always the *nicest* decomposition: for $\tfrac5{121}$ the greedy algorithm ends with a denominator of 25 digits, so finding short representations is still an active research area. A famous open question, the Erdős–Straus conjecture, asks whether $\tfrac4n$ is always a sum of three unit fractions.
+The method always stops because the top number of the leftover gets smaller at every step. The result is not always the nicest answer. The scribes often picked tidier splits by hand.
 
-> **Try it.** Show that $\tfrac56 = \tfrac12 + \tfrac13$.
+> **Try it.** Show that $\tfrac56 = \tfrac12 + \tfrac13$. Hint: use the common bottom number 6.
+
+:::detailed
+### Writing the greedy step with symbols
+
+Start with $\tfrac ab$. Let $c$ be the smallest whole number with $\tfrac1c \le \tfrac ab$. This is $c = \lceil b/a \rceil$, which means $b/a$ rounded up. The leftover is
+
+$$\frac ab - \frac1c = \frac{ac - b}{bc}.$$
+
+Since $c < b/a + 1$, we get $ac - b < a$. So the new top number is smaller than $a$, and the process must finish.
+
+### Short answers are hard to find
+
+Greedy can give huge numbers. For $\tfrac5{121}$ the last bottom number has 25 digits. Finding short or neat representations is still a topic of research. A famous open question is the Erdős–Straus conjecture. It asks whether $\tfrac4n$ is always a sum of three unit fractions, for every whole number $n$ of at least 2.
+
+### The Eye of Horus is a geometric series
+
+The Eye pieces each halve the one before. Their sum is $1 - \tfrac1{64} = \tfrac{63}{64}$. Adding more pieces in the same pattern would get as close to 1 as you like, but never reach it.
+:::
+
+## Quick check
+
+1. What is $\tfrac12 + \tfrac16$? ||| $\tfrac36 + \tfrac16 = \tfrac46 = \tfrac23$.
+2. Is $\tfrac13 + \tfrac13$ a valid Egyptian way to write $\tfrac23$ as a sum of unit fractions? ||| No. A sum of this kind may not repeat a unit fraction.
+3. What is the first greedy step for $\tfrac37$? ||| $\tfrac13$ is the biggest unit fraction that fits, since $\tfrac13 < \tfrac37$ but $\tfrac12 > \tfrac37$.
 `,
   problems: [
     {
@@ -114,8 +146,8 @@ The numerator strictly decreases each step, so the process terminates. The resul
     pitfalls: ["Repeating a unit fraction is not allowed.", "Always check by summing back to the original fraction."],
   },
   glossary: [
-    { term: "fraction", definition: "A number written as a part of a whole.", etymology: "Latin fractio, 'a breaking', from frangere, 'to break'." },
-    { term: "numerator", definition: "The top number of a fraction; it counts the parts.", etymology: "Latin numerator, 'one who counts'." },
-    { term: "denominator", definition: "The bottom number; it names the size of the parts.", etymology: "Latin denominare, 'to name'." },
+    { term: "fraction", plain: "A number that tells you how many equal parts of a whole you have.", definition: "A number written as a part of a whole.", etymology: "Latin fractio, 'a breaking', from frangere, 'to break'." },
+    { term: "numerator", plain: "The top number of a fraction, which counts how many parts you have.", definition: "The top number of a fraction; it counts the parts.", etymology: "Latin numerator, 'one who counts'." },
+    { term: "denominator", plain: "The bottom number of a fraction, which tells the size of each part.", definition: "The bottom number; it names the size of the parts.", etymology: "Latin denominare, 'to name'." },
   ],
 });

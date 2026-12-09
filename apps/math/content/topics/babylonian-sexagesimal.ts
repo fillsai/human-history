@@ -18,37 +18,65 @@ export default defineTopic({
     "Describe the Babylonian approximation of the square root of 2.",
   ],
   lesson: md`
+> **In simple words.** The Babylonians wrote numbers in groups of sixty, not ten. We still use their idea for minutes, seconds and the 360 degrees of a circle. A clay tablet shows they could find the square root of 2 very accurately.
+
 ## A number system for scribes
 
-Around 2000 BCE, scribes in Mesopotamia wrote numbers by pressing a reed stylus into wet clay. Two wedge shapes, a vertical one for 1 and a corner one for 10, were enough to form every digit from 1 to 59. Larger numbers used **place value in base 60**: each place is worth sixty times the place to its right.
+Around 2000 BCE, scribes in Mesopotamia pressed a reed pen into wet clay to write numbers. Two wedge shapes were enough: a tall one for 1 and a corner one for 10. With them they wrote every digit from 1 to 59.
 
-In modern notation, with commas between places and a semicolon for the "point":
+Bigger numbers used place value in **base 60**. Each place is worth sixty times the place to its right. This system is called **sexagesimal**, from the Latin word for sixtieth.
 
-$$1;24,51,10 = 1 + \frac{24}{60} + \frac{51}{60^2} + \frac{10}{60^3}.$$
+Today we write these numbers with commas between places and a semicolon where the "point" goes. For example, $2,15$ means $2 \cdot 60 + 15 = 135$. And $1;30$ means $1 + 30/60 = 1.5$.
 
-The earliest tablets give no sign for an empty place; the reader judged from context. A true placeholder sign appeared only much later (after about 300 BCE).
+The earliest tablets had no sign for an empty place, so a reader had to judge from context. A true placeholder sign came much later, after about 300 BCE.
 
 ## Why 60?
 
-Sixty has twelve divisors: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60. That makes thirds, quarters, fifths and sixths of 60 whole numbers. A fraction terminates in base 60 exactly when its denominator has no prime factors other than 2, 3 and 5. So $1/8 = 7;30$ since $7/60 + 30/60^2 = 1/8$, and $1/9 = 6;40$, but $1/7$ never terminates, which is why Babylonian tables of reciprocals simply skip 7, 11, 13 and so on.
+Sixty can be divided evenly by twelve different numbers: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 and 60. That makes halves, thirds, quarters, fifths and sixths of 60 all whole numbers. Fractions are easy to write.
 
-We inherited base 60 for time and angle: 60 seconds, 60 minutes, 360 degrees. Hours still divide neatly into halves, thirds, quarters and fifths.
+For example, $1/8 = 7;30$, because $7/60 + 30/3600 = 1/8$. Also $1/9 = 6;40$. But $1/7$ never ends in base 60, which is why Babylonian tables of reciprocals skip 7, 11 and 13. A **reciprocal** of a number is the number that multiplies with it to give 1.
+
+We inherited base 60 for time and angles: 60 seconds, 60 minutes, and 360 degrees in a circle. An hour still splits neatly into halves, thirds, quarters and fifths.
 
 ## The tablet YBC 7289
 
-A small round clay tablet in the Yale Babylonian Collection shows a square with its diagonals, labelled with the sexagesimal numbers $1;24,51,10$ and $30$ and the product $42;25,35$. Converting:
+A small round clay tablet in the Yale Babylonian Collection shows a square with its two diagonals. Three numbers are written on it: $1;24,51,10$, then $30$, then $42;25,35$.
 
-$$1;24,51,10 = 1.41421296\ldots,$$
+In decimal, the first number is
 
-within about a millionth of $\sqrt{2} = 1.41421356\ldots$. The scribe also knew that the diagonal of a square is $\sqrt{2}$ times its side: for side 30 the diagonal is $30 \times 1;24,51,10 = 42;25,35$.
+$$1;24,51,10 = 1 + \frac{24}{60} + \frac{51}{3600} + \frac{10}{216000} = 1.41421296\ldots$$
 
-How did they get such a good value? A widely proposed method is **successive averaging**: if $x$ is too small then $2/x$ is too large, so use the average $\tfrac12(x + 2/x)$. Starting from $x=1$ gives $1.5$, then $1.41667$, then $1.414216$, converging quickly.
+The **square root** of 2, written $\sqrt{2}$, is the number that gives 2 when multiplied by itself. Its true value is $1.41421356\ldots$, so the scribe was off by less than one part in a million.
+
+The tablet also shows that the diagonal of a square is $\sqrt{2}$ times its side. For a side of 30, the diagonal is $30 \times 1;24,51,10 = 42;25,35$.
 
 ## Doing arithmetic
 
-Scribes multiplied with tables for each number from 1 to 59 and divided by multiplying with the **reciprocal**, such as "divide by 8" becomes "multiply by $7;30$". The same trick, dividing by turning division into multiplication, is how computers divide today.
+Scribes used tables that listed the multiples of each number from 1 to 59. To divide, they multiplied by the reciprocal. So "divide by 8" became "multiply by $7;30$". Computers still turn division into multiplication this way.
 
-> **Try it.** Write 3 hours 45 minutes as a sexagesimal number of hours: $3;45$. As a decimal this is $3 + 45/60 = 3.75$.
+> **Try it.** Write 3 hours 45 minutes as a sexagesimal number of hours: $3;45$. In decimal this is $3 + 45/60 = 3.75$.
+
+:::detailed
+### Exactly which fractions end
+
+A fraction $1/n$ ends in base 60 exactly when $n$ has no prime factors other than 2, 3 and 5. (A prime factor is a prime number that divides $n$.) These are exactly the prime factors of 60. So $8 = 2^3$, $9 = 3^2$ and $10 = 2 \cdot 5$ all work, while 7 does not.
+
+### How they may have found the square root of 2
+
+Historians do not know the scribes' method for sure. One widely proposed method is successive averaging. If $x$ is too small, then $2/x$ is too big, so the average $\tfrac12(x + 2/x)$ is closer.
+
+Starting with $x = 1$ gives 1.5. Next is about 1.41667, and then about 1.414216. Each step roughly doubles the number of correct digits.
+
+The general step for the square root of $N$ is
+
+$$x_{k+1} = \tfrac12\left(x_k + \frac{N}{x_k}\right).$$
+:::
+
+## Quick check
+
+1. What is $2;30$ in decimal? ||| $2 + 30/60 = 2.5$.
+2. What is $1/5$ in base 60? ||| $1/5 = 12/60$, so it is $0;12$.
+3. What is the decimal value of $3,10$? ||| $3 \cdot 60 + 10 = 190$.
 `,
   problems: [
     {
@@ -113,8 +141,8 @@ Scribes multiplied with tables for each number from 1 to 59 and divided by multi
     pitfalls: ["Early Babylonian numerals had no zero sign; magnitude came from context.", "Don't confuse the semicolon (sexagesimal point) with the comma between places."],
   },
   glossary: [
-    { term: "sexagesimal", definition: "Based on sixty.", etymology: "Latin sexagesimus, 'sixtieth'." },
-    { term: "minute", definition: "A sixtieth of an hour or degree.", etymology: "Latin pars minuta prima, 'first small part'; the second division was pars minuta secunda, giving 'second'.", origin: "Greek astronomers used Babylonian sixtieths; Ptolemy's Almagest (c. 150 CE)." },
-    { term: "reciprocal", definition: "The number that multiplies with a given number to give 1.", etymology: "Latin reciprocus, 'returning the same way'." },
+    { term: "sexagesimal", plain: "A way of writing numbers in groups of sixty.", definition: "Based on sixty.", etymology: "Latin sexagesimus, 'sixtieth'." },
+    { term: "minute", plain: "A small part of an hour or a degree, equal to one sixtieth.", definition: "A sixtieth of an hour or degree.", etymology: "Latin pars minuta prima, 'first small part'; the second division was pars minuta secunda, giving 'second'.", origin: "Greek astronomers used Babylonian sixtieths; Ptolemy's Almagest (c. 150 CE)." },
+    { term: "reciprocal", plain: "The number you multiply by to turn a given number into 1.", definition: "The number that multiplies with a given number to give 1.", etymology: "Latin reciprocus, 'returning the same way'." },
   ],
 });

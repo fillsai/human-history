@@ -25,6 +25,8 @@ export interface ProgressState {
     last?: { id: string; at: number };
     /** Branches (strands) the reader collapsed on the map. */
     collapsed?: string[];
+    /** Lesson reading mode: "simple" (default) hides the detailed blocks. */
+    detail?: "simple" | "detailed";
   };
   /** problemId -> aggregate attempts. */
   attempts: Record<string, Attempt>;
@@ -120,6 +122,10 @@ export const progress = {
   setMode(mode: "follow" | "explore" | "branch"): void {
     load();
     commit({ ...state, prefs: { ...state.prefs, mode } });
+  },
+  setDetail(detail: "simple" | "detailed"): void {
+    load();
+    commit({ ...state, prefs: { ...state.prefs, detail } });
   },
   setCollapsed(collapsed: string[]): void {
     load();

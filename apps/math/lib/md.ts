@@ -3,7 +3,8 @@ import katex from "katex";
 /**
  * Tiny, dependency-free markdown + KaTeX renderer for lesson content.
  * Supports: ## / ### headings, paragraphs, - lists, 1. lists, > quotes (with **Label.** callouts),
- * pipe tables, $inline$ and $$display$$ math, **bold**, *italic*, [text](url), and raw <svg>/<figure> blocks.
+ * pipe tables, ":::detailed ... :::" blocks (hidden in Simple mode), "question ||| answer" quick-check items,
+ * a "> **In simple words.**" summary box, $inline$ and $$display$$ math, **bold**, *italic*, [text](url), and raw <svg>/<figure> blocks.
  * Content is authored in this repo (trusted), so raw SVG blocks are passed through unchanged.
  */
 
@@ -59,7 +60,7 @@ export function renderMd(src: string): string {
   let i = 0;
   const isBlank = (l: string) => l.trim() === "";
   const isSpecial = (l: string) =>
-    /^(#{2,3} |- |\d+\. |> |\|)/.test(l) || l.startsWith("$$") || l.startsWith("<svg") || l.startsWith("<figure");
+    /^(#{2,3} |- |\d+\. |> |\||:::)/.test(l) || l.startsWith("$$") || l.startsWith("<svg") || l.startsWith("<figure");
 
   while (i < lines.length) {
     const line = lines[i];
@@ -110,10 +111,19 @@ export function renderMd(src: string): string {
       out.push(renderTable(rows));
       continue;
     }
+    if (line.trim() === ":::detailed") {
+      const buf: string[] = [];
+      i++;
+      while (i < lines.length && lines[i].trim() !== ":::") buf.push(lines[i++]);
+      i++;
+      out.push(`<div class="detailed-only" data-detailed="true">${renderMd(buf.join("\n"))}</div>`);
+      continue;
+    }
     if (line.startsWith("> ")) {
       const buf: string[] = [];
       while (i < lines.length && lines[i].startsWith("> ")) buf.push(lines[i++].slice(2));
-      out.push(`<blockquote>${renderMd(buf.join("\n"))}</blockquote>`);
+      const simple = /^\*\*In simple words\.?\*\*/.test(buf[0] ?? "");
+      out.push(`<blockquote${simple ? ' class="simple-box" data-simple-box="true"' : ""}>${renderMd(buf.join("\n"))}</blockquote>`);
       continue;
     }
     if (/^- /.test(line)) {
@@ -125,7 +135,13 @@ export function renderMd(src: string): string {
     if (/^\d+\. /.test(line)) {
       const items: string[] = [];
       while (i < lines.length && /^\d+\. /.test(lines[i])) items.push(lines[i++].replace(/^\d+\. /, ""));
-      out.push(`<ol>${items.map((t) => `<li>${renderInline(t)}</li>`).join("")}</ol>`);
+      // "question ||| answer" items become a question with a reveal-able answer (Quick check).
+      const li = (t: string) => {
+        const [q, ...rest] = t.split(" ||| ");
+        if (rest.length === 0) return `<li>${renderInline(t)}</li>`;
+        return `<li>${renderInline(q)}<details class="check-answer"><summary>Show answer</summary><p>${renderInline(rest.join(" ||| "))}</p></details></li>`;
+      };
+      out.push(`<ol>${items.map(li).join("")}</ol>`);
       continue;
     }
     const para: string[] = [];

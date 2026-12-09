@@ -7,6 +7,8 @@ import { headingsOf, renderInline, renderMd } from "@/lib/md";
 import { toMeta } from "@/lib/meta";
 import { CompleteButton, PrereqList, VisitTracker } from "@/components/TopicClient";
 import { SheetView } from "@/components/SheetView";
+import { Explainer } from "@/components/Explainer";
+import { LessonView } from "@/components/LessonView";
 import { PracticeSet } from "@/components/PracticeSet";
 import { AvailabilityBadge } from "@/components/LibraryClient";
 import { LEVEL_LABEL } from "@/content/library-map";
@@ -75,6 +77,9 @@ export default async function TopicPage({ params }: Props) {
 
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_280px]">
         <div className="min-w-0">
+          <div className="mb-8">
+            <Explainer explain={topic.explain} unlocks={topic.explain.whatItUnlocks.map((u) => ({ id: u, title: TOPIC_BY_ID[u].title }))} />
+          </div>
           {available ? (
             <>
               {topic.objectives.length > 0 && (
@@ -88,7 +93,7 @@ export default async function TopicPage({ params }: Props) {
                 </section>
               )}
 
-              <div className="prose-math" data-testid="lesson" dangerouslySetInnerHTML={{ __html: renderMd(topic.lesson!) }} />
+              <LessonView html={renderMd(topic.lesson!)} />
 
               <section id="practice" aria-labelledby="practice-h" className="mt-14">
                 <h2 id="practice-h" className="font-display text-3xl font-bold">
@@ -125,7 +130,8 @@ export default async function TopicPage({ params }: Props) {
                     {topic.glossary.map((g) => (
                       <div key={g.term} className="card p-4">
                         <dt className="font-display text-lg font-semibold">{g.term}</dt>
-                        <dd className="mt-1 text-dim">{g.definition}</dd>
+                        {g.plain && <dd className="mt-1 text-chalk">{g.plain}</dd>}
+                        <dd className={`mt-1 ${g.plain ? "text-sm text-faint" : "text-dim"}`}>{g.definition}</dd>
                         {g.etymology && <dd className="mt-2 font-mono text-[0.72rem] text-faint">Etymology: {g.etymology}</dd>}
                         {g.origin && <dd className="mt-1 font-mono text-[0.72rem] text-faint">Origin: {g.origin}</dd>}
                       </div>
@@ -137,11 +143,11 @@ export default async function TopicPage({ params }: Props) {
           ) : (
             <section className="card-dashed p-6" aria-labelledby="planned-h" data-testid="planned">
               <h2 id="planned-h" className="font-display text-2xl font-semibold">
-                This lesson is on the map but not written yet
+                The full lesson is not written yet
               </h2>
               <p className="mt-2 max-w-2xl text-dim">
-                {topic.title} sits here, in the {era.name} era ({formatYear(era.start)} to {formatYear(era.end)}), because it needs the topics on the right and opens
-                the doors below. The lesson, practice problems and cheat sheet will arrive in a later release.
+                The plain-words explanation above is ready. {topic.title} sits here, in the {era.name} era ({formatYear(era.start)} to {formatYear(era.end)}), because
+                it needs the topics on the right and opens the doors below. The full lesson, practice problems and cheat sheet will arrive in a later release.
               </p>
               <p className="mt-3 max-w-2xl text-dim">{era.blurb}</p>
             </section>

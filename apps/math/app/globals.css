@@ -515,3 +515,65 @@ body {
     display: none !important;
   }
 }
+
+/* ---------- Plain-language layer ---------- */
+.detailed-only {
+  margin: 1.4rem 0;
+  padding: 0.9rem 1.1rem 0.4rem;
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  background: rgba(15, 28, 60, 0.55);
+}
+.detailed-only::before {
+  content: "Detailed";
+  display: block;
+  margin-bottom: 0.3rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+[data-mode="simple"] .detailed-only {
+  display: none;
+}
+.prose-math blockquote.simple-box {
+  margin: 0 0 1.6rem;
+  padding: 1rem 1.2rem;
+  border: 2px solid var(--amber);
+  border-radius: 10px;
+  background: rgba(255, 200, 87, 0.09);
+  font-size: 1.08rem;
+}
+.check-answer {
+  margin-top: 0.4rem;
+}
+.check-answer summary {
+  cursor: pointer;
+  color: var(--cyan);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+}
+.check-answer p {
+  margin: 0.35rem 0 0.2rem;
+  color: var(--chalk-dim);
+}
+.explainer {
+  border: 2px solid var(--amber);
+  border-radius: 12px;
+  background: rgba(255, 200, 87, 0.07);
+  padding: 1.1rem 1.25rem;
+}
+.explainer h3 {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 0.2rem;
+}
+@media print {
+  [data-mode="simple"] .detailed-only {
+    display: block;
+  }
+}

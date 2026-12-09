@@ -6,6 +6,7 @@ import { DIFFICULTY_LABEL, ERA_BY_KEY, STRAND_BY_KEY, formatYear } from "@/conte
 import type { TopicMeta } from "@/lib/meta";
 import { topicState, type TopicState } from "@/lib/chain";
 import { MAP_SCALE } from "@/lib/timescale";
+import { useExplainIndex } from "@/lib/explain-client";
 
 const STATE_TEXT: Record<TopicState, string> = {
   done: "Completed",
@@ -81,6 +82,7 @@ export function FocusPanel({ topic, byId, dependents, completed, chain, onPick, 
   const unlocks = (dependents[topic.id] ?? []).map((d) => byId[d]).filter(Boolean);
   const state = topicState(topic, completed);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const explain = useExplainIndex()?.[topic.id];
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -119,7 +121,35 @@ export function FocusPanel({ topic, byId, dependents, completed, chain, onPick, 
       </p>
       <MiniTimeBar year={topic.year} />
 
-      <p className="mt-3 text-[0.98rem] leading-relaxed text-dim">{topic.summary}</p>
+      {explain ? (
+        <div className="mt-3" data-testid="focus-explain">
+          <p className="label">In simple words</p>
+          <p className="mt-1 text-[0.98rem] leading-relaxed text-chalk" data-testid="focus-simple">
+            {explain.inSimpleWords}
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-dim">
+            <span className="text-cyan">Like this: </span>
+            {explain.analogy}
+          </p>
+          <details className="mt-2 text-sm text-dim">
+            <summary className="cursor-pointer font-mono text-xs text-cyan">Why it mattered, a common slip, try it</summary>
+            <p className="mt-2">
+              <span className="text-amber">Why it mattered: </span>
+              {explain.whyItMattered}
+            </p>
+            <p className="mt-2">
+              <span className="text-amber">Easy to get wrong: </span>
+              {explain.commonConfusion}
+            </p>
+            <p className="mt-2">
+              <span className="text-amber">Try it: </span>
+              {explain.tryIt}
+            </p>
+          </details>
+        </div>
+      ) : (
+        <p className="mt-3 text-[0.98rem] leading-relaxed text-dim">{topic.summary}</p>
+      )}
       <p className="mt-2 font-mono text-[0.7rem] leading-snug text-faint">
         {topic.origin} · {DIFFICULTY_LABEL[topic.difficulty]}
       </p>

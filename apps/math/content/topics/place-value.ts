@@ -18,44 +18,85 @@ export default defineTopic({
     "Explain why a placeholder (zero) is essential to positional notation.",
   ],
   lesson: md`
+> **In simple words.** In a number like 4,709, where a digit sits tells you how much it is worth. The 7 means 700 because of its place. This one idea lets us write any number with just a few symbols.
+
 ## Symbols for groups versus position
 
-Roman numerals use new symbols for bigger groups: I, V, X, L, C, D, M. The value of a symbol is fixed wherever it sits (apart from subtractive pairs such as IV). Adding in Roman numerals is awkward and multiplying is worse.
+Roman numerals use a new symbol for each bigger group: I, V, X, L, C, D, M. A symbol keeps about the same value wherever it sits. Adding with them is awkward, and multiplying is worse.
 
-**Positional notation** does something cleverer: it reuses the same few digits, and the *place* of a digit says which group size it counts. In 4,709 the digit 7 sits in the hundreds place, so it means 700, not 7.
+**Positional notation** is cleverer. It reuses the same few digits, and the *place* of a digit says which group size it counts. In 4,709 the 7 is in the hundreds place, so it means 700.
 
-$$4709 = 4\cdot 10^3 + 7 \cdot 10^2 + 0\cdot 10^1 + 9 \cdot 10^0.$$
+$$4709 = 4\cdot 1000 + 7 \cdot 100 + 0\cdot 10 + 9 \cdot 1.$$
 
-This is the **expanded form**. Each step left multiplies the value by the **base** (here 10).
+This is the **expanded form** of the number. Each step to the left makes a place ten times bigger. The number ten here is called the **base**.
 
-## The role of zero as a placeholder
+## Zero holds an empty place
 
-Compare 205 and 25. Without a mark for "no tens", they would look alike. Early Babylonian scribes left a gap; later a wedge-pair placeholder was used. Indian mathematicians turned the placeholder into a number with its own arithmetic (see *Zero and Negative Numbers*). A positional system needs something to hold an empty place.
+Compare 205 and 25. If you had no mark for "no tens", the two would look almost the same. Early Babylonian scribes just left a gap. Later scribes used a small wedge sign as a placeholder.
+
+Mathematicians in India later turned the placeholder into a true number, zero, with its own rules. A positional system always needs something to hold an empty place.
 
 ## Any base works
 
-Base $b$ uses digits $0,\dots,b-1$. A three-digit numeral $\overline{xyz}_b$ has value $x b^2 + y b + z$.
+A base can be any counting number bigger than 1. In base $b$ you use the digits from 0 up to $b - 1$. A three-digit number with digits $x$, $y$, $z$ is worth $x \cdot b^2 + y \cdot b + z$.
+
+Here $b^2$ means $b \times b$. Each place is the next one up in this pattern: 1, $b$, $b \times b$, and so on.
 
 | Base | Name | Digits | Example |
 |---|---|---|---|
-| 10 | decimal | 0-9 | 4709 |
+| 10 | decimal | 0 to 9 | 4709 |
 | 2 | binary | 0, 1 | $1011_2 = 8+2+1 = 11$ |
-| 60 | sexagesimal | 0-59 | Babylonian (next topic) |
-| 20 | vigesimal | 0-19 | Maya |
+| 60 | sexagesimal | 0 to 59 | Babylonian (next lesson) |
+| 20 | vigesimal | 0 to 19 | Maya |
 
-### Converting binary to decimal
+The small $2$ in $1011_2$ tells you the base.
 
-Write the powers of two under the bits and add the ones: $110101_2 = 32 + 16 + 4 + 1 = 53$.
+### Binary to decimal
 
-### Converting decimal to binary
+In binary the places are worth 1, 2, 4, 8, 16, 32 and so on, going left. Write these under the digits and add the ones that sit under a 1.
 
-Repeatedly divide by 2 and read the remainders from last to first. For 13: $13 = 2\cdot 6+1$, $6 = 2 \cdot 3 + 0$, $3 = 2\cdot 1 + 1$, $1 = 2 \cdot 0 + 1$, so $13 = 1101_2$.
+For $110101_2$ the places are 32, 16, 8, 4, 2, 1. The 1s sit under 32, 16, 4 and 1, so the value is $32 + 16 + 4 + 1 = 53$.
+
+### Decimal to binary
+
+Divide by 2 again and again, and write down each remainder. Then read the remainders from last to first. For 13:
+
+- $13 = 2 \cdot 6 + 1$
+- $6 = 2 \cdot 3 + 0$
+- $3 = 2 \cdot 1 + 1$
+- $1 = 2 \cdot 0 + 1$
+
+Reading from the bottom up gives $13 = 1101_2$. Check: $8 + 4 + 0 + 1 = 13$.
 
 ## Why it changed everything
 
-With positional notation, addition and multiplication reduce to small digit tables plus carrying, the algorithms taught to children today. Computers use base 2 because a two-state switch is the easiest thing to build reliably.
+With place value, adding and multiplying shrink to small digit tables plus carrying. These are the methods children still learn today. Computers use base 2 because a switch with two states is the easiest thing to build reliably.
 
-> **Try it.** Which is bigger: $1000_2$ or $999_{10}$? Convert and find out. (Answer: $1000_2 = 8$.)
+> **Try it.** Which is bigger, $1000_2$ or the decimal number 7? Convert and see. Since $1000_2 = 8$, the binary number wins.
+
+:::detailed
+### The general formula
+
+For a number with digits $d_k, \dots, d_1, d_0$ in base $b$, the value is
+
+$$d_k b^k + \dots + d_1 b + d_0.$$
+
+Every positive whole number has exactly one such form in a given base, as long as each digit is less than $b$ and the leading digit is not zero. That is why converting between bases is always possible and never ambiguous.
+
+### Why repeated division works
+
+When you divide a number by $b$, the remainder is the last digit, because everything else in the formula is a multiple of $b$. The quotient is what is left after dropping that digit. Repeating the step peels off one digit at a time, starting from the right. This is why you read the remainders from last to first.
+
+### A note on history
+
+Positional notation appears in Mesopotamia around 2000 BCE. The decimal form with a true zero matured in India. Leibniz described binary arithmetic in 1703.
+:::
+
+## Quick check
+
+1. In the number 3,052, what is the value of the digit 5? ||| The 5 is in the tens place, so it is worth $5 \times 10 = 50$.
+2. What is $1101_2$ in ordinary decimal? ||| $8 + 4 + 0 + 1 = 13$.
+3. Write $3 \cdot 100 + 8$ as one number. ||| There are no tens, so a 0 holds that place. The number is 308.
 `,
   problems: [
     {
@@ -124,8 +165,8 @@ With positional notation, addition and multiplication reduce to small digit tabl
     pitfalls: ["Digits in base $b$ must be less than $b$.", "Read remainders from last to first when converting."],
   },
   glossary: [
-    { term: "decimal", definition: "Based on ten.", etymology: "Latin decimus, 'tenth'." },
-    { term: "base (radix)", definition: "The number of distinct digits in a positional system, and the factor between neighbouring places.", etymology: "'Radix' is Latin for 'root'." },
-    { term: "binary", definition: "Base two.", etymology: "Latin binarius, 'consisting of two'.", origin: "Leibniz described binary arithmetic in 1703." },
+    { term: "decimal", plain: "A way of counting and writing numbers in groups of ten.", definition: "Based on ten.", etymology: "Latin decimus, 'tenth'." },
+    { term: "base (radix)", plain: "The size of the group a number system counts in, such as ten.", definition: "The number of distinct digits in a positional system, and the factor between neighbouring places.", etymology: "'Radix' is Latin for 'root'." },
+    { term: "binary", plain: "A number system that uses only the digits 0 and 1.", definition: "Base two.", etymology: "Latin binarius, 'consisting of two'.", origin: "Leibniz described binary arithmetic in 1703." },
   ],
 });

@@ -109,8 +109,33 @@ export const glossarySchema = z.object({
   etymology: z.string().optional(),
   /** Who coined or first used it, and when. */
   origin: z.string().optional(),
+  /** One-line definition in everyday words (shown first; `definition` is the precise version). */
+  plain: z.string().min(5).optional(),
 });
 export type GlossaryTerm = z.infer<typeof glossarySchema>;
+
+// ---------- plain-language layer ----------
+/**
+ * The plain-words explainer every topic must have (Sprint C). Written for a curious 12-year-old:
+ * short sentences, no jargon without a gloss. Checked by tests/plain.test.ts.
+ */
+export const explainSchema = z.object({
+  /** 3-5 short sentences: what this is, in everyday words. */
+  inSimpleWords: z.string().min(120),
+  /** One everyday comparison. */
+  analogy: z.string().min(30),
+  /** The real problem people were trying to solve. */
+  whyItMattered: z.string().min(30),
+  /** Ids of ideas that directly build on this one (a subset of the topics that list it as a prerequisite). */
+  whatItUnlocks: z.array(idSchema).max(5).default([]),
+  /** One typical misunderstanding, and the fix. */
+  commonConfusion: z.string().min(30),
+  /** A 30-second mental exercise. */
+  tryIt: z.string().min(30),
+});
+export type Explain = z.infer<typeof explainSchema>;
+/** Shape of a content/explain/<era>.ts file: topic id -> explainer. */
+export type ExplainMap = Record<string, z.input<typeof explainSchema>>;
 
 // ---------- topics ----------
 export const topicBase = z.object({
@@ -132,6 +157,8 @@ export const topicBase = z.object({
 export const topicSchema = topicBase
   .extend({
     status: z.enum(["available", "planned"]),
+    /** Required for every topic, stub or full. */
+    explain: explainSchema,
     lesson: z.string().optional(),
     objectives: z.array(z.string()).default([]),
     minutes: z.number().int().positive().optional(),
@@ -156,4 +183,4 @@ export type Topic = z.infer<typeof topicSchema>;
 export type TopicStub = z.infer<typeof topicBase>;
 
 /** Authoring shape for a full topic file (status is implied "available"). */
-export type TopicInput = Omit<z.input<typeof topicSchema>, "status">;
+export type TopicInput = Omit<z.input<typeof topicSchema>, "status" | "explain">;

@@ -18,35 +18,78 @@ export default defineTopic({
     "Prove that there are infinitely many primes.",
   ],
   lesson: md`
-## Atoms of arithmetic
+> **In simple words.** A prime number is a number bigger than 1 that only divides evenly by 1 and itself. Every bigger number can be built from primes in exactly one way. Euclid proved the list of primes never ends, and a clever sieve helps you find them.
 
-A **prime number** is an integer greater than 1 whose only positive divisors are 1 and itself: $2, 3, 5, 7, 11, 13, \dots$. An integer greater than 1 that is not prime is **composite**. The number 1 is neither: counting it as prime would break the uniqueness theorem below.
+## The building blocks of numbers
 
-**Fundamental theorem of arithmetic** (implicit in Euclid VII, stated precisely by Gauss in 1801): every integer greater than 1 is a product of primes, in exactly one way apart from order. For example
+A **prime number** is a whole number greater than 1 whose only divisors are 1 and itself. The first few are $2, 3, 5, 7, 11, 13, \dots$ A whole number greater than 1 that is not prime is called **composite**. For example, 12 is composite because $12 = 3 \cdot 4$.
+
+The number 1 is neither prime nor composite. If we counted 1 as prime, factoring would stop giving one single answer, as you will see next.
+
+Every whole number greater than 1 is a product of primes, and the product is the same every time, except for order. This is known as the fundamental theorem of arithmetic (a statement that has been proved). For example,
 
 $$360 = 2^3 \cdot 3^2 \cdot 5.$$
 
-To factor $n$, divide by the smallest prime that works until nothing is left. You only need to test primes up to $\sqrt n$, because a composite number has a factor no larger than its square root.
+The little raised numbers say how many times a prime appears. So $2^3 = 2 \cdot 2 \cdot 2$.
 
-**Counting divisors.** If $n = p_1^{e_1}\cdots p_k^{e_k}$ then the number of positive divisors is $(e_1+1)(e_2+1)\cdots(e_k+1)$. For $360 = 2^3 3^2 5^1$ that is $4\cdot 3 \cdot 2 = 24$.
+## How to factor a number
+
+Divide by the smallest prime that works. Keep going until nothing is left. Here is $84$:
+
+$$84 = 2 \cdot 42 = 2 \cdot 2 \cdot 21 = 2 \cdot 2 \cdot 3 \cdot 7.$$
+
+You only need to test primes up to the square root of your number. A composite number always has a factor no bigger than its square root. To test 97, check 2, 3, 5 and 7, since $10^2 = 100$ is already above 97. None of them divides 97, so 97 is prime.
 
 ## The sieve of Eratosthenes
 
-Write the numbers from 2 to $N$. Take the first unmarked number $p$ (it is prime), cross out all its multiples beyond $p$, and repeat. Stop when $p^2 > N$, since every composite number up to $N$ already has a smaller prime factor. For $N=100$ you only sieve with $2, 3, 5, 7$.
+A sieve is a tool that lets small things through and catches big ones. Eratosthenes (about 240 BCE) made a number sieve for finding primes.
 
-The primes below 30 are $2,3,5,7,11,13,17,19,23,29$, ten of them. The count of primes below $x$ grows roughly like $x/\ln x$, which the prime number theorem (1896) proves.
+1. Write the numbers from 2 up to $N$.
+2. Take the first number that is not crossed out. It is prime.
+3. Cross out all its bigger multiples.
+4. Repeat from step 2.
 
-## Infinitely many primes
+You can stop once $p^2$ is bigger than $N$. Every composite number up to $N$ has already been crossed out by a smaller prime by then. To sieve up to 100, you only need the primes 2, 3, 5 and 7.
 
-**Theorem (Euclid).** There is no largest prime.
+The primes below 30 are $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$. That is ten of them.
 
-*Proof.* Suppose $p_1, \dots, p_k$ were all the primes. Form $N = p_1 p_2 \cdots p_k + 1$. Dividing $N$ by any $p_i$ leaves remainder 1, so no $p_i$ divides $N$. But $N > 1$ has some prime factor (it is either prime itself or composite and so has smaller prime factors). That prime is not on the list, a contradiction. $\blacksquare$
+## There is no largest prime
 
-A common misreading is that $N$ is itself prime. Not always: $2\cdot3\cdot5\cdot7\cdot11\cdot13 + 1 = 30031 = 59 \cdot 509$. The argument only says $N$ has a prime factor *outside* the list.
+Euclid proved that the primes never run out. The idea is a proof by contradiction.
 
-## What came next
+Suppose the primes were only $p_1, p_2, \dots, p_k$. Multiply them all together and add 1:
 
-Primes remain the heart of number theory: Fermat's little theorem, Euler's totient, Riemann's zeta function and the Riemann hypothesis, and the RSA cryptosystem that secures online payments all build on this topic.
+$$N = p_1 p_2 \cdots p_k + 1.$$
+
+Divide $N$ by any prime on the list. The remainder is always 1, so none of them divides $N$. But $N$ must still have a prime factor, because every number bigger than 1 does. That prime factor is not on the list. So the list was not complete.
+
+> **Try it.** Take the primes 2, 3, 5. Then $N = 2 \cdot 3 \cdot 5 + 1 = 31$, which is a new prime. Now take 2, 3, 5, 7, 11, 13. Then $N = 30031$. It is not prime, since $30031 = 59 \cdot 509$, but 59 and 509 are new primes.
+
+So $N$ itself does not have to be prime. The proof only says $N$ has a prime factor that is not on the list.
+
+## Why primes still matter
+
+Primes sit at the heart of number theory, the study of whole numbers. They also protect your online payments. The RSA code works because multiplying two huge primes is easy, but splitting the answer back into them is very hard.
+
+:::detailed
+### A closer look
+
+**Counting divisors.** Write $n = p_1^{e_1} p_2^{e_2} \cdots p_k^{e_k}$. Each divisor picks an exponent from 0 up to $e_i$ for each prime, which gives $e_i + 1$ choices. So the number of divisors is $(e_1+1)(e_2+1)\cdots(e_k+1)$. For $360 = 2^3 \cdot 3^2 \cdot 5$ that is $4 \cdot 3 \cdot 2 = 24$.
+
+**Why 1 is not prime.** If 1 counted, then $6 = 2 \cdot 3 = 1 \cdot 2 \cdot 3 = 1 \cdot 1 \cdot 2 \cdot 3$, and the factorisation would no longer be unique.
+
+**History of the factoring fact.** The idea is already in Euclid's Book VII. Gauss stated it precisely in 1801.
+
+**How many primes?** The count of primes below $x$ grows roughly like $x$ divided by the natural log of $x$. This was proved in 1896 and is called the prime number theorem.
+
+**Where it leads.** Fermat's little theorem, Euler's totient, the Riemann hypothesis and RSA all build on these ideas.
+:::
+
+## Quick check
+
+1. Is 51 prime? ||| No. $51 = 3 \cdot 17$.
+2. Write 84 as a product of primes. ||| $84 = 2 \cdot 2 \cdot 3 \cdot 7 = 2^2 \cdot 3 \cdot 7$.
+3. How many primes are less than 20? ||| Eight: $2, 3, 5, 7, 11, 13, 17, 19$.
 `,
   problems: [
     {
@@ -116,8 +159,8 @@ Primes remain the heart of number theory: Fermat's little theorem, Euler's totie
     pitfalls: ["1 is not prime.", "2 is the only even prime.", "Euclid's N need not be prime."],
   },
   glossary: [
-    { term: "prime", definition: "An integer greater than 1 with no divisors except 1 and itself.", etymology: "Latin primus, 'first'; Greek prōtos arithmos, 'first number'.", origin: "Euclid defines 'prime number' in Elements VII." },
-    { term: "composite", definition: "An integer greater than 1 that is not prime.", etymology: "Latin compositus, 'put together'." },
-    { term: "sieve", definition: "A device that separates fine from coarse; here, a way to separate primes from composites.", etymology: "Old English sife.", origin: "'Sieve of Eratosthenes' appears in Nicomachus' Introduction to Arithmetic (c. 100 CE)." },
+    { term: "prime", plain: "A number bigger than 1 that only divides evenly by 1 and itself.", definition: "An integer greater than 1 with no divisors except 1 and itself.", etymology: "Latin primus, 'first'; Greek prōtos arithmos, 'first number'.", origin: "Euclid defines 'prime number' in Elements VII." },
+    { term: "composite", plain: "A number bigger than 1 that is not prime, so it can be split into smaller factors.", definition: "An integer greater than 1 that is not prime.", etymology: "Latin compositus, 'put together'." },
+    { term: "sieve", plain: "A tool that lets small things fall through and keeps the big ones back.", definition: "A device that separates fine from coarse; here, a way to separate primes from composites.", etymology: "Old English sife.", origin: "'Sieve of Eratosthenes' appears in Nicomachus' Introduction to Arithmetic (c. 100 CE)." },
   ],
 });

@@ -7,6 +7,7 @@ export interface WordRow {
   id: string;
   term: string;
   definition: string;
+  plain?: string;
   etymology?: string;
   origin?: string;
   topicId: string;
@@ -17,7 +18,7 @@ export function GlossaryClient({ words }: { words: WordRow[] }) {
   const [q, setQ] = useState("");
   const shown = useMemo(() => {
     const n = q.trim().toLowerCase();
-    return words.filter((w) => !n || `${w.term} ${w.definition} ${w.etymology ?? ""} ${w.origin ?? ""}`.toLowerCase().includes(n));
+    return words.filter((w) => !n || `${w.term} ${w.plain ?? ""} ${w.definition} ${w.etymology ?? ""} ${w.origin ?? ""}`.toLowerCase().includes(n));
   }, [words, q]);
   const letters = [...new Set(shown.map((w) => w.term[0].toUpperCase()))];
   return (
@@ -53,7 +54,12 @@ export function GlossaryClient({ words }: { words: WordRow[] }) {
                 .map((w) => (
                   <div key={w.id} id={w.id} className="card scroll-mt-24 p-4 target:border-amber" data-word={w.id}>
                     <dt className="font-display text-xl font-semibold">{w.term}</dt>
-                    <dd className="mt-1 text-dim">{w.definition}</dd>
+                    {w.plain && (
+                      <dd className="mt-1 text-chalk" data-testid="word-plain">
+                        {w.plain}
+                      </dd>
+                    )}
+                    <dd className={`mt-1 ${w.plain ? "text-sm text-faint" : "text-dim"}`}>{w.definition}</dd>
                     {w.etymology && (
                       <dd className="mt-2 font-mono text-[0.74rem] text-faint">
                         <span className="text-cyan">Etymology</span> {w.etymology}

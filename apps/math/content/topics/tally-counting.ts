@@ -18,35 +18,69 @@ export default defineTopic({
     "Describe the limits of unary notation and why grouping leads to bases.",
   ],
   lesson: md`
+> **In simple words.** Long before people had number words, they could still keep count by matching one thing to one mark. This lesson shows that trick and how tally marks work. The big idea is grouping, which later grew into number bases.
+
 ## The idea: match, don't name
 
-Long before anyone had a word for "seven", a shepherd could tell whether every sheep had come home. The trick is **one-to-one correspondence**: drop one pebble in a pouch for each sheep that leaves in the morning, and take one out for each sheep that returns. If a pebble is left over, a sheep is missing. No number was spoken, yet a precise quantity was recorded.
+Picture a shepherd long ago. Every morning each sheep leaves the pen, and the shepherd drops one pebble in a pouch for it. In the evening each sheep that comes back takes one pebble out.
 
-The oldest surviving records of this idea are notches cut in bone. The **Lebombo bone**, a baboon fibula from Eswatini, carries 29 clear notches and is over 40,000 years old; some researchers suggest it tracked days of the lunar month, though that is a hypothesis. The **Ishango bone**, from the Democratic Republic of the Congo, is about 20,000 years old and has three columns of grouped notches. Its meaning is debated: a counting tool, a calendar, or something else. It is safest to say that people were already recording quantity by marks.
+If a pebble is left over, a sheep is missing. Nobody said a number, yet the shepherd recorded an exact amount. This trick is called **one-to-one correspondence**, which means pairing each item in one pile with exactly one item in another pile.
+
+## The oldest records
+
+The oldest records of this idea are notches cut in bone. The **Lebombo bone** is a baboon leg bone from Eswatini. It has 29 clear notches and is over 40,000 years old.
+
+The **Ishango bone** comes from the Democratic Republic of the Congo. It is about 20,000 years old and has three columns of grouped notches. Nobody is sure what the notches were for, so it is safest to say that people were already recording amounts with marks.
 
 ## Tally marks
 
-A tally mark is one stroke per object counted. Reading a long row of single strokes is slow and error-prone, so we group them. The familiar **gate** puts four strokes down and crosses them with a fifth. A tally of $g$ complete gates plus $r$ extra strokes records
+A **tally mark** is one stroke for each thing you count. A long row of single strokes is hard to read, so we group them. The familiar "gate" is four strokes with a fifth stroke drawn across them.
+
+Say you have $g$ complete gates and $r$ extra strokes. Then the total is
 
 $$n = 5g + r, \qquad 0 \le r < 5.$$
 
-This is the first appearance of an idea that will return in every later topic: **grouping**. Counting in groups of five is counting in *base five*. Our hands suggest five and ten, and many cultures used them. Others grouped by twenty (fingers and toes) or later by sixty.
+For example, 4 gates and 3 extra strokes make $4 \times 5 + 3 = 23$.
+
+Counting in groups of five is counting in **base five**. A base is the size of the group you count in. Hands suggest five and ten. Some peoples grouped by twenty (fingers and toes), and the Babylonians later grouped by sixty.
 
 ## What tally marks can and cannot do
 
-Unary notation, one mark per thing, is honest and simple:
+One mark per thing is called unary notation. It is simple and honest:
 
-- **Adding** two tallies means placing the marks side by side.
-- **Comparing** two tallies means pairing marks off; the leftover marks show the difference.
+- **Adding** two tallies means putting the marks side by side.
+- **Comparing** two tallies means pairing marks off. The leftover marks show the difference.
 - **Subtracting** means crossing marks out.
 
-But it scales badly. Writing a thousand takes a thousand strokes, and you cannot tell $||||||||||||$ from eleven or thirteen at a glance. The cure is to invent symbols for groups: a new sign for ten, another for a hundred. That is how Egyptian numerals worked, and the next step, giving a symbol its value by *position*, is the invention of place value.
+But it gets long fast. A thousand needs a thousand strokes. You also cannot tell eleven strokes from thirteen at a glance.
 
-> **Try it.** Count the days in a week with a gate and a pair. Then find the biggest tally you can read at a glance. Most people hit a wall at about five, which is exactly why gates exist.
+The fix is to invent a new symbol for a bigger group, such as one sign for ten and another for a hundred. The Egyptians did this. The next big step is to let the position of a symbol give its value. That is the idea of place value, which comes later in this course.
+
+> **Try it.** Count the days of a week with one gate and a pair of strokes. Then see how many single strokes you can read at a glance. Most people stall at about five, which is why gates exist.
 
 ## Why this matters
 
-The word *calculate* comes from Latin *calculus*, a small pebble used for counting. Whenever you check a list against another list, or a computer compares two arrays element by element, you use one-to-one correspondence. In the nineteenth century, Georg Cantor made it the *definition* of "same size" even for infinite sets.
+The word *calculate* comes from the Latin *calculus*, a small pebble used for counting. Whenever you check one list against another, you use one-to-one correspondence. A computer does the same when it compares two lists item by item.
+
+:::detailed
+### A closer look at the bones
+
+The Lebombo bone is a baboon fibula, the thin lower leg bone. Some researchers suggest its 29 notches tracked days of a lunar month, which is about 29.5 days. That is a hypothesis, not a proven fact.
+
+The Ishango bone is even more debated. Its notch groups have been read as a counting tool, a calendar, or a record of simple arithmetic. The evidence does not settle the question, so treat each reading as a possibility.
+
+### Same size, even for infinite collections
+
+In 1874 Georg Cantor made one-to-one correspondence the definition of "same size", even for endless collections. Pair each counting number $n$ with the even number $2n$. Every counting number gets exactly one partner and no even number is missed.
+
+So by this definition the counting numbers and the even numbers are the same size. That surprised many mathematicians, and it started the modern study of infinity.
+:::
+
+## Quick check
+
+1. A tally shows 6 complete gates and 2 extra strokes. How many things were counted? ||| $6 \times 5 + 2 = 32$.
+2. 38 sheep leave and 35 come back, each taking one pebble out of the pouch. How many pebbles are left, and what does that mean? ||| $38 - 35 = 3$ pebbles are left, so 3 sheep are missing.
+3. You counted 29 things with gates of five. How many complete gates and how many extra strokes do you draw? ||| $29 = 5 \times 5 + 4$, so 5 gates and 4 extra strokes.
 `,
   problems: [
     {
@@ -114,9 +148,9 @@ The word *calculate* comes from Latin *calculus*, a small pebble used for counti
     pitfalls: ["Do not read single strokes by eye beyond about five; group them.", "The Ishango bone's purpose is debated; do not state it as fact."],
   },
   glossary: [
-    { term: "tally", definition: "A running record made by one mark per item counted.", etymology: "Old French taille, from Latin talea, 'twig' or 'cutting', after notched wooden counting sticks.", origin: "Notched sticks were used as records in medieval England (the Exchequer tally)." },
-    { term: "calculate", definition: "To work out a number by reckoning.", etymology: "Latin calculus, 'small pebble', used on counting boards.", origin: "Roman counting boards (abaci) used pebbles." },
-    { term: "digit", definition: "A single numeral symbol; also a finger.", etymology: "Latin digitus, 'finger'.", origin: "Counting on fingers is the oldest calculator." },
-    { term: "one-to-one correspondence", definition: "A pairing in which each item of one collection is matched with exactly one item of another.", origin: "Made the definition of equal cardinality by Georg Cantor in 1874." },
+    { term: "tally", plain: "A record made by drawing one mark for each thing you count.", definition: "A running record made by one mark per item counted.", etymology: "Old French taille, from Latin talea, 'twig' or 'cutting', after notched wooden counting sticks.", origin: "Notched sticks were used as records in medieval England (the Exchequer tally)." },
+    { term: "calculate", plain: "To work out an answer by counting or doing sums.", definition: "To work out a number by reckoning.", etymology: "Latin calculus, 'small pebble', used on counting boards.", origin: "Roman counting boards (abaci) used pebbles." },
+    { term: "digit", plain: "One of the single symbols used to write numbers, like 3 or 7.", definition: "A single numeral symbol; also a finger.", etymology: "Latin digitus, 'finger'.", origin: "Counting on fingers is the oldest calculator." },
+    { term: "one-to-one correspondence", plain: "Matching each thing in one pile with exactly one thing in another pile.", definition: "A pairing in which each item of one collection is matched with exactly one item of another.", origin: "Made the definition of equal cardinality by Georg Cantor in 1874." },
   ],
 });

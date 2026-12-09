@@ -18,34 +18,75 @@ export default defineTopic({
     "Explain why division by zero is undefined.",
   ],
   lesson: md`
+> **In simple words.** Zero began as a mark that means "nothing here" and later became a real number you can calculate with. Negative numbers began as debts. Both follow a few clear rules, and dividing by zero is the one thing that never works.
+
 ## From empty place to number
 
-For millennia, zero was only a **placeholder**: a mark that says "nothing in this place", as in 205. Babylonians had one by about 300 BCE, and the Maya independently used shell-shaped zeros. The Bakhshali manuscript from India, a birch-bark text whose layers carbon-date between the third and tenth centuries CE, uses a dot for zero.
+For thousands of years, zero was only a **placeholder**. It is a mark that says "nothing in this place," like the 0 in 205. The Babylonians had such a mark by about 300 BCE. The Maya also used a zero sign, which they invented on their own.
 
-The leap came when zero became an object you can calculate with. In 628 CE, the Indian mathematician **Brahmagupta** wrote rules such as: *a number added to zero is that number; a number multiplied by zero is zero.* The Sanskrit word *śūnya*, "empty", was translated into Arabic as *ṣifr*, which became both the English **cipher** and **zero** (via Italian).
+The Bakhshali manuscript from India uses a dot for zero. It is written on birch bark, and its layers carbon-date to somewhere between the third and tenth centuries CE.
+
+The big step came when zero became a number you can calculate with. In 628 CE, the Indian mathematician **Brahmagupta** wrote rules such as: a number plus zero is that same number, and a number times zero is zero.
+
+The Sanskrit word *śūnya* means "empty." It became *ṣifr* in Arabic. That word gave English both **cipher** and **zero**, the second one by way of Italian.
 
 ## Negative numbers: fortunes and debts
 
-Chinese mathematicians in the *Nine Chapters* (c. 100 CE) already computed with positive and negative counting rods in red and black. Brahmagupta described them as **fortunes** and **debts**. On the number line, negative numbers lie to the left of zero. The opposite of $a$ is $-a$, and $a + (-a) = 0$.
+Chinese mathematicians already used positive and negative counting rods in the *Nine Chapters* (about 100 CE). They used red rods and black rods for the two kinds. Brahmagupta described them as **fortunes** (what you have) and **debts** (what you owe).
 
-Subtracting is adding the opposite:
+On a number line, negative numbers sit to the left of zero. The opposite of $a$ is written $-a$, and a number plus its opposite is zero:
+
+$$a + (-a) = 0.$$
+
+> **Try it.** The temperature is $-3^\circ$ and it rises by $11^\circ$. Then $-3 + 11 = 8$. If you owe 7 and you pay 12, you end up with $-7 + 12 = 5$ left over.
+
+To subtract, add the opposite:
 
 $$a - b = a + (-b), \qquad 0 - (-9) = 9.$$
 
-## Sign rules
+So $3 - (-8)$ means $3 + 8 = 11$.
+
+## Sign rules for multiplying
+
+Here is what happens to the sign when you multiply:
 
 | $\times$ | $+$ | $-$ |
 |---|---|---|
 | $+$ | $+$ | $-$ |
 | $-$ | $-$ | $+$ |
 
-Why is a negative times a negative positive? Use the distributive law. We know $(-1)\cdot 0 = 0$ and $0 = (-1)\bigl(1 + (-1)\bigr) = -1 + (-1)(-1)$. For this to hold, $(-1)(-1)$ must be the number that adds to $-1$ to give 0, which is $+1$. If we want arithmetic laws to keep working, there is no other choice. Examples: $(-4)(-6) = 24$ and $(-2)(3)(-5) = 30$.
+Two numbers with the same sign give a positive answer. Two numbers with different signs give a negative answer. For example, $(-4)(-6) = 24$, and $(-2)(3)(-5) = 30$.
 
-## Division by zero
+Why is a negative times a negative positive? Think of it as "taking away a debt." If someone removes a debt of 5 from you three times, you are richer by 15. In symbols, $(-3)(-5) = 15$.
 
-Dividing by $b$ asks for the number $q$ with $bq = a$. For $b=0$: if $a \ne 0$ no $q$ satisfies $0 \cdot q = a$; if $a = 0$ every $q$ works. Neither case gives a single answer, so $\tfrac a0$ is **undefined**. Brahmagupta tried to define $\tfrac00 = 0$, and Bhaskara II later reasoned about $\tfrac a0$ as an infinite quantity; both are unreliable. Modern arithmetic simply leaves it undefined.
+## Why you cannot divide by zero
 
-> **Try it.** The temperature is $-3^\circ$ and rises $11^\circ$: $-3 + 11 = 8$. If a debt of 7 is partly paid with 12, you hold $-7 + 12 = 5$.
+Dividing $a$ by $b$ asks: what number $q$ makes $b \cdot q = a$? Now try $b = 0$.
+
+- If $a$ is not 0, nothing works, because $0 \cdot q$ is always 0.
+- If $a$ is 0, every number works, so there is no single answer.
+
+Either way, $\tfrac a0$ has no meaning, so we say it is **undefined**. Brahmagupta tried to say $\tfrac00 = 0$, and later Bhaskara II thought of $\tfrac a0$ as an infinite quantity. Neither idea holds up, so modern maths leaves it undefined.
+
+:::detailed
+### A closer look
+
+**Why negative times negative is positive.** We want the usual laws of arithmetic to keep working. One of them is the distributive law, which says $x(y + z) = xy + xz$. Start with $0 = (-1)\bigl(1 + (-1)\bigr)$, since the bracket is 0. Spread it out:
+
+$$0 = (-1)(1) + (-1)(-1) = -1 + (-1)(-1).$$
+
+So $(-1)(-1)$ must be the number that you add to $-1$ to get 0. That number is $+1$. There is no other choice if the laws are to survive.
+
+**Pitfalls with signs.** Be careful with order. $-3^2 = -9$, but $(-3)^2 = 9$. Also $a - (b - c) = a - b + c$, not $a - b - c$.
+
+**Zero in history.** Whether the Babylonian mark was ever a number or only a gap marker is still discussed. The Indian texts are the first that treat zero with rules of its own.
+:::
+
+## Quick check
+
+1. What is $-9 + 4$? ||| Start at $-9$ and move 4 to the right: $-5$.
+2. What is $(-3)(-4)$? ||| Two negatives give a positive, so $12$.
+3. What is $7 \div 0$? ||| Undefined. No number multiplied by 0 gives 7.
 `,
   problems: [
     {
@@ -111,8 +152,8 @@ Dividing by $b$ asks for the number $q$ with $bq = a$. For $b=0$: if $a \ne 0$ n
     pitfalls: ["$-3^2 = -9$ but $(-3)^2 = 9$.", "$a - (b - c) = a - b + c$, not $a - b - c$."],
   },
   glossary: [
-    { term: "zero", definition: "The number of items in an empty collection; the additive identity.", etymology: "Italian zero, a contraction of zefiro from Arabic ṣifr, which translated Sanskrit śūnya, 'empty'.", origin: "Brahmagupta, 628 CE." },
-    { term: "cipher", definition: "Originally zero; now a secret code.", etymology: "Arabic ṣifr, 'empty'; the sense of 'secret code' came from the mystery of the new numerals." },
-    { term: "negative", definition: "Less than zero.", etymology: "Latin negare, 'to deny'." },
+    { term: "zero", plain: "The number that means nothing is there.", definition: "The number of items in an empty collection; the additive identity.", etymology: "Italian zero, a contraction of zefiro from Arabic ṣifr, which translated Sanskrit śūnya, 'empty'.", origin: "Brahmagupta, 628 CE." },
+    { term: "cipher", plain: "An old word for zero, and now also a secret code.", definition: "Originally zero; now a secret code.", etymology: "Arabic ṣifr, 'empty'; the sense of 'secret code' came from the mystery of the new numerals." },
+    { term: "negative", plain: "A number that is less than zero, like a debt.", definition: "Less than zero.", etymology: "Latin negare, 'to deny'." },
   ],
 });

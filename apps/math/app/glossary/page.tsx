@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Glossary", description: "Mathematica
 
 export default function GlossaryPage() {
   const words: WordRow[] = AVAILABLE.flatMap((t) =>
-    t.glossary.map((g) => ({ id: slug(g.term), term: g.term, definition: g.definition, etymology: g.etymology, origin: g.origin, topicId: t.id, topicTitle: t.title })),
+    t.glossary.map((g) => ({ id: slug(g.term), term: g.term, definition: g.definition, plain: g.plain, etymology: g.etymology, origin: g.origin, topicId: t.id, topicTitle: t.title })),
   ).sort((a, b) => a.term.localeCompare(b.term));
   return (
     <div className="mx-auto max-w-5xl px-5 pt-10">

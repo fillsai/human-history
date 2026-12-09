@@ -1,30 +1,26 @@
-import { topicSchema, topicBase, type Topic, type TopicInput } from "@/lib/schema";
+import { topicSchema, topicBase, type Topic } from "@/lib/schema";
 import { SKELETON } from "./skeleton";
+import { ALL_EXPLAIN } from "./explain";
 
-import tally from "./topics/tally-counting";
-import arithmetic from "./topics/arithmetic-basics";
-import placeValue from "./topics/place-value";
-import babylonian from "./topics/babylonian-sexagesimal";
-import egyptian from "./topics/egyptian-fractions";
-import geometry from "./topics/geometry-basics";
-import pythagoras from "./topics/pythagorean-theorem";
-import irrational from "./topics/irrational-numbers";
-import euclid from "./topics/euclid-elements";
-import primes from "./topics/prime-numbers";
-import archimedes from "./topics/archimedes-pi";
-import zero from "./topics/zero-negatives";
+import { FULL_INPUTS } from "./graph";
 
 /**
- * ADD A TOPIC: create content/topics/<id>.ts (see _h.ts), import it below, and remove its
+ * ADD A TOPIC: create content/topics/<id>.ts (see _h.ts), import it in content/graph.ts, and remove its
  * stub from content/skeleton.ts. `bun run test` validates schema, prerequisites and KaTeX.
  */
-const FULL_INPUTS: TopicInput[] = [tally, arithmetic, placeValue, babylonian, egyptian, geometry, pythagoras, irrational, euclid, primes, archimedes, zero];
 
-const full: Topic[] = FULL_INPUTS.map((t) => topicSchema.parse({ ...t, status: "available" }));
+
+const withExplain = <T extends { id: string }>(t: T) => {
+  const explain = ALL_EXPLAIN[t.id];
+  if (!explain) throw new Error(`Missing explain block for topic "${t.id}" (add it to content/explain/<era>.ts)`);
+  return { ...t, explain };
+};
+
+const full: Topic[] = FULL_INPUTS.map((t) => topicSchema.parse(withExplain({ ...t, status: "available" as const, id: t.id })));
 const fullIds = new Set(full.map((t) => t.id));
 
 const stubs: Topic[] = SKELETON.filter((s) => !fullIds.has(s.id)).map((s) =>
-  topicSchema.parse({ ...topicBase.parse(s), status: "planned" }),
+  topicSchema.parse(withExplain({ ...topicBase.parse(s), status: "planned" as const })),
 );
 
 export const TOPICS: Topic[] = [...full, ...stubs].sort((a, b) => a.year - b.year || a.id.localeCompare(b.id));

@@ -18,33 +18,43 @@ export default defineTopic({
     "Approximate √2 by repeated averaging and simplify square roots.",
   ],
   lesson: md`
-## A crisis in the theory of number
+> **In simple words.** Some lengths cannot be written as a fraction of two whole numbers, no matter how hard you try. The diagonal of a square with side 1 is one of them. The Greeks proved this by showing that the opposite idea leads to nonsense.
 
-The Pythagoreans believed that everything could be measured by whole numbers and their ratios. Then they looked at the simplest square. A square with side 1 has diagonal $d$ with $d^2 = 1^2 + 1^2 = 2$ by the Pythagorean theorem. Is there a fraction $\tfrac pq$ with $\left(\tfrac pq\right)^2 = 2$?
+## A crisis for the Pythagoreans
 
-A **rational number** is one that can be written $\tfrac pq$ with integers $p, q$ and $q \ne 0$. A real number that is not rational is **irrational**. The Greeks said the side and the diagonal were **incommensurable**: no common unit measures both exactly.
+The Pythagoreans believed that every length could be measured with whole numbers and fractions. Then they looked at the simplest square, with side 1. Its diagonal $d$ follows the Pythagorean theorem (the rule that $a^2 + b^2 = c^2$ in a right triangle). That gives $d^2 = 1^2 + 1^2 = 2$.
 
-## Proof that $\sqrt 2$ is irrational
+So $d$ is the number that, multiplied by itself, makes 2. We write it $\sqrt 2$. Is there a fraction $\tfrac pq$ with $\left(\tfrac pq\right)^2 = 2$?
 
-Assume, for contradiction, that $\sqrt 2 = \tfrac pq$ with $p,q$ integers having no common factor (we can always reduce a fraction to lowest terms).
+A number that can be written as a fraction $\tfrac pq$ (with whole numbers $p$ and $q$, and $q$ not zero) is called **rational**. A number that cannot be written that way is called **irrational**. The Greeks said the side and the diagonal were *incommensurable*: no tiny ruler fits a whole number of times into both.
+
+## Proof that $\sqrt 2$ is not a fraction
+
+This is a **proof by contradiction**. You assume the opposite of what you want, then show it leads to something impossible.
+
+Suppose $\sqrt 2 = \tfrac pq$, and suppose the fraction is already in lowest terms. That means $p$ and $q$ share no common factor.
 
 1. Square both sides: $2 = \tfrac{p^2}{q^2}$, so $p^2 = 2q^2$.
-2. So $p^2$ is even. An odd number squared is odd, so $p$ itself is even. Write $p = 2k$.
-3. Substitute: $(2k)^2 = 2q^2$, so $4k^2 = 2q^2$, which gives $q^2 = 2k^2$.
-4. So $q^2$ is even, hence $q$ is even.
-5. Now both $p$ and $q$ are even, contradicting "no common factor".
+2. So $p^2$ is even. An odd number squared is odd, so $p$ must be even. Write $p = 2k$.
+3. Put that in: $(2k)^2 = 2q^2$, so $4k^2 = 2q^2$, which gives $q^2 = 2k^2$.
+4. So $q^2$ is even, and by the same reasoning $q$ is even.
+5. Now $p$ and $q$ are both even. They share the factor 2. But we said they share no factor.
 
-The assumption fails, so $\sqrt2$ is not rational. $\blacksquare$
+That is impossible, so the first assumption was wrong. The number $\sqrt 2$ is irrational. $\blacksquare$
 
-This is a **proof by contradiction** (*reductio ad absurdum*): assume the opposite, derive an impossibility, conclude the original claim. Euclid, Aristotle and Archimedes all use it constantly.
+> **Try it.** Check the first step with a guess. Try $\tfrac{7}{5}$. Then $\tfrac{49}{25} = 1.96$, which is close to 2 but not equal. The proof says no fraction ever hits 2 exactly.
 
-## Rational plus irrational
+## Mixing rational and irrational numbers
 
-If $r$ is rational and $x$ irrational, then $r + x$ is irrational. Suppose instead $r + x = s$ were rational. Then $x = s - r$ would be a difference of rationals, hence rational. Contradiction. In the same way $r x$ is irrational when $r \ne 0$.
+Add a rational number to an irrational one and the answer is always irrational. Say $r$ is rational and $x$ is irrational. Suppose $r + x$ were a rational number $s$. Then $x = s - r$ would be a difference of two rationals, so rational. That contradicts $x$ being irrational.
 
-## Approximating $\sqrt2$
+The same trick shows that $r \cdot x$ is irrational when $r$ is not zero. Be careful with two irrational numbers, though. Their sum can be rational: $\sqrt2 + (-\sqrt2) = 0$.
 
-Irrational does not mean unreachable. Repeated averaging, the Babylonian method, converges fast: start with $x_0 = 1$ and use $x_{k+1} = \tfrac12\left(x_k + \tfrac{2}{x_k}\right)$.
+## You can still get close
+
+Irrational does not mean out of reach. The Babylonians used a method of repeated averaging. Start with a guess $x_0 = 1$. Then improve it again and again with
+
+$$x_{k+1} = \tfrac12\left(x_k + \tfrac{2}{x_k}\right).$$
 
 | Step | $x_k$ |
 |---|---|
@@ -53,13 +63,35 @@ Irrational does not mean unreachable. Repeated averaging, the Babylonian method,
 | 2 | $\tfrac{17}{12} \approx 1.416667$ |
 | 3 | $\tfrac{577}{408} \approx 1.4142157$ |
 
-The true value is $1.41421356\ldots$ and the decimals never end or repeat.
+The true value is $1.41421356\ldots$ The digits never end and never repeat in a pattern. A decimal such as 1.41421356 is only a close fraction, not $\sqrt2$ itself.
 
-## Simplifying roots
+## Simplifying square roots
 
-Pull out square factors: $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt2$. A number like $\sqrt n$ is rational only when $n$ is a perfect square. Later, Eudoxus's theory of proportion gave the Greeks a rigorous way to compare such lengths, and in the nineteenth century Dedekind and Cantor constructed the real numbers.
+You can pull square factors out of a root. For example,
 
-> **Try it.** The golden ratio $\varphi = \tfrac{1+\sqrt5}{2}$ is irrational because $\sqrt 5$ is, and $\tfrac12 + \tfrac12\sqrt5$ is a rational plus a nonzero rational multiple of an irrational.
+$$\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt2.$$
+
+The root $\sqrt n$ is a fraction only when $n$ is a perfect square, like 16 or 49. So $\sqrt{16} = 4$ is rational, but $\sqrt{18}$ and $\sqrt{50}$ are not.
+
+:::detailed
+### A closer look
+
+**Why lowest terms is allowed.** Any fraction can be reduced by dividing the top and bottom by their common factors. So if $\sqrt2$ were a fraction at all, it could be written in lowest terms. That is what makes the contradiction work.
+
+**Why odd squares are odd.** If $p$ is odd, write $p = 2m + 1$. Then $p^2 = 4m^2 + 4m + 1$, which is one more than an even number, so it is odd. Therefore, if $p^2$ is even, $p$ cannot be odd.
+
+**The legend.** Tradition credits the discovery of incommensurable lengths to Hippasus of Metapontum in the fifth century BCE. Stories say the Pythagoreans were upset by it. Those stories are legend, and historians do not agree on the details. The mathematics itself is solid.
+
+**What came after.** Eudoxus later built a careful theory of proportion that let the Greeks compare such lengths without fractions. In the nineteenth century, Dedekind and Cantor gave exact constructions of the real numbers, which include irrational ones.
+
+**Another example.** The golden ratio $\varphi = \tfrac{1+\sqrt5}{2}$ is irrational. It is $\tfrac12$ plus a nonzero rational multiple of $\sqrt5$, and $\sqrt5$ is irrational by the same kind of argument as for $\sqrt2$.
+:::
+
+## Quick check
+
+1. Is $\sqrt{49}$ rational or irrational? ||| Rational. $\sqrt{49} = 7 = \tfrac71$, which is a fraction of whole numbers.
+2. Simplify $\sqrt{18}$. ||| $\sqrt{18} = \sqrt{9 \cdot 2} = 3\sqrt2$.
+3. Is $\tfrac12 + \sqrt2$ rational or irrational? ||| Irrational. A rational number plus an irrational number is always irrational.
 `,
   problems: [
     {
@@ -125,8 +157,8 @@ Pull out square factors: $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt2$. A number lik
     pitfalls: ["Decimals like 1.41421356 are rational approximations, not √2 itself.", "Sums of two irrationals can be rational: $\\sqrt2 + (-\\sqrt2) = 0$."],
   },
   glossary: [
-    { term: "rational", definition: "Expressible as a ratio of integers.", etymology: "Latin ratio, 'reckoning, ratio'.", origin: "Greek logos meant both 'ratio' and 'word'." },
-    { term: "irrational", definition: "Not expressible as a ratio of integers.", etymology: "Latin irrationalis, 'without ratio'; the Greek was alogos, 'without ratio' or 'unspeakable'.", origin: "Latin translators of Euclid chose 'irrationalis'; Arabic mathematicians rendered alogos as asamm, 'deaf' or 'mute'; Latin translators wrote surdus, which gives the word 'surd'." },
-    { term: "contradiction", definition: "A statement and its negation both holding.", etymology: "Latin contra, 'against' + dicere, 'to say'." },
+    { term: "rational", plain: "A number that can be written as one whole number divided by another.", definition: "Expressible as a ratio of integers.", etymology: "Latin ratio, 'reckoning, ratio'.", origin: "Greek logos meant both 'ratio' and 'word'." },
+    { term: "irrational", plain: "A number that cannot be written as one whole number divided by another.", definition: "Not expressible as a ratio of integers.", etymology: "Latin irrationalis, 'without ratio'; the Greek was alogos, 'without ratio' or 'unspeakable'.", origin: "Latin translators of Euclid chose 'irrationalis'; Arabic mathematicians rendered alogos as asamm, 'deaf' or 'mute'; Latin translators wrote surdus, which gives the word 'surd'." },
+    { term: "contradiction", plain: "A result that cannot be true because it clashes with something already known.", definition: "A statement and its negation both holding.", etymology: "Latin contra, 'against' + dicere, 'to say'." },
   ],
 });

@@ -1,5 +1,6 @@
 import { AVAILABLE, TOPICS } from "@/content";
 import { ERAS, ERA_BY_KEY, formatYear } from "@/content/meta";
+import type { Topic } from "@/lib/schema";
 
 export type SearchKind = "page" | "topic" | "problem" | "sheet" | "formula" | "word" | "era";
 
@@ -29,6 +30,11 @@ export function plain(src: string): string {
     .trim();
 }
 
+/** Everything a learner might type that appears in the plain-language explainer. */
+export function explainSearchText(e: Topic["explain"]): string {
+  return plain([e.inSimpleWords, e.analogy, e.whyItMattered, e.commonConfusion, e.tryIt].join(" "));
+}
+
 export const PAGES: SearchEntry[] = [
   { k: "page", t: "Map: the chronology of mathematics", href: "/", q: "home number line dependency map" },
   { k: "page", t: "Today: your daily practice", href: "/today", q: "review spaced repetition streak" },
@@ -51,7 +57,7 @@ export function buildSearchIndex(): SearchEntry[] {
       t: t.title,
       s: `${formatYear(t.year)} · ${ERA_BY_KEY[t.era].name}${t.status === "planned" ? " · planned" : ""}`,
       href: `/topic/${t.id}`,
-      q: `${t.summary} ${t.origin}`,
+      q: `${t.summary} ${t.origin} ${explainSearchText(t.explain)}`,
     });
   }
   for (const t of AVAILABLE) {
@@ -71,7 +77,7 @@ export function buildSearchIndex(): SearchEntry[] {
       }
     }
     for (const g of t.glossary) {
-      out.push({ k: "word", t: g.term, s: g.definition.slice(0, 100), href: `/glossary#${slug(g.term)}`, q: `${g.etymology ?? ""} ${g.origin ?? ""}` });
+      out.push({ k: "word", t: g.term, s: (g.plain ?? g.definition).slice(0, 100), href: `/glossary#${slug(g.term)}`, q: `${g.definition} ${g.etymology ?? ""} ${g.origin ?? ""}` });
     }
   }
   return out;
