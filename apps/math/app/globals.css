@@ -1,0 +1,372 @@
+@import "tailwindcss";
+
+/* ---------- Blueprint / notebook identity ---------- */
+:root {
+  --ink: #070d1c; /* deep blueprint */
+  --paper: #0b1530;
+  --panel: #0f1c3c;
+  --panel-2: #132349;
+  --line: #243a6b; /* grid line */
+  --line-soft: #172a52;
+  --chalk: #e9eefc;
+  --chalk-dim: #a9b8dc;
+  --chalk-faint: #8497c6;
+  --amber: #ffc857; /* progress ink */
+  --cyan: #5ad1ff;
+  --red: #ff7a7a;
+  --focus: #ffe08a;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-panel: var(--panel);
+  --color-panel2: var(--panel-2);
+  --color-line: var(--line);
+  --color-chalk: var(--chalk);
+  --color-dim: var(--chalk-dim);
+  --color-faint: var(--chalk-faint);
+  --color-amber: var(--amber);
+  --color-cyan: var(--cyan);
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  background: var(--ink);
+  color-scheme: dark;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+body {
+  background-color: var(--ink);
+  /* graph paper: minor + major grid */
+  background-image:
+    linear-gradient(to right, rgba(90, 130, 220, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(90, 130, 220, 0.07) 1px, transparent 1px),
+    linear-gradient(to right, rgba(90, 130, 220, 0.13) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(90, 130, 220, 0.13) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
+  color: var(--chalk);
+  font-family: var(--font-serif), Georgia, serif;
+  min-height: 100svh;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+.font-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+.label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--chalk-faint);
+}
+
+::selection {
+  background: var(--amber);
+  color: #1a1200;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  z-index: 100;
+  background: var(--amber);
+  color: #1a1200;
+  padding: 8px 14px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+}
+.skip-link:focus {
+  top: 8px;
+}
+
+/* ---------- Surfaces ---------- */
+.card {
+  background: linear-gradient(180deg, rgba(19, 35, 73, 0.85), rgba(11, 21, 48, 0.9));
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+}
+.card-dashed {
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--chalk);
+  border-radius: 4px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn:hover {
+  background: var(--panel-2);
+  border-color: var(--cyan);
+}
+.btn-primary {
+  background: var(--amber);
+  color: #1a1200;
+  border-color: var(--amber);
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background: #ffd780;
+  border-color: #ffd780;
+}
+.btn[aria-pressed="true"],
+.chip[aria-pressed="true"] {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--chalk-dim);
+  background: rgba(15, 28, 60, 0.6);
+  cursor: pointer;
+}
+.chip:hover {
+  border-color: var(--cyan);
+}
+
+/* ---------- Map ---------- */
+.map-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  overscroll-behavior-x: contain;
+}
+.map-node {
+  cursor: pointer;
+}
+.map-node .ring {
+  transition: stroke-width 0.15s, r 0.15s;
+}
+.map-node:hover .ring,
+.map-node:focus-visible .ring {
+  stroke-width: 3.5;
+}
+.map-node:focus-visible {
+  outline: none;
+}
+.map-node:focus-visible .focus-ring {
+  opacity: 1;
+}
+.focus-ring {
+  opacity: 0;
+  fill: none;
+  stroke: var(--focus);
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+}
+.edge {
+  fill: none;
+  stroke: #31508f;
+  stroke-width: 1.2;
+  opacity: 0.55;
+  transition: opacity 0.2s, stroke 0.2s;
+}
+.edge.done {
+  stroke: var(--amber);
+  opacity: 0.9;
+  stroke-width: 1.8;
+}
+.edge.ready {
+  stroke: #cfa23f;
+  opacity: 0.75;
+}
+.edge.hot {
+  stroke: var(--cyan);
+  opacity: 1;
+  stroke-width: 2.4;
+}
+.map-dim .edge:not(.hot) {
+  opacity: 0.12;
+}
+.map-dim .map-node:not(.related) {
+  opacity: 0.5;
+}
+
+/* ---------- Lesson prose ---------- */
+.prose-math {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.75;
+  color: #dbe4fb;
+  max-width: 68ch;
+}
+.prose-math h2 {
+  font-family: var(--font-display), sans-serif;
+  font-size: 1.55rem;
+  line-height: 1.2;
+  margin: 2.4rem 0 0.8rem;
+  color: var(--chalk);
+  letter-spacing: -0.01em;
+  padding-top: 0.8rem;
+  border-top: 1px dashed var(--line);
+}
+.prose-math h3 {
+  font-family: var(--font-display), sans-serif;
+  font-size: 1.2rem;
+  margin: 1.8rem 0 0.5rem;
+  color: var(--chalk);
+}
+.prose-math p {
+  margin: 0.9rem 0;
+}
+.prose-math ul,
+.prose-math ol {
+  margin: 0.9rem 0 0.9rem 1.3rem;
+  padding-left: 0.6rem;
+}
+.prose-math ul {
+  list-style: square;
+}
+.prose-math ol {
+  list-style: decimal;
+}
+.prose-math li {
+  margin: 0.3rem 0;
+  padding-left: 0.2rem;
+}
+.prose-math li::marker {
+  color: var(--amber);
+}
+.prose-math strong {
+  color: var(--chalk);
+  font-weight: 650;
+}
+.prose-math a {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-math blockquote {
+  margin: 1.4rem 0;
+  padding: 0.7rem 1.1rem;
+  border-left: 3px solid var(--amber);
+  background: rgba(255, 200, 87, 0.06);
+  border-radius: 0 6px 6px 0;
+}
+.prose-math blockquote p {
+  margin: 0.3rem 0;
+}
+.md-display {
+  margin: 1.1rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.3rem 0;
+}
+.md-table {
+  overflow-x: auto;
+  margin: 1.2rem 0;
+}
+.md-table table {
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  min-width: 60%;
+}
+.md-table th,
+.md-table td {
+  border: 1px solid var(--line);
+  padding: 0.4rem 0.8rem;
+  text-align: left;
+}
+.md-table th {
+  background: rgba(36, 58, 107, 0.45);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--chalk-dim);
+}
+.prose-math svg.fig {
+  display: block;
+  margin: 1.4rem 0;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+}
+.fig-stroke {
+  stroke: var(--cyan);
+}
+.fig-fill {
+  fill: rgba(255, 200, 87, 0.18);
+  stroke: var(--amber);
+}
+.fig-label {
+  fill: var(--chalk);
+  font-family: var(--font-serif), serif;
+  font-style: italic;
+}
+.katex {
+  font-size: 1.06em;
+  color: var(--chalk);
+}
+.katex-display {
+  margin: 0;
+}
+
+/* ---------- Motion safety ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ---------- Print (printable cheat sheets) ---------- */
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .card {
+    background: #fff !important;
+    border-color: #999 !important;
+    color: #000 !important;
+  }
+  .katex,
+  .prose-math,
+  .prose-math strong {
+    color: #000 !important;
+  }
+}

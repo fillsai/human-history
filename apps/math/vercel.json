@@ -1,0 +1,9 @@
+{
+  "installCommand": "bun install",
+  "buildCommand": "bun run build",
+  "outputDirectory": "out",
+  "framework": null,
+  "git": {
+    "deploymentEnabled": false
+  }
+}

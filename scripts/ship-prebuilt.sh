@@ -62,9 +62,18 @@ done
 rm -f "$body_file"
 echo "Live OK ($status, ${#MARKERS[@]} markers found)"
 
-step "6/7 Commit"
+step "6/7 Commit (only this app's paths + shared monorepo files; never other agents' directories)"
 cd "$ROOT"
-git add -A
+# Other agents may be working in parallel (e.g. tools/library). Stage ONLY paths that belong to a ship:
+# the app itself, shared packages/scripts/rules, and root manifests. Set SHIP_STAGED_ONLY=1 to commit
+# exactly what you have already staged with `git add` and nothing else.
+if [ "${SHIP_STAGED_ONLY:-0}" != "1" ]; then
+  paths=()
+  for p in "$APP_DIR" packages scripts .cursor AGENTS.md package.json bun.lock turbo.json .gitignore; do
+    [ -e "$p" ] && paths+=("$p")
+  done
+  git add -A -- "${paths[@]}"
+fi
 if git diff --cached --quiet; then
   echo "Nothing to commit."
 else
@@ -72,6 +81,9 @@ else
 fi
 
 step "7/7 Push to git (only after verified deploy)"
+BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+# Another agent may have pushed meanwhile: rebase our commit on top before pushing.
+git pull --rebase --autostash origin "$BRANCH" || { echo "Rebase failed; resolve it, then run: git push origin HEAD" >&2; exit 1; }
 git push origin HEAD
 
 printf '\n\033[1;32mShipped %s: %s\033[0m\n' "$APP" "$PROD_URL"

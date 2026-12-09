@@ -51,3 +51,7 @@ apps/*/.next/
 apps/*/out/
 apps/*/test-results/
 apps/*/playwright-report/
+
+# library tooling (large PDFs; never committed)
+tools/library/cache/
+tools/library/node_modules/
