@@ -11,7 +11,7 @@ export default defineConfig({
     trace: "on-first-retry",
   },
   webServer: {
-    command: "npx serve out -l 4173",
+    command: "bun run serve:e2e",
     port: 4173,
     reuseExistingServer: !process.env.CI,
   },

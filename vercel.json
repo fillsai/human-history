@@ -1,6 +1,6 @@
 {
-  "buildCommand": "npm run build",
-  "installCommand": "env -u NPM_TOKEN -u NPM_CONFIG_TOKEN NPM_CONFIG_REGISTRY=https://registry.npmjs.org/ npm install --legacy-peer-deps",
+  "installCommand": "bun install",
+  "buildCommand": "bun run build",
   "outputDirectory": "out",
   "framework": null
 }

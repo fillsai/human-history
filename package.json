@@ -2,6 +2,7 @@
   "name": "human-history",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "bun@1.2.19",
   "engines": {
     "node": "22.x"
   },
@@ -12,8 +13,12 @@
     "lint": "eslint",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "seed:wikidata": "tsx scripts/seed-wikidata.ts",
-    "generate:events": "tsx scripts/generate-events-json.ts"
+    "seed:wikidata": "bun scripts/seed-wikidata.ts",
+    "generate:events": "bun scripts/generate-events-json.ts",
+    "serve:e2e": "serve out -l 4173",
+    "vercel:prebuild": "vercel build --prod --yes",
+    "vercel:deploy": "vercel deploy --prebuilt --prod --yes",
+    "vercel:ship": "bun run vercel:prebuild && bun run vercel:deploy"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
