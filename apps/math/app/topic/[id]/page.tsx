@@ -6,6 +6,7 @@ import { DIFFICULTY_LABEL, ERA_BY_KEY, STRAND_BY_KEY, formatYear } from "@/conte
 import { headingsOf, renderInline, renderMd, renderMath } from "@/lib/md";
 import { toMeta } from "@/lib/meta";
 import { CompleteButton, PrereqList } from "@/components/TopicClient";
+import { PracticeSet } from "@/components/PracticeSet";
 
 export const dynamicParams = false;
 
@@ -87,44 +88,10 @@ export default async function TopicPage({ params }: Props) {
                 <h2 id="practice-h" className="font-display text-3xl font-bold">
                   Practice
                 </h2>
-                <p className="mt-1 text-dim">Try each problem first. Hints go from gentle to strong; the worked solution is last.</p>
-                <ol className="mt-5 space-y-4" data-testid="problems">
-                  {topic.problems.map((p, i) => (
-                    <li key={p.id} className="card p-5" data-problem={p.id}>
-                      <div className="mb-2 flex items-center gap-3">
-                        <span className="font-mono text-xs text-amber">#{i + 1}</span>
-                        <span className="label">
-                          {p.kind === "numeric" ? "numeric" : p.kind === "choice" ? "multiple choice" : "symbolic"} · level {p.level}
-                        </span>
-                      </div>
-                      <div className="prose-math" dangerouslySetInnerHTML={{ __html: renderMd(p.prompt) }} />
-                      {p.kind === "choice" && (
-                        <ul className="mt-3 space-y-1.5 text-dim">
-                          {p.options.map((o, oi) => (
-                            <li key={oi}>
-                              <span className="mr-2 font-mono text-xs text-faint">{String.fromCharCode(65 + oi)}.</span>
-                              <span dangerouslySetInnerHTML={{ __html: renderInline(o) }} />
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                      {p.hints.length > 0 && (
-                        <details className="mt-3 text-dim">
-                          <summary className="cursor-pointer font-mono text-xs uppercase tracking-wider text-cyan">Hints ({p.hints.length})</summary>
-                          <ol className="mt-2 list-decimal space-y-1 pl-6">
-                            {p.hints.map((h, hi) => (
-                              <li key={hi} dangerouslySetInnerHTML={{ __html: renderInline(h) }} />
-                            ))}
-                          </ol>
-                        </details>
-                      )}
-                      <details className="mt-2">
-                        <summary className="cursor-pointer font-mono text-xs uppercase tracking-wider text-amber">Worked solution</summary>
-                        <div className="prose-math mt-2" dangerouslySetInnerHTML={{ __html: renderMd(p.solution) }} />
-                      </details>
-                    </li>
-                  ))}
-                </ol>
+                <p className="mt-1 text-dim">Type an answer and press Enter. Fractions like 3/4 work; symbolic answers are checked for equivalence, so any correct form is accepted. Every solved problem joins your spaced-repetition schedule.</p>
+                <div className="mt-5">
+                  <PracticeSet problems={topic.problems} />
+                </div>
               </section>
 
               {topic.sheet && (

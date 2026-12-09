@@ -49,7 +49,7 @@ test("lesson page renders KaTeX, practice and cheat sheet; completing fills the 
   await expect(page.getByTestId("topic-title")).toHaveText("The Pythagorean Theorem");
   expect(await page.locator(".katex").count()).toBeGreaterThan(20);
   await expect(page.locator("svg.fig")).toBeVisible();
-  await expect(page.getByTestId("problems").locator("li[data-problem]")).toHaveCount(6);
+  await expect(page.getByTestId("problems").locator("[data-problem]")).toHaveCount(6);
   await expect(page.getByTestId("sheet")).toBeVisible();
   const btn = page.getByTestId("complete-btn");
   await btn.click();

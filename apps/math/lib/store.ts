@@ -1,17 +1,32 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { dayKey, isDue, qualityOf, review, type Card, type DayActivity, type Outcome } from "@/lib/srs";
 
 /** Local-first progress. Everything lives in localStorage; nothing leaves the device. */
+export interface Attempt {
+  /** Times this problem was resolved (answered correctly or given up). */
+  resolved: number;
+  correct: number;
+  last: number;
+  lastCorrect: boolean;
+}
+
 export interface ProgressState {
   v: 1;
   /** topicId -> completion timestamp (ms). */
   completed: Record<string, number>;
   prefs: { view?: "map" | "list" };
+  /** problemId -> aggregate attempts. */
+  attempts: Record<string, Attempt>;
+  /** problemId -> SM-2 spaced repetition card. */
+  cards: Record<string, Card>;
+  /** local date (YYYY-MM-DD) -> activity. */
+  activity: Record<string, DayActivity>;
 }
 
 const KEY = "mathema.progress.v1";
-const EMPTY: ProgressState = { v: 1, completed: {}, prefs: {} };
+const EMPTY: ProgressState = { v: 1, completed: {}, prefs: {}, attempts: {}, cards: {}, activity: {} };
 
 let state: ProgressState = EMPTY;
 let loaded = false;
@@ -24,7 +39,16 @@ function load(): void {
     const raw = window.localStorage.getItem(KEY);
     if (raw) {
       const parsed = JSON.parse(raw) as Partial<ProgressState>;
-      state = { ...EMPTY, ...parsed, completed: parsed.completed ?? {}, prefs: parsed.prefs ?? {}, v: 1 };
+      state = {
+        ...EMPTY,
+        ...parsed,
+        completed: parsed.completed ?? {},
+        prefs: parsed.prefs ?? {},
+        attempts: parsed.attempts ?? {},
+        cards: parsed.cards ?? {},
+        activity: parsed.activity ?? {},
+        v: 1,
+      };
     }
   } catch {
     state = EMPTY;
@@ -83,6 +107,31 @@ export const progress = {
   setView(view: "map" | "list"): void {
     load();
     commit({ ...state, prefs: { ...state.prefs, view } });
+  },
+  /**
+   * Record a resolved problem. mode "review" always reschedules; "practice" only creates or reschedules
+   * a card when none exists, it is due, or the answer failed (so extra practice never postpones reviews).
+   */
+  record(problemId: string, outcome: Outcome, mode: "practice" | "review", now = Date.now()): void {
+    load();
+    const q = qualityOf(outcome);
+    const prev = state.attempts[problemId];
+    const attempts = {
+      ...state.attempts,
+      [problemId]: {
+        resolved: (prev?.resolved ?? 0) + 1,
+        correct: (prev?.correct ?? 0) + (outcome.correct ? 1 : 0),
+        last: now,
+        lastCorrect: outcome.correct,
+      },
+    };
+    const card = state.cards[problemId];
+    const cards = { ...state.cards };
+    if (mode === "review" || !card || isDue(card, now) || q < 3) cards[problemId] = review(card, q, now);
+    const key = dayKey(now);
+    const day = state.activity[key] ?? { answered: 0, correct: 0 };
+    const activity = { ...state.activity, [key]: { answered: day.answered + 1, correct: day.correct + (outcome.correct ? 1 : 0) } };
+    commit({ ...state, attempts, cards, activity });
   },
   reset(): void {
     load();

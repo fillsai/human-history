@@ -2,10 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { nowMs } from "@/lib/clock";
+import { isDue } from "@/lib/srs";
 import { useProgress } from "@/lib/store";
 
 export const NAV = [
   { href: "/", label: "Map" },
+  { href: "/today", label: "Today" },
+  { href: "/practice", label: "Practice" },
   { href: "/library", label: "Library" },
 ] as const;
 
@@ -22,13 +26,14 @@ export function Mark({ size = 28 }: { size?: number }) {
 
 export function SiteHeader({ availableIds, total }: { availableIds: string[]; total: number }) {
   const pathname = usePathname();
-  const { completed } = useProgress();
+  const { completed, cards } = useProgress();
+  const due = Object.values(cards).filter((c) => isDue(c, nowMs())).length;
   const done = availableIds.filter((id) => completed[id]).length;
   const pct = Math.round((done / Math.max(1, availableIds.length)) * 100);
   return (
     <header className="no-print sticky top-0 z-40 border-b border-line bg-ink/90 backdrop-blur">
       <div className="mx-auto flex max-w-[1500px] flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3">
-        <Link href="/" className="flex items-center gap-3" aria-label="Mathema home">
+        <Link href="/" className="flex items-center gap-3">
           <Mark />
           <span className="font-display text-xl font-semibold tracking-tight">Mathema</span>
           <span className="label hidden sm:inline">chronology of mathematics</span>
@@ -46,6 +51,11 @@ export function SiteHeader({ availableIds, total }: { availableIds: string[]; to
                 }`}
               >
                 {n.label}
+                {n.href === "/today" && due > 0 && (
+                  <span className="ml-1.5 rounded-full bg-amber px-1.5 py-0.5 text-[0.65rem] font-bold text-ink" data-testid="due-badge" aria-label={`${due} due`}>
+                    {due}
+                  </span>
+                )}
               </Link>
             );
           })}
