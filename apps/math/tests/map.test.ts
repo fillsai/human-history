@@ -130,7 +130,9 @@ describe("map layout", () => {
   it("clusters planned topics only when zoomed out, and never lesson topics", () => {
     expect(computeLayout(TOPICS, { zoom: 1 }).clusters).toHaveLength(0);
     const far = computeLayout(TOPICS, { zoom: 0.4 });
-    expect(far.clusters.length).toBeGreaterThan(0);
+    // Once every topic is authored there are no planned topics left to cluster.
+    if (TOPICS.some((x) => x.status === "planned")) expect(far.clusters.length).toBeGreaterThan(0);
+    else expect(far.clusters).toHaveLength(0);
     const members = new Set(far.clusters.flatMap((c) => c.ids));
     for (const t of TOPICS.filter((x) => x.status === "available")) expect(members.has(t.id)).toBe(false);
     for (const c of far.clusters) expect(c.ids.length).toBeGreaterThanOrEqual(LAYOUT.minCluster);
