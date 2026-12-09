@@ -8,7 +8,7 @@ export default defineTopic({
   year: -530,
   yearNote: "Attributed to the Pythagorean school; Babylonian and Indian texts show the relation was known earlier. Credit is traditional.",
   origin: "Pythagorean school (Greece); known earlier in Babylon, India and China",
-  prerequisites: ["geometry-basics", "plimpton-322"],
+  prerequisites: ["geometry-basics"],
   difficulty: 2,
   summary: "In a right triangle, the square on the hypotenuse equals the sum of the squares on the legs, with a proof you can see.",
   minutes: 25,

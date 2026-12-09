@@ -10,6 +10,7 @@
     "build": "next build",
     "start": "next start",
     "gen:library": "bun run scripts/gen-library.ts",
+    "audit": "bun run scripts/audit-content.ts",
     "lint": "eslint",
     "test": "vitest run",
     "test:e2e": "playwright test",

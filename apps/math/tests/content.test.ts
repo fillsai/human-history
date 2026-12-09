@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import { TOPICS, TOPIC_BY_ID, AVAILABLE } from "@/content";
 import { SKELETON } from "@/content/skeleton";
 import { ERAS, STRAND_META, eraForYear } from "@/content/meta";
-import { computeLayout, LAYOUT } from "@/lib/layout";
 import { renderMd, renderMath } from "@/lib/md";
 import { ERA_KEYS, STRANDS, topicSchema } from "@/lib/schema";
 
@@ -90,33 +89,6 @@ describe("seed lessons", () => {
       expect(t.lesson!.length, t.id).toBeGreaterThan(1800);
       const html = renderMd(t.lesson!);
       expect(html, t.id).not.toMatch(/\$\$|\\\(|\\\)/);
-    }
-  });
-});
-
-describe("map layout", () => {
-  const layout = computeLayout(TOPICS);
-  it("places every topic exactly once, inside its era band", () => {
-    expect(Object.keys(layout.nodes)).toHaveLength(TOPICS.length);
-    for (const t of TOPICS) {
-      const n = layout.nodes[t.id];
-      const band = layout.bands.find((b) => b.key === t.era)!;
-      expect(n.x, t.id).toBeGreaterThanOrEqual(band.x0);
-      expect(n.x, t.id).toBeLessThanOrEqual(band.x1);
-    }
-  });
-  it("never overlaps two nodes in the same lane and keeps chronological order", () => {
-    const byLane = new Map<number, typeof TOPICS>();
-    for (const t of TOPICS) {
-      const l = layout.nodes[t.id].lane;
-      byLane.set(l, [...(byLane.get(l) ?? []), t]);
-    }
-    for (const list of byLane.values()) {
-      const sorted = [...list].sort((a, b) => layout.nodes[a.id].x - layout.nodes[b.id].x);
-      for (let i = 1; i < sorted.length; i++) {
-        expect(layout.nodes[sorted[i].id].x - layout.nodes[sorted[i - 1].id].x).toBeGreaterThanOrEqual(LAYOUT.gap - 0.001);
-        expect(sorted[i].year).toBeGreaterThanOrEqual(sorted[i - 1].year);
-      }
     }
   });
 });

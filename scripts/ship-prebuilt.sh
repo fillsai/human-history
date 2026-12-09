@@ -43,7 +43,9 @@ step "3/7 Local production prebuild (vercel build --prod, Root Directory $APP_DI
 vercel build --prod --yes
 
 step "4/7 Direct prebuilt deploy (vercel deploy --prebuilt --prod)"
-vercel deploy --prebuilt --prod --yes
+# VERCEL_DEPLOY_FLAGS: optional extra flags, e.g. --archive=tgz when the free-tier file-upload quota is hit.
+# shellcheck disable=SC2086
+vercel deploy --prebuilt --prod --yes ${VERCEL_DEPLOY_FLAGS:-}
 
 step "5/7 Verify live production ($PROD_URL)"
 sleep 3
