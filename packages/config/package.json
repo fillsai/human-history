@@ -1,0 +1,13 @@
+{
+  "name": "@human-history/config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./tsconfig.nextjs.json": "./tsconfig.nextjs.json",
+    "./eslint": "./eslint.mjs"
+  },
+  "dependencies": {
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1"
+  }
+}

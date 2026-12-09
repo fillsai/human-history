@@ -1,0 +1,4 @@
+{
+  "extends": "@human-history/config/tsconfig.nextjs.json",
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

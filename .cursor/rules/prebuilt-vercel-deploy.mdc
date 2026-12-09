@@ -1,15 +1,17 @@
 ---
-description: Hard rules for deploying this project - local prebuild, direct Vercel deploy, then git push
+description: Hard rules for deploying apps in this monorepo - local prebuild, direct Vercel deploy, then git push
 alwaysApply: true
 ---
 
 # Prebuilt-first Vercel deployment (HARD RULES)
 
-1. Vercel never builds from git. Git deployments are disabled in `vercel.json`. Never re-enable them.
-2. Always build locally first: `bun run vercel:prebuild` (`vercel build --prod --yes`).
-3. Deploy only the local prebuilt output: `bun run vercel:deploy` (`vercel deploy --prebuilt --prod --yes`).
-4. Verify the live production URL returns HTTP 200 with the expected content.
-5. Only AFTER step 4 succeeds, commit and `git push`. Never push to git before a successful verified deployment.
-6. If any step fails, stop. Do not push. Fix and restart from local checks (`bunx tsc --noEmit`, `bun run lint`, `bun run test`).
+This is a bun + Turborepo monorepo (`apps/*`, `packages/*`). Each app is its own Vercel project with Root Directory `apps/<app>`; link ids live in `apps/<app>/.vercel/project.json`, live URL and content markers in `apps/<app>/ship.env`.
 
-Run it all atomically with `bun run ship "commit message"` (`scripts/ship-prebuilt.sh`).
+1. Vercel never builds from git. Git deployments are disabled in each app's `vercel.json` (`apps/<app>/vercel.json`). Never re-enable them.
+2. Always build locally first: `vercel build --prod --yes` from the repo root, after linking the app's project.
+3. Deploy only the local prebuilt output: `vercel deploy --prebuilt --prod --yes`.
+4. Verify the live production URL returns HTTP 200 AND every marker in `ship.env` (include one unique to the current build).
+5. Only AFTER step 4 succeeds, commit and `git push`. Never push to git before a successful verified deployment.
+6. If any step fails, stop. Do not push. Fix and restart from local checks (`bunx turbo run typecheck lint test --filter=<pkg>`).
+
+Run it all atomically with `bun run ship <app> "commit message"` (`scripts/ship-prebuilt.sh`), e.g. `bun run ship home "feat: ..."`.
