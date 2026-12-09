@@ -1,0 +1,404 @@
+{
+  "sahelanthropus": {
+    "src": "/images/events/sahelanthropus.jpg",
+    "alt": "Sahelanthropus tchadensis - TM 266-01-060-1",
+    "credit": "Didier Descouens — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg"
+  },
+  "homo-erectus": {
+    "src": "/images/events/homo-erectus.jpg",
+    "alt": "The Nariokotome Boy, World Museum Liverpool",
+    "credit": "Rept0n1x — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Nariokotome_Boy,_World_Museum_Liverpool.JPG"
+  },
+  "neanderthals": {
+    "src": "/images/events/neanderthals.jpg",
+    "alt": "Replica skulls of Homo neanderthalensis & Homo sapiens, Lee Kong Chian Natural History Museum (101936)",
+    "credit": "Moheen Reeyad — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_skulls_of_Homo_neanderthalensis_%26_Homo_sapiens,_Lee_Kong_Chian_Natural_History_Museum_(101936).jpg"
+  },
+  "denisovans": {
+    "src": "/images/events/denisovans.jpg",
+    "alt": "The Denisova Cave Bracelet",
+    "credit": "Марина Рихтер — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Denisova_Cave_Bracelet.png"
+  },
+  "homo-sapiens-origin": {
+    "src": "/images/events/homo-sapiens-origin.jpg",
+    "alt": "Jebel Irhoud 1. Homo Sapiens",
+    "credit": "Ryan Somma from Occoquan, USA — CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud_1._Homo_Sapiens.jpg"
+  },
+  "cave-art-chauvet": {
+    "src": "/images/events/cave-art-chauvet.jpg",
+    "alt": "Lions painting, Chauvet Cave (museum replica)",
+    "credit": "HTO — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lions_painting,_Chauvet_Cave_(museum_replica).jpg"
+  },
+  "sumer-writing": {
+    "src": "/images/events/sumer-writing.jpg",
+    "alt": "Numerical and proto cuneiforms tablets - Oriental Institute",
+    "credit": "Original: Daderot Derivative work : Zunkir — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numerical_and_proto_cuneiforms_tablets_-_Oriental_Institute.jpg"
+  },
+  "indus-valley": {
+    "src": "/images/events/indus-valley.jpg",
+    "alt": "Mohenjo-daro",
+    "credit": "Saqib Qayyum — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg"
+  },
+  "alphabet-phoenician": {
+    "src": "/images/events/alphabet-phoenician.jpg",
+    "alt": "Inscription lapidaire de Shipitbaal - IXeme siècle avant JC - Byblos (Liban) - Musée national du Liban",
+    "credit": "Faqscl — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inscription_lapidaire_de_Shipitbaal_-_IXeme_si%C3%A8cle_avant_JC_-_Byblos_(Liban)_-_Mus%C3%A9e_national_du_Liban.jpg"
+  },
+  "olympics": {
+    "src": "/images/events/olympics.jpg",
+    "alt": "Ancient Olympia Stadium in Greece (51224128585)",
+    "credit": "dronepicr — CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia_Stadium_in_Greece_(51224128585).jpg"
+  },
+  "buddha": {
+    "src": "/images/events/buddha.jpg",
+    "alt": "Votive Stupas - Mahabodhi Temple Complex - Bodh Gaya (13)",
+    "credit": "Sumitsurai — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Votive_Stupas_-_Mahabodhi_Temple_Complex_-_Bodh_Gaya_(13).jpg"
+  },
+  "parthenon": {
+    "src": "/images/events/parthenon.jpg",
+    "alt": "Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill",
+    "credit": "A.Savin — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg"
+  },
+  "qin-unification": {
+    "src": "/images/events/qin-unification.jpg",
+    "alt": "Terracotta Army - Pit 1, Xi'an, China (14148051282)",
+    "credit": "Joe Hart from Southampton, United Kingdom — CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terracotta_Army_-_Pit_1,_Xi%27an,_China_(14148051282).jpg"
+  },
+  "mayan-classic": {
+    "src": "/images/events/mayan-classic.jpg",
+    "alt": "Tikal Temple IV, 2022 05",
+    "credit": "Simon Burchell — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_Temple_IV,_2022_05.jpg"
+  },
+  "viking-expansion": {
+    "src": "/images/events/viking-expansion.jpg",
+    "alt": "Saga Oseberg Details ropes fore bow etc Viking ship replica 2012 Tønsberg harbour Norway 2019-08-16 04292",
+    "credit": "Wolfmann — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saga_Oseberg_Details_ropes_fore_bow_etc_Viking_ship_replica_2012_T%C3%B8nsberg_harbour_Norway_2019-08-16_04292.jpg"
+  },
+  "mongol-empire": {
+    "src": "/images/events/mongol-empire.jpg",
+    "alt": "Monument to Genghis Khan",
+    "credit": "Bernard Gagnon — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_Genghis_Khan.jpg"
+  },
+  "angkor-wat": {
+    "src": "/images/events/angkor-wat.jpg",
+    "alt": "Angkor Wat Sunrise (209237385)",
+    "credit": "Reinhard Onasch — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_Sunrise_(209237385).jpeg"
+  },
+  "mansa-musa": {
+    "src": "/images/events/mansa-musa.jpg",
+    "alt": "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped)",
+    "credit": "attributed to Abraham Cresques — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"
+  },
+  "black-death": {
+    "src": "/images/events/black-death.jpg",
+    "alt": "The Triumph of Death by Pieter Bruegel the Elder",
+    "credit": "Pieter Bruegel the Elder — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg"
+  },
+  "moai-rapa-nui": {
+    "src": "/images/events/moai-rapa-nui.jpg",
+    "alt": "Moai Rano raraku",
+    "credit": "Aurbina — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moai_Rano_raraku.jpg"
+  },
+  "gutenberg-press": {
+    "src": "/images/events/gutenberg-press.jpg",
+    "alt": "Gutenberg Bible B42 Genesis",
+    "credit": "Original by Johannes Gutenberg (printer), Scan by Jossi — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_B42_Genesis.JPG"
+  },
+  "machu-picchu": {
+    "src": "/images/events/machu-picchu.jpg",
+    "alt": "80 - Machu Picchu - Juin 2009 - edit",
+    "credit": "Martin St-Amant (S23678) — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg"
+  },
+  "scientific-revolution": {
+    "src": "/images/events/scientific-revolution.jpg",
+    "alt": "Newton - Principia (1687), title, p. 5, cropped",
+    "credit": "Isaac Newton — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newton_-_Principia_(1687),_title,_p._5,_cropped.jpg"
+  },
+  "atlantic-slavery": {
+    "src": "/images/events/atlantic-slavery.jpg",
+    "alt": "Brookes slave ship, British Library",
+    "credit": "Printed by James Phillips, George Yard, Lombard Street, London — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brookes_slave_ship,_British_Library.jpg"
+  },
+  "haitian-revolution": {
+    "src": "/images/events/haitian-revolution.jpg",
+    "alt": "Toussaint Louverture. Kupfer, 1806",
+    "credit": "Regge &amp; Meineck — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toussaint_Louverture._Kupfer,_1806.jpg"
+  },
+  "french-revolution": {
+    "src": "/images/events/french-revolution.jpg",
+    "alt": "Prise de la Bastille clean",
+    "credit": "Jean-Pierre Houël — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg"
+  },
+  "rosetta-stone": {
+    "src": "/images/events/rosetta-stone.jpg",
+    "alt": "Rosetta Stone",
+    "credit": "Hans Hillewaert — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+  },
+  "telegraph": {
+    "src": "/images/events/telegraph.jpg",
+    "alt": "Morse-telegraph-key-master-texture (Smithsonian Institution)",
+    "credit": "Smithsonian Institution — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morse-telegraph-key-master-texture_(Smithsonian_Institution).png"
+  },
+  "darwin-origin": {
+    "src": "/images/events/darwin-origin.jpg",
+    "alt": "Charles Darwin in 1881",
+    "credit": "Elliott &amp; Fry — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_in_1881.jpg"
+  },
+  "electric-light": {
+    "src": "/images/events/electric-light.jpg",
+    "alt": "Demonstration light bulb, stated to be the first light bulb ever lit in public, 1879, from Henry Ford collections - Museum of Science and Industry (Chicago) - DSC06446",
+    "credit": "Daderot — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demonstration_light_bulb,_stated_to_be_the_first_light_bulb_ever_lit_in_public,_1879,_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06446.JPG"
+  },
+  "wright-flight": {
+    "src": "/images/events/wright-flight.jpg",
+    "alt": "First flight3",
+    "credit": "John T. Daniels — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg"
+  },
+  "dna-structure": {
+    "src": "/images/events/dna-structure.jpg",
+    "alt": "20251019 Replica DNA double helix model Berlin 03",
+    "credit": "Flocci Nivis — CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251019_Replica_DNA_double_helix_model_Berlin_03.jpg"
+  },
+  "apollo-11": {
+    "src": "/images/events/apollo-11.jpg",
+    "alt": "Aldrin Apollo 11",
+    "credit": "Neil A. Armstrong — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg"
+  },
+  "march-on-washington": {
+    "src": "/images/events/march-on-washington.jpg",
+    "alt": "A Young Woman Holds a Banner at the Civil Rights March on Washington, D.C., on August 28, 1963",
+    "credit": "Rowland Scherman — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Young_Woman_Holds_a_Banner_at_the_Civil_Rights_March_on_Washington,_D.C.,_on_August_28,_1963.jpg"
+  },
+  "fall-berlin-wall": {
+    "src": "/images/events/fall-berlin-wall.jpg",
+    "alt": "Politicians at Brandenburg Gate opening 1989",
+    "credit": "SSgt. F. Lee Corkran — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Politicians_at_Brandenburg_Gate_opening_1989.JPEG"
+  },
+  "smallpox-eradication": {
+    "src": "/images/events/smallpox-eradication.jpg",
+    "alt": "Vaccination against smallpox; a young Turkmen being vaccinat Wellcome L0032924",
+    "credit": "Unknown author — CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vaccination_against_smallpox;_a_young_Turkmen_being_vaccinat_Wellcome_L0032924.jpg"
+  },
+  "world-wide-web": {
+    "src": "/images/events/world-wide-web.jpg",
+    "alt": "First Web Server",
+    "credit": "User:Coolcaesar at en.wikipedia — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg"
+  },
+  "human-genome": {
+    "src": "/images/events/human-genome.jpg",
+    "alt": "Human Genome Poster 2009 from Gene Gateway",
+    "credit": "Office of Biological and Environmental Research of the U.S. Department of Energy — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_Genome_Poster_2009_from_Gene_Gateway.png"
+  },
+  "iphone": {
+    "src": "/images/events/iphone.jpg",
+    "alt": "Original iPhone - iPhone 3G - iPhone 4 - Flickr - Yutaka Tsutano",
+    "credit": "Yutaka Tsutano from Lincoln, United States — CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Original_iPhone_-_iPhone_3G_-_iPhone_4_-_Flickr_-_Yutaka_Tsutano.jpg"
+  },
+  "ardipithecus": {
+    "src": "/images/events/ardipithecus.jpg",
+    "alt": "Ardipithecus Ramidus-MGL 96730-P5030040-white",
+    "credit": "Rama — CC BY-SA 3.0 fr, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardipithecus_Ramidus-MGL_96730-P5030040-white.jpg"
+  },
+  "australopithecus-afarensis": {
+    "src": "/images/events/australopithecus-afarensis.jpg",
+    "alt": "Lucy Skeleton",
+    "credit": "Andrew from Cleveland, Ohio, USA — CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucy_Skeleton.jpg"
+  },
+  "earliest-stone-tools": {
+    "src": "/images/events/earliest-stone-tools.jpg",
+    "alt": "Oldowan Chopper Stone Tool Sketch",
+    "credit": "Me — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldowan_Chopper_Stone_Tool_Sketch.jpeg"
+  },
+  "agriculture-levant": {
+    "src": "/images/events/agriculture-levant.jpg",
+    "alt": "Triticum monococcum MHNT.BOT.2015.2.37",
+    "credit": "Roger Culos — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triticum_monococcum_MHNT.BOT.2015.2.37.jpg"
+  },
+  "agriculture-china": {
+    "src": "/images/events/agriculture-china.jpg",
+    "alt": "Pottery sherd decorated with rice motif, Hemudu Site",
+    "credit": "Siyuwj — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pottery_sherd_decorated_with_rice_motif,_Hemudu_Site.jpg"
+  },
+  "agriculture-mesoamerica": {
+    "src": "/images/events/agriculture-mesoamerica.jpg",
+    "alt": "Grains de téosinte",
+    "credit": "Michel Chauvet — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grains_de_t%C3%A9osinte.JPG"
+  },
+  "gobekli-tepe": {
+    "src": "/images/events/gobekli-tepe.jpg",
+    "alt": "Göbekli Tepe, Urfa",
+    "credit": "Teomancimit — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg"
+  },
+  "stonehenge": {
+    "src": "/images/events/stonehenge.jpg",
+    "alt": "John Constable - Stonehenge at Sunset - Google Art Project",
+    "credit": "John Constable — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Stonehenge_at_Sunset_-_Google_Art_Project.jpg"
+  },
+  "hammurabi-code": {
+    "src": "/images/events/hammurabi-code.jpg",
+    "alt": "P1050763 Louvre code Hammurabi face rwk",
+    "credit": "Mbzt — CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+  },
+  "great-zimbabwe": {
+    "src": "/images/events/great-zimbabwe.jpg",
+    "alt": "Great-zim-aerial-looking-West",
+    "credit": "Janice Bell — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG"
+  },
+  "polynesian-voyaging": {
+    "src": "/images/events/polynesian-voyaging.jpg",
+    "alt": "Hōkūleʻa voyaging canoe behind Hawaii convention Center",
+    "credit": "Miliefsk — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C5%8Dk%C5%ABle%CA%BBa_voyaging_canoe_behind_Hawaii_convention_Center.jpg"
+  },
+  "taj-mahal": {
+    "src": "/images/events/taj-mahal.jpg",
+    "alt": "Taj Mahal, Agra, India edit2",
+    "credit": "Yann; edited by King of Hearts — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
+  },
+  "industrial-revolution": {
+    "src": "/images/events/industrial-revolution.jpg",
+    "alt": "Philipp Jakob Loutherbourg d. J. 002",
+    "credit": "Philip James de Loutherbourg — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philipp_Jakob_Loutherbourg_d._J._002.jpg"
+  },
+  "special-relativity": {
+    "src": "/images/events/special-relativity.jpg",
+    "alt": "Albert Einstein Head cleaned",
+    "credit": "Oren Jack Turner — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+  },
+  "penicillin": {
+    "src": "/images/events/penicillin.jpg",
+    "alt": "Synthetic Production of Penicillin TR1468",
+    "credit": "Official photographer — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg"
+  },
+  "ww2-end": {
+    "src": "/images/events/ww2-end.jpg",
+    "alt": "Mamoru Shigemitsu signs the Instrument of Surrender, officially ending the Second World War",
+    "credit": "Army Signal Corps photographer LT. Stephen E. Korpanty; restored by Adam Cuerden — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg"
+  },
+  "paris-climate": {
+    "src": "/images/events/paris-climate.jpg",
+    "alt": "Secretary Kerry Addresses Delegates Before Signing the COP21 Climate Change Agreement on Earth Day in New York (26554283406)",
+    "credit": "U.S. Department of State from United States — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26554283406).jpg"
+  },
+  "covid-pandemic": {
+    "src": "/images/events/covid-pandemic.jpg",
+    "alt": "COVID-19 vaccine vial (2024)",
+    "credit": "Whispyhistory — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg"
+  },
+  "orrorin": {
+    "src": "/images/events/orrorin.jpg",
+    "alt": "Orrorin localities",
+    "credit": "Chartep — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orrorin_localities.jpg"
+  },
+  "control-of-fire": {
+    "src": "/images/events/control-of-fire.jpg",
+    "alt": "Early hearth evidence",
+    "credit": "Marc-Lautenbacher — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"
+  },
+  "jericho": {
+    "src": "/images/events/jericho.jpg",
+    "alt": "Ziko",
+    "credit": "Salamandra123 — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziko.jpg"
+  },
+  "great-pyramids": {
+    "src": "/images/events/great-pyramids.jpg",
+    "alt": "All Gizah Pyramids",
+    "credit": "Ricardo Liberato — CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  },
+  "oracle-bone-script": {
+    "src": "/images/events/oracle-bone-script.jpg",
+    "alt": "Inscribed oracle bone, Shang Dynasty, Xiaotun, Anyang, Henan",
+    "credit": "Furius — CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inscribed_oracle_bone,_Shang_Dynasty,_Xiaotun,_Anyang,_Henan.jpg"
+  },
+  "roman-republic-empire": {
+    "src": "/images/events/roman-republic-empire.jpg",
+    "alt": "Foro Romano Musei Capitolini Roma",
+    "credit": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"
+  },
+  "silk-road": {
+    "src": "/images/events/silk-road.jpg",
+    "alt": "Bactrian camel in Kazakhstan",
+    "credit": "Petar Milošević — CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bactrian_camel_in_Kazakhstan.jpg"
+  },
+  "columbus-1492": {
+    "src": "/images/events/columbus-1492.jpg",
+    "alt": "First landing of Columbus on the shores of the New World- At San Salvador, W.I., Oct. 12th 1492 LCCN2001699099",
+    "credit": "Popular Graphic Arts — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_landing_of_Columbus_on_the_shores_of_the_New_World-_At_San_Salvador,_W.I.,_Oct._12th_1492_LCCN2001699099.jpg"
+  },
+  "ww1": {
+    "src": "/images/events/ww1.jpg",
+    "alt": "NLS Haig - Watching the Boche trench through a periscope",
+    "credit": "John Warwick Brooke — Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLS_Haig_-_Watching_the_Boche_trench_through_a_periscope.jpg"
+  },
+  "internet-arpanet": {
+    "src": "/images/events/internet-arpanet.jpg",
+    "alt": "Arpanet in the 1970s",
+    "credit": "Semaforo GMS — CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arpanet_in_the_1970s.png"
+  }
+}

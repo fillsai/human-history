@@ -44,6 +44,25 @@ export const sourceSchema = z.object({
   kind: sourceKindSchema,
 });
 
+export const imageSchema = z.object({
+  src: z.string().startsWith("/images/"),
+  alt: z.string().min(1),
+  credit: z.string().min(1),
+  sourceUrl: z.string().url().optional(),
+  focalPoint: z.string().optional(),
+  generated: z.boolean().optional(),
+});
+
+export const metricSchema = z.object({
+  label: z.string().min(1),
+  value: z.string().min(1),
+});
+
+export const quoteSchema = z.object({
+  text: z.string().min(1),
+  attribution: z.string().min(1),
+});
+
 export const eventSchema = z
   .object({
     id: z.string().min(1),
@@ -59,6 +78,11 @@ export const eventSchema = z
     importance: z.number().int().min(1).max(5),
     sources: z.array(sourceSchema).min(1),
     dispute: z.string().optional(),
+    image: imageSchema,
+    featured: z.boolean().default(false),
+    metrics: z.array(metricSchema).optional(),
+    quote: quoteSchema.optional(),
+    detail: z.string().optional(),
   })
   .superRefine((val, ctx) => {
     if (val.end !== undefined && val.end < val.start) {
@@ -108,5 +132,6 @@ export const contextsFileSchema = z.object({
 
 export type TimelineEvent = z.infer<typeof eventSchema>;
 export type ContextSlice = z.infer<typeof contextSliceSchema>;
+export type EventImage = z.infer<typeof imageSchema>;
 export type EventCategory = z.infer<typeof categorySchema>;
 export type EventEra = z.infer<typeof eraSchema>;

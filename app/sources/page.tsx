@@ -1,35 +1,62 @@
-import { timelineEvents } from "@/lib/load-content";
+import type { Metadata } from "next";
+import { PageShell } from "@/components/chronicle/page-shell";
+import { chronological, ERA_BY_KEY } from "@/lib/chronicle";
+
+export const metadata: Metadata = { title: "Sources · A Timeline of Humanity" };
 
 export default function SourcesPage() {
-  const unique = new Map<string, { title: string; url: string }>();
-  for (const event of timelineEvents) {
-    for (const source of event.sources) {
-      unique.set(source.url, { title: source.title, url: source.url });
-    }
-  }
-  const list = [...unique.values()].sort((a, b) => a.title.localeCompare(b.title));
-
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16 lg:px-8">
-      <h1 className="font-serif text-4xl text-[#f3efe8]">Sources</h1>
-      <p className="mt-3 text-[#d4cbbd]">
-        Every event links at least one source. Phase 2 adds Wikidata CC0 seeds in{" "}
-        <code className="text-[#c9b59a]">content/inbox/</code> for curator review before import.
+    <PageShell kicker="Evidence" title="Sources & credits">
+      <p className="max-w-2xl text-lg text-white/70">
+        Every moment links to at least one source. Photographs come from Wikimedia Commons and
+        carry their own licences; artwork marked “generated” was made for this project.
       </p>
-      <ul className="mt-8 space-y-3 text-sm">
-        {list.map((s) => (
-          <li key={s.url}>
-            <a
-              href={s.url}
-              className="text-[#c9b59a] underline-offset-2 hover:underline"
-              target="_blank"
-              rel="noreferrer"
-            >
-              {s.title}
-            </a>
-          </li>
+      <div className="mt-14 space-y-10">
+        {chronological.map((e) => (
+          <section key={e.id} id={e.id} className="grid gap-5 border-t border-white/10 pt-8 md:grid-cols-[180px_1fr]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={e.image.src}
+              alt={e.image.alt}
+              loading="lazy"
+              className="aspect-[4/3] w-full rounded-2xl object-cover"
+            />
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.3em]" style={{ color: ERA_BY_KEY[e.era].accent }}>
+                {ERA_BY_KEY[e.era].label}
+              </p>
+              <h2 className="mt-1 font-serif text-2xl">{e.title}</h2>
+              <ul className="mt-3 space-y-1.5 text-sm">
+                {e.sources.map((s) => (
+                  <li key={s.url}>
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-[#f4d9a8] underline-offset-2 hover:underline"
+                    >
+                      {s.title}
+                    </a>{" "}
+                    <span className="font-mono text-[10px] uppercase tracking-widest text-white/35">
+                      {s.kind}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-3 text-xs text-white/45">
+                Image:{" "}
+                {e.image.sourceUrl ? (
+                  <a href={e.image.sourceUrl} target="_blank" rel="noreferrer" className="underline-offset-2 hover:underline">
+                    {e.image.credit}
+                  </a>
+                ) : (
+                  e.image.credit
+                )}
+              </p>
+            </div>
+          </section>
         ))}
-      </ul>
-    </div>
+      </div>
+    </PageShell>
   );
 }

@@ -1,0 +1,15 @@
+---
+description: Hard rules for deploying this project - local prebuild, direct Vercel deploy, then git push
+alwaysApply: true
+---
+
+# Prebuilt-first Vercel deployment (HARD RULES)
+
+1. Vercel never builds from git. Git deployments are disabled in `vercel.json`. Never re-enable them.
+2. Always build locally first: `bun run vercel:prebuild` (`vercel build --prod --yes`).
+3. Deploy only the local prebuilt output: `bun run vercel:deploy` (`vercel deploy --prebuilt --prod --yes`).
+4. Verify the live production URL returns HTTP 200 with the expected content.
+5. Only AFTER step 4 succeeds, commit and `git push`. Never push to git before a successful verified deployment.
+6. If any step fails, stop. Do not push. Fix and restart from local checks (`bunx tsc --noEmit`, `bun run lint`, `bun run test`).
+
+Run it all atomically with `bun run ship "commit message"` (`scripts/ship-prebuilt.sh`).

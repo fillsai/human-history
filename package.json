@@ -18,7 +18,9 @@
     "serve:e2e": "serve out -l 4173",
     "vercel:prebuild": "vercel build --prod --yes",
     "vercel:deploy": "vercel deploy --prebuilt --prod --yes",
-    "vercel:ship": "bun run vercel:prebuild && bun run vercel:deploy"
+    "vercel:ship": "bun run vercel:prebuild && bun run vercel:deploy",
+    "ship": "bash scripts/ship-prebuilt.sh",
+    "fetch:media": "bun scripts/fetch-media.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

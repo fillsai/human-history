@@ -1,10 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0b0a09;
-  --foreground: #f3efe8;
-  --stone: #c9b59a;
-  --muted: #8a8278;
+  --background: #000;
+  --foreground: #f5f1ea;
+  --accent: #e9a24f;
 }
 
 @theme inline {
@@ -15,12 +14,64 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  background: #000;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
+  overflow-x: clip;
 }
 
 .font-serif {
   font-family: var(--font-newsreader), Georgia, serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: #000;
+}
+
+@keyframes cue {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(260%);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dossierIn {
+  from {
+    opacity: 0;
+    transform: translateY(5vh) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -15,3 +15,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## HARD RULE: prebuilt-first deploys
+
+Vercel git deployments are disabled. Always: local checks -> `bun run vercel:prebuild` -> `bun run vercel:deploy` -> verify live URL (HTTP 200) -> only then `git commit` + `git push`. Never push to git before a verified deployment. Use `bun run ship "message"` to do it atomically.
